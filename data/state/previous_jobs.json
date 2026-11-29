@@ -1,13 +1,13 @@
 [
     {
-        "id": "arbeitnow-remote-software-engineer-clinical-ai-devices-paris-414322",
-        "title": "Software Engineer, Clinical AI Devices",
-        "company": "DeepHealth",
-        "location": "Remote job",
-        "job_type": "Mid, fulltime permanent",
-        "url": "https://www.arbeitnow.fr/jobs/companies/deephealth/remote-software-engineer-clinical-ai-devices-paris-414322",
+        "id": "arbeitnow-remote-senior-backend-engineer-core-devops-434401",
+        "title": "Senior Backend Engineer, Core DevOps",
+        "company": "gitlab",
+        "location": "Remote",
+        "job_type": "",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-senior-backend-engineer-core-devops-434401",
         "source": "Arbeitnow",
-        "published_at": "2026-11-28T09:31:44+00:00",
+        "published_at": "2026-11-29T06:55:23+00:00",
         "remote": true
     },
     {
@@ -22,48 +22,59 @@
         "remote": true
     },
     {
-        "id": "arbeitnow-remote-senior-ai-engineer-java-spring-boot-kafka-zug-zurich-luzern-bern-127031",
-        "title": "Senior AI Engineer (Java / Spring Boot / Kafka)",
+        "id": "arbeitnow-remote-ai-solution-architect-nurnberg-mittelfranken-435927",
+        "title": "AI Solution Architect (m/w/d)",
+        "company": "virtual7 GmbH",
+        "location": "Homeoffice",
+        "job_type": "Experienced, fulltime permanent",
+        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-ai-solution-architect-nurnberg-mittelfranken-435927",
+        "source": "Arbeitnow",
+        "published_at": "2026-11-29T12:51:32+00:00",
+        "remote": true
+    },
+    {
+        "id": "arbeitnow-remote-senior-ai-engineer-kunden-service-bern-487704",
+        "title": "Senior AI Engineer Kunden-Service",
         "company": "QuBit Consulting & Solutions AG",
         "location": "Homeoffice",
         "job_type": "Experienced, freelance",
-        "url": "https://www.arbeitnow.ch/jobs/companies/qubit-consulting-solutions-ag/remote-senior-ai-engineer-java-spring-boot-kafka-zug-zurich-luzern-bern-127031",
+        "url": "https://www.arbeitnow.ch/jobs/companies/qubit-consulting-solutions-ag/remote-senior-ai-engineer-kunden-service-bern-487704",
         "source": "Arbeitnow",
-        "published_at": "2026-11-28T06:51:30+00:00",
+        "published_at": "2026-11-29T06:31:21+00:00",
         "remote": true
     },
     {
-        "id": "arbeitnow-senior-anti-bot-scraping-engineer-london-115375",
-        "title": "Senior Anti-Bot / Scraping Engineer",
-        "company": "Adthena",
-        "location": "London I UK Remote",
+        "id": "arbeitnow-software-engineer-london-60066",
+        "title": "Software Engineer",
+        "company": "Griffin",
+        "location": "London or remote within the UK",
         "job_type": "Full Time",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/adthena/senior-anti-bot-scraping-engineer-london-115375",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/griffin/software-engineer-london-60066",
         "source": "Arbeitnow",
-        "published_at": "2026-11-29T03:43:22+00:00",
+        "published_at": "2026-11-29T12:40:12+00:00",
         "remote": false
     },
     {
-        "id": "arbeitnow-remote-principal-senior-clinical-data-scientist-400100",
-        "title": "Principal/Senior Clinical Data Scientist",
-        "company": "Precisionmedicinegroup",
+        "id": "arbeitnow-remote-senior-data-scientist-476639",
+        "title": "Senior Data Scientist",
+        "company": "Duck Duck Go",
+        "location": "Remote",
+        "job_type": "Full Time",
+        "url": "https://www.arbeitnow.com/jobs/companies/duck-duck-go/remote-senior-data-scientist-476639",
+        "source": "Arbeitnow",
+        "published_at": "2026-11-29T09:40:20+00:00",
+        "remote": true
+    },
+    {
+        "id": "arbeitnow-remote-data-scientist-enterprise-analytics-492606",
+        "title": "Data Scientist, Enterprise Analytics",
+        "company": "gitlab",
         "location": "Remote",
         "job_type": "",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/precisionmedicinegroup/remote-principal-senior-clinical-data-scientist-400100",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-data-scientist-enterprise-analytics-492606",
         "source": "Arbeitnow",
-        "published_at": "2026-11-28T21:55:18+00:00",
+        "published_at": "2026-11-29T06:55:23+00:00",
         "remote": true
-    },
-    {
-        "id": "arbeitnow-remote-senior-financial-systems-engineer-9820",
-        "title": "Senior Financial Systems Engineer (m/f/d)",
-        "company": "Berlitz",
-        "location": "Germany Remote",
-        "job_type": "Full Time",
-        "url": "https://www.arbeitnow.com/jobs/companies/berlitz/remote-senior-financial-systems-engineer-9820",
-        "source": "Arbeitnow",
-        "published_at": "2026-11-28T06:40:11+00:00",
-        "remote": false
     },
     {
         "id": "arbeitnow-senior-frontend-developer-react-typescript-designsystem-web-components-barrierefreiheit-stuttgart-139110",
@@ -77,6 +88,39 @@
         "remote": true
     },
     {
+        "id": "arbeitnow-data-business-analyst-agrarberatung-berlin-241671",
+        "title": "Data & Business Analyst – Agrarberatung (m/w/d)",
+        "company": "Claudius Wurth Agrarberatung",
+        "location": "Berlin",
+        "job_type": "Unbefristeter arbeitsvertrag, berufserfahren",
+        "url": "https://www.arbeitnow.com/jobs/companies/claudius-wurth-agrarberatung/data-business-analyst-agrarberatung-berlin-241671",
+        "source": "Arbeitnow",
+        "published_at": "2026-11-29T13:30:55+00:00",
+        "remote": true
+    },
+    {
+        "id": "arbeitnow-remote-senior-oracle-data-engineer-karlsruhe-430239",
+        "title": "Senior Oracle Data Engineer (m/w/d)",
+        "company": "virtual7 GmbH",
+        "location": "Homeoffice",
+        "job_type": "Experienced, fulltime permanent",
+        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-oracle-data-engineer-karlsruhe-430239",
+        "source": "Arbeitnow",
+        "published_at": "2026-11-29T12:51:32+00:00",
+        "remote": true
+    },
+    {
+        "id": "arbeitnow-remote-detection-security-automation-engineer-bonn-178409",
+        "title": "Detection & Security Automation Engineer (m/w/d)",
+        "company": "virtual7 GmbH",
+        "location": "Homeoffice",
+        "job_type": "Experienced, freelance",
+        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-detection-security-automation-engineer-bonn-178409",
+        "source": "Arbeitnow",
+        "published_at": "2026-11-29T12:51:32+00:00",
+        "remote": true
+    },
+    {
         "id": "greenhouse-3627828",
         "title": "Senior Product Designer",
         "company": "Coinbase",
@@ -85,17 +129,6 @@
         "url": "https://www.coinbase.com/careers/positions/8407169?gh_jid=8407169",
         "source": "Greenhouse",
         "published_at": "2026-11-28T18:52:19-05:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-remote-senior-medical-writer-principal-medical-writer-44616",
-        "title": "Senior Medical Writer/Principal Medical Writer",
-        "company": "Precisionmedicinegroup",
-        "location": "Remote",
-        "job_type": "",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/precisionmedicinegroup/remote-senior-medical-writer-principal-medical-writer-44616",
-        "source": "Arbeitnow",
-        "published_at": "2026-11-28T21:55:18+00:00",
         "remote": true
     }
 ]

@@ -22,17 +22,6 @@
         "remote": true
     },
     {
-        "id": "arbeitnow-staff-backend-engineer-search-features-apis-sabr-munich-460585",
-        "title": "Staff Backend Engineer - Search Features & APIs (SABR)",
-        "company": "Constructor",
-        "location": "Remote",
-        "job_type": "Full Time",
-        "url": "https://www.arbeitnow.com/jobs/companies/constructor/staff-backend-engineer-search-features-apis-sabr-munich-460585",
-        "source": "Arbeitnow",
-        "published_at": "2026-11-28T03:43:02+00:00",
-        "remote": false
-    },
-    {
         "id": "arbeitnow-remote-senior-ai-engineer-java-spring-boot-kafka-zug-zurich-luzern-bern-127031",
         "title": "Senior AI Engineer (Java / Spring Boot / Kafka)",
         "company": "QuBit Consulting & Solutions AG",
@@ -42,6 +31,17 @@
         "source": "Arbeitnow",
         "published_at": "2026-11-28T06:51:30+00:00",
         "remote": true
+    },
+    {
+        "id": "arbeitnow-senior-anti-bot-scraping-engineer-london-115375",
+        "title": "Senior Anti-Bot / Scraping Engineer",
+        "company": "Adthena",
+        "location": "London I UK Remote",
+        "job_type": "Full Time",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/adthena/senior-anti-bot-scraping-engineer-london-115375",
+        "source": "Arbeitnow",
+        "published_at": "2026-11-29T03:43:22+00:00",
+        "remote": false
     },
     {
         "id": "arbeitnow-remote-principal-senior-clinical-data-scientist-400100",
@@ -55,17 +55,6 @@
         "remote": true
     },
     {
-        "id": "arbeitnow-remote-lead-data-engineer-active-sc-clearance-133815",
-        "title": "Lead Data Engineer (Active SC clearance)",
-        "company": "Akersystems",
-        "location": "Remote/Home Based",
-        "job_type": "",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/akersystems/remote-lead-data-engineer-active-sc-clearance-133815",
-        "source": "Arbeitnow",
-        "published_at": "2026-11-28T18:55:18+00:00",
-        "remote": false
-    },
-    {
         "id": "arbeitnow-remote-senior-financial-systems-engineer-9820",
         "title": "Senior Financial Systems Engineer (m/f/d)",
         "company": "Berlitz",
@@ -74,17 +63,6 @@
         "url": "https://www.arbeitnow.com/jobs/companies/berlitz/remote-senior-financial-systems-engineer-9820",
         "source": "Arbeitnow",
         "published_at": "2026-11-28T06:40:11+00:00",
-        "remote": false
-    },
-    {
-        "id": "arbeitnow-remote-senior-data-scientist-118803",
-        "title": "Senior Data Scientist (m/f/d)",
-        "company": "Sport Alliance GmbH",
-        "location": "Remote (Germany)",
-        "job_type": "Full-time",
-        "url": "https://www.arbeitnow.com/jobs/companies/sport-alliance-gmbh/remote-senior-data-scientist-118803",
-        "source": "Arbeitnow",
-        "published_at": "2026-11-28T03:07:35+00:00",
         "remote": false
     },
     {
@@ -99,6 +77,17 @@
         "remote": true
     },
     {
+        "id": "greenhouse-3627828",
+        "title": "Senior Product Designer",
+        "company": "Coinbase",
+        "location": "Remote - USA",
+        "job_type": "Full Time",
+        "url": "https://www.coinbase.com/careers/positions/8407169?gh_jid=8407169",
+        "source": "Greenhouse",
+        "published_at": "2026-11-28T18:52:19-05:00",
+        "remote": true
+    },
+    {
         "id": "arbeitnow-remote-senior-medical-writer-principal-medical-writer-44616",
         "title": "Senior Medical Writer/Principal Medical Writer",
         "company": "Precisionmedicinegroup",
@@ -108,27 +97,5 @@
         "source": "Arbeitnow",
         "published_at": "2026-11-28T21:55:18+00:00",
         "remote": true
-    },
-    {
-        "id": "arbeitnow-content-writer-b2b-saas-remote-eu-uk-london-134309",
-        "title": "Content Writer (B2B SaaS, Remote - EU/UK)",
-        "company": "SaaStorm",
-        "location": "London",
-        "job_type": "Fixed-term contract, contract, professional / experienced",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/saastorm/content-writer-b2b-saas-remote-eu-uk-london-134309",
-        "source": "Arbeitnow",
-        "published_at": "2026-11-28T18:30:43+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-remote-team-lead-customer-support-272017",
-        "title": "Team Lead Customer Support (f/m/d)",
-        "company": "plancraft",
-        "location": "Remote (within Germany)",
-        "job_type": "Full Time",
-        "url": "https://www.arbeitnow.com/jobs/companies/plancraft/remote-team-lead-customer-support-272017",
-        "source": "Arbeitnow",
-        "published_at": "2026-11-28T03:43:02+00:00",
-        "remote": false
     }
 ]

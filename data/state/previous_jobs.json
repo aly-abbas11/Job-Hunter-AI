@@ -1,46 +1,24 @@
 [
     {
-        "id": "arbeitnow-ai-agent-builder-intern-student-project-3-6-months-london-91002",
-        "title": "AI Agent Builder Intern (Student Project / 3- 6 Months)",
-        "company": "Transreport Limited",
-        "location": "London",
-        "job_type": "Internship, internship, professional / experienced",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/transreport-limited/ai-agent-builder-intern-student-project-3-6-months-london-91002",
+        "id": "arbeitnow-remote-fullstack-developer-java-react-deutsch-zurich-157767",
+        "title": "Remote Fullstack Developer (Java/ React) – Deutsch)",
+        "company": "PROSTAFF Schweiz GmbH",
+        "location": "Zürich",
+        "job_type": "Unbefristeter arbeitsvertrag",
+        "url": "https://www.arbeitnow.ch/jobs/companies/prostaff-schweiz-gmbh/remote-fullstack-developer-java-react-deutsch-zurich-157767",
         "source": "Arbeitnow",
-        "published_at": "2026-11-29T18:30:51+00:00",
+        "published_at": "2026-11-29T22:00:52+00:00",
         "remote": true
     },
     {
-        "id": "arbeitnow-remote-senior-python-backend-engineer-berlin-492927",
-        "title": "Senior Python Backend Engineer (m/f/x)",
-        "company": "Makersite GmbH",
-        "location": "Remote job",
-        "job_type": "Experienced, fulltime permanent",
-        "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-python-backend-engineer-berlin-492927",
+        "id": "arbeitnow-remote-adobe-aem-forms-developer-deutsch-zurich-440705",
+        "title": "Remote Adobe AEM Forms Developer (Deutsch)",
+        "company": "PROSTAFF Schweiz GmbH",
+        "location": "Zürich",
+        "job_type": "Unbefristeter arbeitsvertrag",
+        "url": "https://www.arbeitnow.ch/jobs/companies/prostaff-schweiz-gmbh/remote-adobe-aem-forms-developer-deutsch-zurich-440705",
         "source": "Arbeitnow",
-        "published_at": "2026-11-29T21:31:24+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-lead-conversational-ai-engineer-conversational-ai-architect-gn-berlin-468666",
-        "title": "Lead Conversational AI Engineer / Conversational AI Architect (gn)",
-        "company": "Projekt 3T GmbH",
-        "location": "Berlin",
-        "job_type": "Unbefristeter arbeitsvertrag, berufserfahren",
-        "url": "https://www.arbeitnow.com/jobs/companies/projekt-3t-gmbh/lead-conversational-ai-engineer-conversational-ai-architect-gn-berlin-468666",
-        "source": "Arbeitnow",
-        "published_at": "2026-11-29T21:00:42+00:00",
-        "remote": true
-    },
-    {
-        "id": "greenhouse-3627828",
-        "title": "Senior Product Designer",
-        "company": "Coinbase",
-        "location": "Remote - USA",
-        "job_type": "Full Time",
-        "url": "https://www.coinbase.com/careers/positions/8407169?gh_jid=8407169",
-        "source": "Greenhouse",
-        "published_at": "2026-11-28T18:52:19-05:00",
+        "published_at": "2026-11-29T22:00:52+00:00",
         "remote": true
     }
 ]

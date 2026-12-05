@@ -1,14 +1,47 @@
 [
     {
-        "id": "arbeitnow-senior-ai-engineer-paris-405374",
-        "title": "Senior AI Engineer 🇪🇺",
-        "company": "Pennylane SAS",
-        "location": "All France (remote)",
-        "job_type": "Full Time",
-        "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/senior-ai-engineer-paris-405374",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-04T18:40:21+00:00",
-        "remote": false
+        "id": "ashby-0a1722e3-493a-459d-841f-523ae46ef33e",
+        "title": "Account Director, Enterprise",
+        "company": "OpenAI",
+        "location": "Remote",
+        "job_type": "FullTime, Go To Market",
+        "url": "https://jobs.ashbyhq.com/openai/0a1722e3-493a-459d-841f-523ae46ef33e",
+        "source": "Ashby",
+        "published_at": "2026-12-05T00:56:00.920000+00:00",
+        "remote": true
+    },
+    {
+        "id": "ashby-cac51f7d-d5d8-482b-96c0-beb3aabf5ff5",
+        "title": "Engineering Manager, AI for Law",
+        "company": "OpenAI",
+        "location": "Remote",
+        "job_type": "FullTime, Applied AI",
+        "url": "https://jobs.ashbyhq.com/openai/cac51f7d-d5d8-482b-96c0-beb3aabf5ff5",
+        "source": "Ashby",
+        "published_at": "2026-12-04T23:29:20.385000+00:00",
+        "remote": true
+    },
+    {
+        "id": "ashby-cc51d660-e03a-498f-bd45-44525ba3dffa",
+        "title": "Software Engineer, Safety Data Flywheel",
+        "company": "OpenAI",
+        "location": "Remote",
+        "job_type": "FullTime, Research",
+        "url": "https://jobs.ashbyhq.com/openai/cc51d660-e03a-498f-bd45-44525ba3dffa",
+        "source": "Ashby",
+        "published_at": "2026-12-04T23:03:52.380000+00:00",
+        "remote": true
+    },
+    {
+        "id": "ashby-d3a2e1c6-05b1-4fb7-a644-8f77067a3f2b",
+        "title": "Data Scientist, Experimentation Partnerships",
+        "company": "OpenAI",
+        "location": "Remote",
+        "job_type": "FullTime, Data Science",
+        "url": "https://jobs.ashbyhq.com/openai/d3a2e1c6-05b1-4fb7-a644-8f77067a3f2b",
+        "source": "Ashby",
+        "published_at": "2026-12-04T22:39:17.430000+00:00",
+        "remote": true
     },
     {
         "id": "ashby-8ddb799f-f0c7-4df8-9665-5016a1f39da3",
@@ -55,39 +88,6 @@
         "remote": true
     },
     {
-        "id": "arbeitnow-remote-technical-localization-tester-ai-ml-cybersecurity-website-uat-46085",
-        "title": "Technical Localization Tester (AI/ML & Cybersecurity) – Website UAT",
-        "company": "LILT (Production)",
-        "location": "Remote",
-        "job_type": "Contract",
-        "url": "https://www.arbeitnow.com/jobs/companies/lilt-production/remote-technical-localization-tester-ai-ml-cybersecurity-website-uat-46085",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-04T12:40:13+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-remote-technical-reviewer-ai-ml-cybersecurity-website-localization-multiple-languages-325440",
-        "title": "Technical Reviewer (AI/ML & Cybersecurity) – Website Localization | Multiple Languages",
-        "company": "LILT (Production)",
-        "location": "Remote",
-        "job_type": "Contract",
-        "url": "https://www.arbeitnow.com/jobs/companies/lilt-production/remote-technical-reviewer-ai-ml-cybersecurity-website-localization-multiple-languages-325440",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-04T12:40:13+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-ai-benchmark-engineer-native-language-specialist-dutch-remote-rotterdam-59741",
-        "title": "AI Benchmark Engineer | Native Language Specialist - Dutch - Remote",
-        "company": "LILT (Production)",
-        "location": "Netherlands (Remote)",
-        "job_type": "Contract",
-        "url": "https://www.arbeitnow.nl/jobs/companies/lilt-production/ai-benchmark-engineer-native-language-specialist-dutch-remote-rotterdam-59741",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-04T12:40:13+00:00",
-        "remote": false
-    },
-    {
         "id": "ashby-8842f4d5-dabb-4b15-a339-36ab13a6db11",
         "title": "Enablement Lead",
         "company": "OpenAI",
@@ -99,25 +99,47 @@
         "remote": true
     },
     {
-        "id": "ashby-5d258f2f-6031-477d-b49c-aabd9e4ca443",
-        "title": "Hardware Design Engineer, AI for Chip Design",
-        "company": "OpenAI",
-        "location": "Remote",
-        "job_type": "FullTime, Scaling",
-        "url": "https://jobs.ashbyhq.com/openai/5d258f2f-6031-477d-b49c-aabd9e4ca443",
-        "source": "Ashby",
-        "published_at": "2026-12-04T01:46:48.433000+00:00",
+        "id": "arbeitnow-business-developer-b2b-sales-ops-freelance-berlin-39537",
+        "title": "Business Developer B2B & Sales Ops (Freelance)",
+        "company": "AFFINITY",
+        "location": "Berlin",
+        "job_type": "Travailleur indépendant / freelance, freelance, professionnel / expérimenté",
+        "url": "https://www.arbeitnow.com/jobs/companies/affinity/business-developer-b2b-sales-ops-freelance-berlin-39537",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-04T19:00:46+00:00",
         "remote": true
     },
     {
-        "id": "ashby-fbf1b934-dd62-4fbc-b36e-aadf697572b8",
-        "title": "Program Manager, Technology Capital Builds",
-        "company": "OpenAI",
+        "id": "arbeitnow-software-engineer-security-and-compliance-london-201019",
+        "title": "Software Engineer, Security and Compliance",
+        "company": "Griffin",
+        "location": "London or remote within the UK",
+        "job_type": "Full Time",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/griffin/software-engineer-security-and-compliance-london-201019",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-05T03:43:09+00:00",
+        "remote": false
+    },
+    {
+        "id": "arbeitnow-remote-integration-engineer-emea-131240",
+        "title": "Integration Engineer (EMEA)",
+        "company": "Constructor",
         "location": "Remote",
-        "job_type": "FullTime, IT",
-        "url": "https://jobs.ashbyhq.com/openai/fbf1b934-dd62-4fbc-b36e-aadf697572b8",
-        "source": "Ashby",
-        "published_at": "2026-12-03T21:19:47.625000+00:00",
+        "job_type": "Full Time",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/constructor/remote-integration-engineer-emea-131240",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-05T03:43:08+00:00",
+        "remote": true
+    },
+    {
+        "id": "arbeitnow-remote-senior-data-scientist-research-eu-uk-berlin-48522",
+        "title": "Senior Data Scientist - Research EU/UK (m/f/x)",
+        "company": "Makersite GmbH",
+        "location": "Remote job",
+        "job_type": "Experienced, fulltime permanent",
+        "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-data-scientist-research-eu-uk-berlin-48522",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-05T00:31:41+00:00",
         "remote": true
     },
     {
@@ -165,17 +187,6 @@
         "remote": true
     },
     {
-        "id": "arbeitnow-remote-staff-data-scientist-306690",
-        "title": "Staff Data Scientist",
-        "company": "Duck Duck Go",
-        "location": "Remote",
-        "job_type": "Full Time",
-        "url": "https://www.arbeitnow.com/jobs/companies/duck-duck-go/remote-staff-data-scientist-306690",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-04T15:40:13+00:00",
-        "remote": true
-    },
-    {
         "id": "ashby-58bdebab-b544-41df-8c25-de6c7ba60723",
         "title": "Software Engineer, Observability - Logging (Japan, Singapore)",
         "company": "Supabase",
@@ -185,17 +196,6 @@
         "source": "Ashby",
         "published_at": "2026-12-04T14:52:04.353000+00:00",
         "remote": true
-    },
-    {
-        "id": "arbeitnow-remote-senior-sales-executive-mwd-software-as-a-service-458913",
-        "title": "🔥Senior Sales Executive (m|w|d) Software as a Service",
-        "company": "ANGEHEUERT GmbH",
-        "location": "Remote Deutschlandweit",
-        "job_type": "Full-time permanent, mid",
-        "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/remote-senior-sales-executive-mwd-software-as-a-service-458913",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-04T14:20:12+00:00",
-        "remote": false
     },
     {
         "id": "greenhouse-3631059",
@@ -209,113 +209,14 @@
         "remote": false
     },
     {
-        "id": "greenhouse-3490577",
-        "title": "Senior Software Engineer II - Data Infrastructure, Data Governance and Foundations Team",
-        "company": "Instacart",
-        "location": "United States - Remote",
-        "job_type": "Full Time",
-        "url": "https://instacart.careers/job/?gh_jid=8444149",
-        "source": "Greenhouse",
-        "published_at": "2026-12-03T18:01:08-05:00",
-        "remote": true
-    },
-    {
-        "id": "greenhouse-3457803",
-        "title": "Senior Software Engineer, Test Infrastructure",
-        "company": "Coinbase",
-        "location": "Remote - USA",
-        "job_type": "Full Time",
-        "url": "https://www.coinbase.com/careers/positions/7964406?gh_jid=7964406",
-        "source": "Greenhouse",
-        "published_at": "2026-12-03T17:53:34-05:00",
-        "remote": true
-    },
-    {
-        "id": "greenhouse-3650907",
-        "title": "Senior Software Engineer II - Ads Data Solutions Engineering",
-        "company": "Instacart",
-        "location": "Canada - Remote (ON, AB, BC, or NS Only)",
-        "job_type": "Full Time",
-        "url": "https://instacart.careers/job/?gh_jid=8444141",
-        "source": "Greenhouse",
-        "published_at": "2026-12-03T16:53:00-05:00",
-        "remote": true
-    },
-    {
-        "id": "greenhouse-3604105",
-        "title": "Senior Data Scientist, Platform",
-        "company": "Coinbase",
-        "location": "Remote - USA",
-        "job_type": "Full Time",
-        "url": "https://www.coinbase.com/careers/positions/8338184?gh_jid=8338184",
-        "source": "Greenhouse",
-        "published_at": "2026-12-03T16:01:52-05:00",
-        "remote": true
-    },
-    {
-        "id": "greenhouse-3618908",
-        "title": "Data Science Manager II, Search Quality & Intelligence",
-        "company": "Pinterest",
-        "location": "San Francisco, CA, US; Remote, US",
-        "job_type": "Full Time",
-        "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8384746",
-        "source": "Greenhouse",
-        "published_at": "2026-12-03T15:30:54-05:00",
-        "remote": true
-    },
-    {
-        "id": "greenhouse-3631346",
-        "title": "Data Science Manager II, Content",
-        "company": "Pinterest",
-        "location": "San Francisco, CA, US; Remote, US",
-        "job_type": "Full Time",
-        "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8414600",
-        "source": "Greenhouse",
-        "published_at": "2026-12-03T15:30:32-05:00",
-        "remote": true
-    },
-    {
-        "id": "greenhouse-3647511",
-        "title": "Cyber Defense & Response Engineer",
-        "company": "Coinbase",
-        "location": "Remote - USA",
-        "job_type": "Full Time",
-        "url": "https://www.coinbase.com/careers/positions/8439388?gh_jid=8439388",
-        "source": "Greenhouse",
-        "published_at": "2026-12-03T15:18:07-05:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-sales-engineer-key-account-manager-europe-france-united-kingdom-sweden-m-f-aylesbury-440806",
-        "title": "Sales Engineer / Key Account Manager Europe (France / United Kingdom / Sweden) – M/F",
-        "company": "ICAPE GROUP",
-        "location": "Aylesbury",
-        "job_type": "Permanent employment, professional / experienced",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/icape-group/sales-engineer-key-account-manager-europe-france-united-kingdom-sweden-m-f-aylesbury-440806",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-04T17:30:48+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-sales-engineer-key-account-manager-europe-france-united-kingdom-sweden-m-f-fontenay-aux-roses-381061",
-        "title": "Sales Engineer / Key Account Manager Europe (France / United Kingdom / Sweden) – M/F",
-        "company": "ICAPE GROUP",
-        "location": "Fontenay-aux-Roses",
-        "job_type": "Permanent employment, professional / experienced",
-        "url": "https://www.arbeitnow.fr/jobs/companies/icape-group/sales-engineer-key-account-manager-europe-france-united-kingdom-sweden-m-f-fontenay-aux-roses-381061",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-04T17:30:48+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-senior-java-developer-in-saas-startup-berlin-210706",
-        "title": "Senior Java Developer in SaaS Startup",
-        "company": "pathway solutions gmbh",
+        "id": "arbeitnow-it-berater-it-consultant-fur-datev-digitalisierung-berlin-422393",
+        "title": "IT-Berater/IT-Consultant für DATEV-Digitalisierung (m/w/d)",
+        "company": "KanzleiWerk GmbH",
         "location": "Berlin",
-        "job_type": "Permanent employment (unbefristeter arbeitsvertrag), professional / experienced",
-        "url": "https://www.arbeitnow.com/jobs/companies/pathway-solutions-gmbh/senior-java-developer-in-saas-startup-berlin-210706",
+        "job_type": "Unbefristeter arbeitsvertrag, berufserfahren",
+        "url": "https://www.arbeitnow.com/jobs/companies/kanzleiwerk-gmbh/it-berater-it-consultant-fur-datev-digitalisierung-berlin-422393",
         "source": "Arbeitnow",
-        "published_at": "2026-12-04T15:01:12+00:00",
+        "published_at": "2026-12-04T19:30:37+00:00",
         "remote": true
     },
     {
@@ -328,6 +229,61 @@
         "source": "Greenhouse",
         "published_at": "2026-12-04T01:50:11-05:00",
         "remote": false
+    },
+    {
+        "id": "ashby-71d6bbfc-95dd-4e20-9876-8f732207abc5",
+        "title": "Senior Web Designer, Growth",
+        "company": "Ramp",
+        "location": "Remote",
+        "job_type": "FullTime, Design",
+        "url": "https://jobs.ashbyhq.com/ramp/71d6bbfc-95dd-4e20-9876-8f732207abc5",
+        "source": "Ashby",
+        "published_at": "2026-12-04T22:42:02.708000+00:00",
+        "remote": true
+    },
+    {
+        "id": "ashby-0f820e50-5036-4f16-afb3-e944e524242d",
+        "title": "Staff Web Designer",
+        "company": "Ramp",
+        "location": "Remote",
+        "job_type": "FullTime, Marketing",
+        "url": "https://jobs.ashbyhq.com/ramp/0f820e50-5036-4f16-afb3-e944e524242d",
+        "source": "Ashby",
+        "published_at": "2026-12-04T22:39:25.614000+00:00",
+        "remote": true
+    },
+    {
+        "id": "ashby-506cd527-efa4-482a-8b29-e9cd06b9a0c7",
+        "title": "Senior Brand Designer, Product Launches",
+        "company": "Ramp",
+        "location": "Remote",
+        "job_type": "FullTime, Marketing",
+        "url": "https://jobs.ashbyhq.com/ramp/506cd527-efa4-482a-8b29-e9cd06b9a0c7",
+        "source": "Ashby",
+        "published_at": "2026-12-04T22:25:55.898000+00:00",
+        "remote": true
+    },
+    {
+        "id": "arbeitnow-remote-content-writer-37635",
+        "title": "Content Writer",
+        "company": "Duna",
+        "location": "Remote (Europe)",
+        "job_type": "Full Time",
+        "url": "https://www.arbeitnow.nl/jobs/companies/duna/remote-content-writer-37635",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-04T21:40:29+00:00",
+        "remote": false
+    },
+    {
+        "id": "arbeitnow-senior-game-designer-systems-economy-fully-remote-berlin-62579",
+        "title": "Senior Game Designer - Systems & Economy - Fully Remote",
+        "company": "SOFTGAMES",
+        "location": "Remote job",
+        "job_type": "Mid, freelance",
+        "url": "https://www.arbeitnow.com/jobs/companies/softgames/senior-game-designer-systems-economy-fully-remote-berlin-62579",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-04T21:31:21+00:00",
+        "remote": true
     },
     {
         "id": "arbeitnow-remote-senior-ux-ui-designer-rotterdam-345297",
@@ -363,25 +319,14 @@
         "remote": true
     },
     {
-        "id": "arbeitnow-senior-product-designer-berlin-168848",
-        "title": "Senior Product Designer",
-        "company": "Cosuno",
-        "location": "Berlin/Remote",
-        "job_type": "Full Time",
-        "url": "https://www.arbeitnow.com/jobs/companies/cosuno/senior-product-designer-berlin-168848",
+        "id": "arbeitnow-remote-technical-support-engineer-l2-paris-343391",
+        "title": "Technical Support Engineer, L2",
+        "company": "Lemonway",
+        "location": "Poste à distance",
+        "job_type": "Mid, fulltime permanent",
+        "url": "https://www.arbeitnow.fr/jobs/companies/lemonway/remote-technical-support-engineer-l2-paris-343391",
         "source": "Arbeitnow",
-        "published_at": "2026-12-04T12:40:13+00:00",
-        "remote": false
-    },
-    {
-        "id": "arbeitnow-remote-cad-implementation-application-support-engineer-public-safety-france-1750",
-        "title": "CAD Implementation / Application Support Engineer (Public Safety)",
-        "company": "Intetics 2",
-        "location": "France",
-        "job_type": "",
-        "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-cad-implementation-application-support-engineer-public-safety-france-1750",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-04T05:20:09+00:00",
+        "published_at": "2026-12-05T00:31:37+00:00",
         "remote": true
     }
 ]

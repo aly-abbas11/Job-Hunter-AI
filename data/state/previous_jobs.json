@@ -1,16 +1,5 @@
 [
     {
-        "id": "ashby-0a1722e3-493a-459d-841f-523ae46ef33e",
-        "title": "Account Director, Enterprise",
-        "company": "OpenAI",
-        "location": "Remote",
-        "job_type": "FullTime, Go To Market",
-        "url": "https://jobs.ashbyhq.com/openai/0a1722e3-493a-459d-841f-523ae46ef33e",
-        "source": "Ashby",
-        "published_at": "2026-12-05T00:56:00.920000+00:00",
-        "remote": true
-    },
-    {
         "id": "arbeitnow-remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-293150",
         "title": "Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d)",
         "company": "virtual7 GmbH",
@@ -85,6 +74,17 @@
         "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-service-mesh-engineer-linkerd-multicluster-bonn-113468",
         "source": "Arbeitnow",
         "published_at": "2026-12-05T15:31:18+00:00",
+        "remote": true
+    },
+    {
+        "id": "arbeitnow-uk-nominee-director-remote-compliance-support-role-chalkhouse-green-390882",
+        "title": "UK Nominee Director (Remote, Compliance Support Role)",
+        "company": "Emplyfy",
+        "location": "Remote job",
+        "job_type": "Entry, freelance",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/emplyfy/uk-nominee-director-remote-compliance-support-role-chalkhouse-green-390882",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-06T03:51:38+00:00",
         "remote": true
     }
 ]

@@ -1,57 +1,24 @@
 [
     {
-        "id": "arbeitnow-freelance-technical-product-owner-enterprise-ai-aws-cloud-remote-berlin-302799",
-        "title": "Freelance Technical Product Owner – Enterprise AI & AWS Cloud (m/w/d) | Remote",
-        "company": "Time to hire",
-        "location": "Berlin",
-        "job_type": "Freiberufler / selbstständiger, freelance, berufserfahren",
-        "url": "https://www.arbeitnow.com/jobs/companies/time-to-hire/freelance-technical-product-owner-enterprise-ai-aws-cloud-remote-berlin-302799",
+        "id": "arbeitnow-remote-senior-machine-learning-engineer-ml-recall-search-quality-66319",
+        "title": "Senior Machine Learning Engineer: ML Recall / Search Quality",
+        "company": "Constructor",
+        "location": "Remote",
+        "job_type": "Full Time",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/constructor/remote-senior-machine-learning-engineer-ml-recall-search-quality-66319",
         "source": "Arbeitnow",
-        "published_at": "2026-12-06T10:30:56+00:00",
+        "published_at": "2026-12-06T21:40:21+00:00",
         "remote": true
     },
     {
-        "id": "arbeitnow-remote-forward-deployed-engineer-sa-496668",
-        "title": "Forward Deployed Engineer/SA",
-        "company": "Oscilar",
-        "location": "Remote - UK",
-        "job_type": "Full Time",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/oscilar/remote-forward-deployed-engineer-sa-496668",
+        "id": "arbeitnow-remote-principal-test-engineer-cambridge-399523",
+        "title": "Principal Test Engineer",
+        "company": "VertiGIS Group",
+        "location": "Homeoffice",
+        "job_type": "Mid, fulltime permanent",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/vertigis-group/remote-principal-test-engineer-cambridge-399523",
         "source": "Arbeitnow",
-        "published_at": "2026-12-06T09:40:14+00:00",
-        "remote": false
-    },
-    {
-        "id": "arbeitnow-remote-software-engineer-treasury-21336",
-        "title": "Software Engineer, Treasury",
-        "company": "Lithic",
-        "location": "Remote - USA, Canada (British Columbia or Ontario), or Europe (Czech Republic, or Poland)",
-        "job_type": "",
-        "url": "https://www.arbeitnow.nl/jobs/companies/lithic/remote-software-engineer-treasury-21336",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-05T21:55:32+00:00",
-        "remote": false
-    },
-    {
-        "id": "arbeitnow-remote-senior-software-engineer-product-platform-334160",
-        "title": "Senior Software Engineer, Product Platform",
-        "company": "Lithic",
-        "location": "Remote - USA, Canada (British Columbia or Ontario), or Europe (Czech Republic, or Poland)",
-        "job_type": "",
-        "url": "https://www.arbeitnow.nl/jobs/companies/lithic/remote-senior-software-engineer-product-platform-334160",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-05T21:55:32+00:00",
-        "remote": false
-    },
-    {
-        "id": "arbeitnow-uk-nominee-director-remote-compliance-support-role-chalkhouse-green-390882",
-        "title": "UK Nominee Director (Remote, Compliance Support Role)",
-        "company": "Emplyfy",
-        "location": "Remote job",
-        "job_type": "Entry, freelance",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/emplyfy/uk-nominee-director-remote-compliance-support-role-chalkhouse-green-390882",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-06T03:51:38+00:00",
+        "published_at": "2026-12-06T15:31:12+00:00",
         "remote": true
     }
 ]

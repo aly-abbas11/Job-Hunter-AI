@@ -1,5 +1,49 @@
 [
     {
+        "id": "arbeitnow-senior-ai-product-manager-b2b-saas-martech-europe-amsterdam-netherlands-234067",
+        "title": "Senior AI Product Manager - B2B SaaS (Martech) - Europe",
+        "company": "Insider One",
+        "location": "Amsterdam, Netherlands",
+        "job_type": "Full-Time (Remote)",
+        "url": "https://www.arbeitnow.nl/jobs/companies/insider-one/senior-ai-product-manager-b2b-saas-martech-europe-amsterdam-netherlands-234067",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-07T03:07:06+00:00",
+        "remote": false
+    },
+    {
+        "id": "arbeitnow-sales-executive-software-real-estate-100-remote-275063",
+        "title": "Sales Executive - Software Real Estate - 100% Remote",
+        "company": "Impower",
+        "location": "Remote Germany",
+        "job_type": "Experienced, Permanent, Full time",
+        "url": "https://www.arbeitnow.com/jobs/companies/impower/sales-executive-software-real-estate-100-remote-275063",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-07T03:13:03+00:00",
+        "remote": false
+    },
+    {
+        "id": "arbeitnow-sales-executive-software-immobilienverwaltung-100-remote-434501",
+        "title": "Sales Executive - Software Immobilienverwaltung - 100% Remote",
+        "company": "Impower",
+        "location": "Remote Germany",
+        "job_type": "Experienced, Permanent, Full time",
+        "url": "https://www.arbeitnow.com/jobs/companies/impower/sales-executive-software-immobilienverwaltung-100-remote-434501",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-07T03:13:03+00:00",
+        "remote": false
+    },
+    {
+        "id": "arbeitnow-remote-ev-field-service-engineer-north-of-france-114023",
+        "title": "EV Field Service Engineer (North of France)",
+        "company": "Sungrow Europe - Welcome traveler!",
+        "location": "France - remote",
+        "job_type": "Experienced, Permanent, Full time",
+        "url": "https://www.arbeitnow.fr/jobs/companies/sungrow-europe-welcome-traveler/remote-ev-field-service-engineer-north-of-france-114023",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-07T03:12:53+00:00",
+        "remote": false
+    },
+    {
         "id": "arbeitnow-remote-senior-machine-learning-engineer-ml-recall-search-quality-66319",
         "title": "Senior Machine Learning Engineer: ML Recall / Search Quality",
         "company": "Constructor",
@@ -8,17 +52,6 @@
         "url": "https://www.arbeitnow.co.uk/jobs/companies/constructor/remote-senior-machine-learning-engineer-ml-recall-search-quality-66319",
         "source": "Arbeitnow",
         "published_at": "2026-12-06T21:40:21+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-remote-principal-test-engineer-cambridge-399523",
-        "title": "Principal Test Engineer",
-        "company": "VertiGIS Group",
-        "location": "Homeoffice",
-        "job_type": "Mid, fulltime permanent",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/vertigis-group/remote-principal-test-engineer-cambridge-399523",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-06T15:31:12+00:00",
         "remote": true
     }
 ]

@@ -1,46 +1,35 @@
 [
     {
-        "id": "arbeitnow-remote-senior-python-backend-engineer-berlin-317769",
-        "title": "Senior Python Backend Engineer (m/f/x)",
+        "id": "ashby-eb0fb75f-82f0-4906-a815-c32f3d22ad95",
+        "title": "Manager, Cyber - Applied AI Architect",
+        "company": "OpenAI",
+        "location": "Remote",
+        "job_type": "FullTime, Go To Market",
+        "url": "https://jobs.ashbyhq.com/openai/eb0fb75f-82f0-4906-a815-c32f3d22ad95",
+        "source": "Ashby",
+        "published_at": "2026-12-14T02:51:49.960000+00:00",
+        "remote": true
+    },
+    {
+        "id": "arbeitnow-remote-software-test-engineer-bern-347797",
+        "title": "Software Test Engineer",
+        "company": "SwissPeak Partners GmbH",
+        "location": "Remote job",
+        "job_type": "Experienced, fulltime permanent",
+        "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-347797",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-14T00:31:34+00:00",
+        "remote": true
+    },
+    {
+        "id": "arbeitnow-remote-senior-data-scientist-research-eu-uk-berlin-124242",
+        "title": "Senior Data Scientist - Research EU/UK (m/f/x)",
         "company": "Makersite GmbH",
         "location": "Remote job",
         "job_type": "Experienced, fulltime permanent",
-        "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-python-backend-engineer-berlin-317769",
+        "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-data-scientist-research-eu-uk-berlin-124242",
         "source": "Arbeitnow",
-        "published_at": "2026-12-12T21:31:28+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-remote-founding-product-engineer-ai-full-stack-322115",
-        "title": "Founding Product Engineer, AI & Full-stack",
-        "company": "Eleve Talent",
-        "location": "Remote",
-        "job_type": "Full Time",
-        "url": "https://www.arbeitnow.com/jobs/companies/eleve-talent/remote-founding-product-engineer-ai-full-stack-322115",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-12T18:40:10+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-remote-test-automation-engineer-258895",
-        "title": "Test Automation Engineer (f/m/d)",
-        "company": "ecosio",
-        "location": "Austria, Spain, UK, Italy, Hungary, Portugal, Croatia - Remote",
-        "job_type": "",
-        "url": "https://www.arbeitnow.com/jobs/companies/ecosio/remote-test-automation-engineer-258895",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-12T15:55:28+00:00",
-        "remote": false
-    },
-    {
-        "id": "arbeitnow-remote-ai-solution-architect-nurnberg-mittelfranken-5526",
-        "title": "AI Solution Architect (m/w/d)",
-        "company": "virtual7 GmbH",
-        "location": "Homeoffice",
-        "job_type": "Experienced, fulltime permanent",
-        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-ai-solution-architect-nurnberg-mittelfranken-5526",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-12T21:31:26+00:00",
+        "published_at": "2026-12-13T18:31:19+00:00",
         "remote": true
     },
     {
@@ -55,80 +44,14 @@
         "remote": true
     },
     {
-        "id": "arbeitnow-senior-solution-engineer-dach-bern-153525",
-        "title": "Senior Solution Engineer - DACH",
-        "company": "Sitecore",
-        "location": "Remote (CHE)",
-        "job_type": "Full Time",
-        "url": "https://www.arbeitnow.ch/jobs/companies/sitecore/senior-solution-engineer-dach-bern-153525",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-12T21:40:15+00:00",
-        "remote": false
-    },
-    {
-        "id": "arbeitnow-remote-senior-oracle-data-engineer-karlsruhe-454497",
-        "title": "Senior Oracle Data Engineer (m/w/d)",
-        "company": "virtual7 GmbH",
-        "location": "Homeoffice",
-        "job_type": "Experienced, fulltime permanent",
-        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-oracle-data-engineer-karlsruhe-454497",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-12T21:31:26+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-remote-detection-security-automation-engineer-bonn-67942",
-        "title": "Detection & Security Automation Engineer (m/w/d)",
-        "company": "virtual7 GmbH",
-        "location": "Homeoffice",
-        "job_type": "Experienced, freelance",
-        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-detection-security-automation-engineer-bonn-67942",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-12T21:31:26+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-remote-lead-software-architect-im-bereich-healthcare-gkv-karlsruhe-374990",
-        "title": "Lead Software Architect im Bereich Healthcare / GKV (m/w/d)",
-        "company": "virtual7 GmbH",
-        "location": "Homeoffice",
-        "job_type": "Experienced, fulltime permanent",
-        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-lead-software-architect-im-bereich-healthcare-gkv-karlsruhe-374990",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-12T21:31:26+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-web-developer-full-time-berlin-377627",
-        "title": "Web Developer | Full Time (m/w/d)",
-        "company": "CONROO GmbH",
+        "id": "arbeitnow-ux-ui-designer-e-commerce-cro-berlin-348584",
+        "title": "UX/UI Designer (m/w/d) – E-Commerce & CRO",
+        "company": "Sectionheroes",
         "location": "Berlin",
-        "job_type": "Permanent employment (unbefristeter arbeitsvertrag), professional / experienced",
-        "url": "https://www.arbeitnow.com/jobs/companies/conroo-gmbh/web-developer-full-time-berlin-377627",
+        "job_type": "Unbefristeter arbeitsvertrag, berufseinstieg",
+        "url": "https://www.arbeitnow.com/jobs/companies/sectionheroes/ux-ui-designer-e-commerce-cro-berlin-348584",
         "source": "Arbeitnow",
-        "published_at": "2026-12-12T19:30:32+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-remote-selbststandiger-handelsvertreter-vertrieb-landwirtschaftliche-software-munchen-434664",
-        "title": "selbstständiger Handelsvertreter (m/w/d) Vertrieb landwirtschaftliche Software",
-        "company": "Wimex-Gruppe",
-        "location": "Homeoffice",
-        "job_type": "Entry, freelance",
-        "url": "https://www.arbeitnow.com/jobs/companies/wimex-gruppe/remote-selbststandiger-handelsvertreter-vertrieb-landwirtschaftliche-software-munchen-434664",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-12T18:31:20+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-senior-social-media-managerin-berlin-39515",
-        "title": "Senior Social Media Manager:in (m/w/d)",
-        "company": "brandneo GmbH",
-        "location": "Berlin",
-        "job_type": "Unbefristeter arbeitsvertrag, teamleitung",
-        "url": "https://www.arbeitnow.com/jobs/companies/brandneo-gmbh/senior-social-media-managerin-berlin-39515",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-12T16:00:48+00:00",
+        "published_at": "2026-12-13T11:30:43+00:00",
         "remote": true
     }
 ]

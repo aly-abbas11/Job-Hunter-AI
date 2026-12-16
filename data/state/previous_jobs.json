@@ -22,6 +22,61 @@
         "remote": true
     },
     {
+        "id": "ashby-da8aa611-c76f-4a75-a02b-012c57be2ec6",
+        "title": "Account Director, Enterprise - Italy",
+        "company": "OpenAI",
+        "location": "Remote",
+        "job_type": "FullTime, Go To Market",
+        "url": "https://jobs.ashbyhq.com/openai/da8aa611-c76f-4a75-a02b-012c57be2ec6",
+        "source": "Ashby",
+        "published_at": "2026-12-16T16:24:51.476000+00:00",
+        "remote": true
+    },
+    {
+        "id": "ashby-68f7a874-d124-4a13-a65d-768053303824",
+        "title": "Client Partner, Ads Solutions - QSR",
+        "company": "OpenAI",
+        "location": "Remote",
+        "job_type": "FullTime, Go To Market",
+        "url": "https://jobs.ashbyhq.com/openai/68f7a874-d124-4a13-a65d-768053303824",
+        "source": "Ashby",
+        "published_at": "2026-12-16T15:48:12.358000+00:00",
+        "remote": true
+    },
+    {
+        "id": "ashby-5b37b1ff-405c-4f2c-8c26-abc8aa96cfcf",
+        "title": "Account Director, Large Enterprise (ASEAN)",
+        "company": "OpenAI",
+        "location": "Remote",
+        "job_type": "FullTime, Go To Market",
+        "url": "https://jobs.ashbyhq.com/openai/5b37b1ff-405c-4f2c-8c26-abc8aa96cfcf",
+        "source": "Ashby",
+        "published_at": "2026-12-16T14:21:50.040000+00:00",
+        "remote": true
+    },
+    {
+        "id": "ashby-4948533f-1df6-49f7-af9e-a2da0e02ebca",
+        "title": "Data Scientist, Capacity Analysis & Tooling",
+        "company": "OpenAI",
+        "location": "Remote",
+        "job_type": "FullTime, Scaling",
+        "url": "https://jobs.ashbyhq.com/openai/4948533f-1df6-49f7-af9e-a2da0e02ebca",
+        "source": "Ashby",
+        "published_at": "2026-12-16T13:05:25.865000+00:00",
+        "remote": true
+    },
+    {
+        "id": "arbeitnow-remote-pre-sales-technical-edi-solutions-engineer-with-german-or-spanish-374364",
+        "title": "Pre-sales Technical EDI Solutions Engineer (f/m/d) - with German or Spanish",
+        "company": "ecosio",
+        "location": "Austria, Germany, Spain, Italy, Hungary, Portugal, Croatia, France - Remote",
+        "job_type": "",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/ecosio/remote-pre-sales-technical-edi-solutions-engineer-with-german-or-spanish-374364",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-16T09:55:25+00:00",
+        "remote": false
+    },
+    {
         "id": "ashby-795dbbc9-998d-4c9e-885a-5598553a186c",
         "title": "Data Scientist, Forward Deployed Engineering",
         "company": "OpenAI",
@@ -30,6 +85,17 @@
         "url": "https://jobs.ashbyhq.com/openai/795dbbc9-998d-4c9e-885a-5598553a186c",
         "source": "Ashby",
         "published_at": "2026-12-15T23:15:39.588000+00:00",
+        "remote": true
+    },
+    {
+        "id": "greenhouse-6598313002",
+        "title": "Staff Solutions Architect AI Subject Matter Expert - Public Sector",
+        "company": "GitLab",
+        "location": "Remote, United States",
+        "job_type": "Full Time",
+        "url": "https://job-boards.greenhouse.io/gitlab/jobs/8976711002",
+        "source": "Greenhouse",
+        "published_at": "2026-12-15T17:39:37-05:00",
         "remote": true
     },
     {
@@ -88,17 +154,6 @@
         "remote": true
     },
     {
-        "id": "arbeitnow-remote-customs-ai-integration-automation-engineer-france-lyon-64556",
-        "title": "Customs AI Integration & Automation Engineer (France)",
-        "company": "Customs Support Group",
-        "location": "Remote job",
-        "job_type": "Experienced, fulltime permanent",
-        "url": "https://www.arbeitnow.fr/jobs/companies/customs-support-group/remote-customs-ai-integration-automation-engineer-france-lyon-64556",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-15T18:31:30+00:00",
-        "remote": true
-    },
-    {
         "id": "ashby-a4453a40-6853-4361-a7c0-99accafae797",
         "title": "Technical Sales Enablement Lead, Applied AI Architecture EMEA",
         "company": "OpenAI",
@@ -110,47 +165,25 @@
         "remote": true
     },
     {
-        "id": "ashby-a2321d29-953b-4246-bdf3-f1e4168aa338",
-        "title": "GTM Strategy & Operations, Technical Success (AAA)",
-        "company": "OpenAI",
-        "location": "Remote",
-        "job_type": "FullTime, Go To Market",
-        "url": "https://jobs.ashbyhq.com/openai/a2321d29-953b-4246-bdf3-f1e4168aa338",
-        "source": "Ashby",
-        "published_at": "2026-12-15T16:38:27.342000+00:00",
+        "id": "greenhouse-6599520002",
+        "title": "Senior Backend Engineer",
+        "company": "GitLab",
+        "location": "Remote, Poland",
+        "job_type": "Full Time",
+        "url": "https://job-boards.greenhouse.io/gitlab/jobs/8979358002",
+        "source": "Greenhouse",
+        "published_at": "2026-12-16T09:26:13-05:00",
         "remote": true
     },
     {
-        "id": "ashby-4dc968e0-933f-4081-a84f-c7597e92ad48",
-        "title": "Technical Enablement Lead, AI Deployment, EMEA",
-        "company": "OpenAI",
-        "location": "Remote",
-        "job_type": "FullTime, Go To Market",
-        "url": "https://jobs.ashbyhq.com/openai/4dc968e0-933f-4081-a84f-c7597e92ad48",
-        "source": "Ashby",
-        "published_at": "2026-12-15T10:06:33.555000+00:00",
-        "remote": true
-    },
-    {
-        "id": "ashby-ede45956-201e-4f46-b149-9952753cae25",
-        "title": "Manager, Applied AI Architects",
-        "company": "OpenAI",
-        "location": "Remote",
-        "job_type": "FullTime, Go To Market",
-        "url": "https://jobs.ashbyhq.com/openai/ede45956-201e-4f46-b149-9952753cae25",
-        "source": "Ashby",
-        "published_at": "2026-12-15T07:10:37.730000+00:00",
-        "remote": true
-    },
-    {
-        "id": "ashby-e9551d67-d247-483f-8e5b-1d6002ce9f3a",
-        "title": "Data Engineer, Capacity Analysis & Tooling",
-        "company": "OpenAI",
-        "location": "Remote",
-        "job_type": "FullTime, Scaling",
-        "url": "https://jobs.ashbyhq.com/openai/e9551d67-d247-483f-8e5b-1d6002ce9f3a",
-        "source": "Ashby",
-        "published_at": "2026-12-15T02:09:26.891000+00:00",
+        "id": "arbeitnow-freelance-qa-engineer-drupal-and-accessibility-part-time-remote-berlin-15848",
+        "title": "Freelance QA Engineer, Drupal and Accessibility (m/f/d), part-time, remote",
+        "company": "B-works",
+        "location": "Berlin",
+        "job_type": "Freelancer / independent contractor, freelance, professional / experienced",
+        "url": "https://www.arbeitnow.com/jobs/companies/b-works/freelance-qa-engineer-drupal-and-accessibility-part-time-remote-berlin-15848",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-16T14:17:30+00:00",
         "remote": true
     },
     {
@@ -187,47 +220,47 @@
         "remote": true
     },
     {
-        "id": "greenhouse-3631787",
-        "title": "Backend Product Software Engineer, Product Trust",
-        "company": "Dropbox",
-        "location": "Remote - US: Select locations",
+        "id": "arbeitnow-ai-project-manager-munich-326013",
+        "title": "AI & Project Manager (m/w/d)",
+        "company": "Alphapet Ventures GmbH",
+        "location": "Munich",
+        "job_type": "Unbefristeter arbeitsvertrag, teamleitung",
+        "url": "https://www.arbeitnow.com/jobs/companies/alphapet-ventures-gmbh/ai-project-manager-munich-326013",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-16T14:00:42+00:00",
+        "remote": true
+    },
+    {
+        "id": "greenhouse-3679312",
+        "title": "Senior Sales Engineer - Majors (Germany)",
+        "company": "Datadog",
+        "location": "Germany, Remote",
         "job_type": "Full Time",
-        "url": "https://jobs.dropbox.com/listing/8415561?gh_jid=8415561",
+        "url": "https://careers.datadoghq.com/detail/8487835/?gh_jid=8487835",
         "source": "Greenhouse",
-        "published_at": "2026-12-15T09:52:16-05:00",
+        "published_at": "2026-12-16T11:29:27-05:00",
         "remote": true
     },
     {
-        "id": "arbeitnow-ai-online-growth-marketing-manager-fur-tax-saas-startup-berlin-312441",
-        "title": "AI Online Growth Marketing Manager (m/w/d) für Tax SaaS Startup",
-        "company": "Boring.legal GmbH",
+        "id": "arbeitnow-freelance-devops-engineer-drupal-hosting-and-ci-cd-part-time-remote-berlin-69098",
+        "title": "Freelance DevOps Engineer, Drupal Hosting and CI/CD (m/f/d), part-time, remote",
+        "company": "B-works",
         "location": "Berlin",
-        "job_type": "Unbefristeter arbeitsvertrag, teamleitung",
-        "url": "https://www.arbeitnow.com/jobs/companies/boringlegal-gmbh/ai-online-growth-marketing-manager-fur-tax-saas-startup-berlin-312441",
+        "job_type": "Freelancer / independent contractor, freelance, professional / experienced",
+        "url": "https://www.arbeitnow.com/jobs/companies/b-works/freelance-devops-engineer-drupal-hosting-and-ci-cd-part-time-remote-berlin-69098",
         "source": "Arbeitnow",
-        "published_at": "2026-12-15T17:30:54+00:00",
+        "published_at": "2026-12-16T14:17:30+00:00",
         "remote": true
     },
     {
-        "id": "arbeitnow-growth-manager-ai-online-marketing-fur-tax-saas-startup-berlin-425945",
-        "title": "Growth Manager - AI Online Marketing (m/w/d) für Tax SaaS Startup",
-        "company": "Boring.legal GmbH",
+        "id": "arbeitnow-freelance-senior-drupal-front-end-developer-remote-berlin-110898",
+        "title": "Freelance Senior Drupal Front-end Developer (m/f/d), remote",
+        "company": "B-works",
         "location": "Berlin",
-        "job_type": "Unbefristeter arbeitsvertrag, teamleitung",
-        "url": "https://www.arbeitnow.com/jobs/companies/boringlegal-gmbh/growth-manager-ai-online-marketing-fur-tax-saas-startup-berlin-425945",
+        "job_type": "Freelancer / independent contractor, freelance, professional / experienced",
+        "url": "https://www.arbeitnow.com/jobs/companies/b-works/freelance-senior-drupal-front-end-developer-remote-berlin-110898",
         "source": "Arbeitnow",
-        "published_at": "2026-12-15T17:30:54+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-working-student-ai-developer-berlin-277420",
-        "title": "Working Student (m/w/d) – AI Developer",
-        "company": "Cyber Insight GmbH",
-        "location": "Berlin",
-        "job_type": "Working student (werkstudent), working student, no experience required / student",
-        "url": "https://www.arbeitnow.com/jobs/companies/cyber-insight-gmbh/working-student-ai-developer-berlin-277420",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-15T17:00:46+00:00",
+        "published_at": "2026-12-16T14:17:29+00:00",
         "remote": true
     },
     {
@@ -242,17 +275,6 @@
         "remote": true
     },
     {
-        "id": "greenhouse-6598313002",
-        "title": "Staff Forward Deployed Engineer",
-        "company": "GitLab",
-        "location": "Remote",
-        "job_type": "Full Time",
-        "url": "https://job-boards.greenhouse.io/gitlab/jobs/8976711002",
-        "source": "Greenhouse",
-        "published_at": "2026-12-15T17:39:37-05:00",
-        "remote": true
-    },
-    {
         "id": "ashby-a8041e0e-350e-47d0-9190-454089216fb8",
         "title": "Solutions Engineer",
         "company": "Linear",
@@ -261,17 +283,6 @@
         "url": "https://jobs.ashbyhq.com/linear/a8041e0e-350e-47d0-9190-454089216fb8",
         "source": "Ashby",
         "published_at": "2026-12-15T22:12:25.737000+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-senior-data-engineer-deutschlandweit-remote-oder-hybrid-in-berlin-102460",
-        "title": "(Senior) Data Engineer (w/m/d) - deutschlandweit remote oder hybrid in Berlin",
-        "company": "Arsipa GmbH",
-        "location": "Homeoffice",
-        "job_type": "Experienced, fulltime permanent",
-        "url": "https://www.arbeitnow.com/jobs/companies/arsipa-gmbh/senior-data-engineer-deutschlandweit-remote-oder-hybrid-in-berlin-102460",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-15T21:31:44+00:00",
         "remote": true
     },
     {
@@ -297,17 +308,6 @@
         "remote": true
     },
     {
-        "id": "arbeitnow-remote-senior-uicc-euicc-esim-engineer-344013",
-        "title": "Senior UICC/eUICC/eSIM Engineer",
-        "company": "emnify",
-        "location": "Berlin, DACH remote, Poland Remote",
-        "job_type": "",
-        "url": "https://www.arbeitnow.com/jobs/companies/emnify/remote-senior-uicc-euicc-esim-engineer-344013",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-15T18:55:28+00:00",
-        "remote": false
-    },
-    {
         "id": "greenhouse-3670998",
         "title": "Enterprise Sales Engineer",
         "company": "Datadog",
@@ -319,113 +319,47 @@
         "remote": true
     },
     {
-        "id": "greenhouse-3674644",
-        "title": "Senior Software Engineer, Consumer - Onboarding",
-        "company": "Coinbase",
-        "location": "Remote - Singapore",
-        "job_type": "Full Time",
-        "url": "https://www.coinbase.com/careers/positions/8475722?gh_jid=8475722",
-        "source": "Greenhouse",
-        "published_at": "2026-12-15T10:29:38-05:00",
-        "remote": true
-    },
-    {
-        "id": "ashby-620bcab3-787c-4ffe-bd37-5d45e209925e",
-        "title": "API Engineer",
-        "company": "Supabase",
-        "location": "Remote",
-        "job_type": "FullTime, Engineering",
-        "url": "https://jobs.ashbyhq.com/supabase/620bcab3-787c-4ffe-bd37-5d45e209925e",
-        "source": "Ashby",
-        "published_at": "2026-12-15T10:38:26.955000+00:00",
-        "remote": true
-    },
-    {
-        "id": "greenhouse-3392925",
-        "title": "Senior Machine Learning Platform Engineer",
-        "company": "Reddit",
-        "location": "Remote - United States",
-        "job_type": "Full Time",
-        "url": "https://job-boards.greenhouse.io/reddit/jobs/8486996",
-        "source": "Greenhouse",
-        "published_at": "2026-12-15T02:29:35-05:00",
-        "remote": true
-    },
-    {
-        "id": "greenhouse-3392925",
-        "title": "Machine Learning Platform Engineer",
-        "company": "Reddit",
-        "location": "Remote - United States",
-        "job_type": "Full Time",
-        "url": "https://job-boards.greenhouse.io/reddit/jobs/8486997",
-        "source": "Greenhouse",
-        "published_at": "2026-12-15T02:29:32-05:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-devops-engineer-munich-157967",
-        "title": "DevOps Engineer (m/w/d)",
-        "company": "Alphapet Ventures GmbH",
-        "location": "Berlin",
-        "job_type": "Unbefristeter arbeitsvertrag, berufserfahren",
-        "url": "https://www.arbeitnow.com/jobs/companies/alphapet-ventures-gmbh/devops-engineer-munich-157967",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-15T22:47:18+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-devops-engineer-munich-83365",
-        "title": "DevOps Engineer (m/f/d)",
-        "company": "Alphapet Ventures GmbH",
-        "location": "Berlin",
-        "job_type": "Permanent employment (unbefristeter arbeitsvertrag), professional / experienced",
-        "url": "https://www.arbeitnow.com/jobs/companies/alphapet-ventures-gmbh/devops-engineer-munich-83365",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-15T22:47:16+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-devops-engineer-munich-448766",
+        "id": "arbeitnow-devops-engineer-munich-354506",
         "title": "DevOps Engineer (m/f/d)",
         "company": "Alphapet Ventures GmbH",
         "location": "Munich",
         "job_type": "Permanent employment, professional / experienced",
-        "url": "https://www.arbeitnow.com/jobs/companies/alphapet-ventures-gmbh/devops-engineer-munich-448766",
+        "url": "https://www.arbeitnow.com/jobs/companies/alphapet-ventures-gmbh/devops-engineer-munich-354506",
         "source": "Arbeitnow",
-        "published_at": "2026-12-15T19:30:37+00:00",
+        "published_at": "2026-12-16T14:00:42+00:00",
         "remote": true
     },
     {
-        "id": "arbeitnow-devops-engineer-munich-252446",
-        "title": "DevOps Engineer (m/w/d)",
-        "company": "Alphapet Ventures GmbH",
-        "location": "Munich",
-        "job_type": "Unbefristeter arbeitsvertrag, berufserfahren",
-        "url": "https://www.arbeitnow.com/jobs/companies/alphapet-ventures-gmbh/devops-engineer-munich-252446",
+        "id": "arbeitnow-data-ml-engineer-music-data-infrastructure-intelligence-lucerne-239336",
+        "title": "Data & ML Engineer – Music Data Infrastructure & Intelligence",
+        "company": "nowon AG",
+        "location": "Lucerne",
+        "job_type": "Permanent employment, professional / experienced",
+        "url": "https://www.arbeitnow.ch/jobs/companies/nowon-ag/data-ml-engineer-music-data-infrastructure-intelligence-lucerne-239336",
         "source": "Arbeitnow",
-        "published_at": "2026-12-15T19:30:37+00:00",
+        "published_at": "2026-12-16T12:32:03+00:00",
         "remote": true
     },
     {
-        "id": "greenhouse-3671821",
-        "title": "Associate Creative Director, Copywriter",
-        "company": "Coinbase",
-        "location": "Remote - USA",
-        "job_type": "Full Time",
-        "url": "https://www.coinbase.com/careers/positions/8470800?gh_jid=8470800",
-        "source": "Greenhouse",
-        "published_at": "2026-12-15T12:45:37-05:00",
+        "id": "ashby-1e45143e-df24-470c-b3e7-68b7da5330b0",
+        "title": "Technical Program Manager, Hardware NPI Lab Operations & Support",
+        "company": "OpenAI",
+        "location": "Remote",
+        "job_type": "FullTime, Scaling",
+        "url": "https://jobs.ashbyhq.com/openai/1e45143e-df24-470c-b3e7-68b7da5330b0",
+        "source": "Ashby",
+        "published_at": "2026-12-16T12:03:14.693000+00:00",
         "remote": true
     },
     {
-        "id": "arbeitnow-social-media-managerin-gn-berlin-421396",
-        "title": "Social Media Manager:in (gn)",
-        "company": "Intermate Media GmbH",
-        "location": "Berlin",
-        "job_type": "Unbefristeter arbeitsvertrag, berufserfahren",
-        "url": "https://www.arbeitnow.com/jobs/companies/intermate-media-gmbh/social-media-managerin-gn-berlin-421396",
+        "id": "arbeitnow-freelance-senior-typescript-nextjs-engineers-german-c1-front-end-back-end-ops-ux-ui-london-398635",
+        "title": "Freelance Senior TypeScript / Next.js Engineers (m/f/d), German C1: front end, back end, ops, UX/UI",
+        "company": "B-works",
+        "location": "London",
+        "job_type": "Freelancer / independent contractor, freelance, professional / experienced",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/b-works/freelance-senior-typescript-nextjs-engineers-german-c1-front-end-back-end-ops-ux-ui-london-398635",
         "source": "Arbeitnow",
-        "published_at": "2026-12-15T19:47:22+00:00",
+        "published_at": "2026-12-16T11:00:52+00:00",
         "remote": true
     }
 ]

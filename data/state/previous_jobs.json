@@ -1,5 +1,16 @@
 [
     {
+        "id": "greenhouse-6603308002",
+        "title": "Senior Backend Engineer (Python), AI Platform: AI Model Services",
+        "company": "GitLab",
+        "location": "Remote, Poland; Remote, United Kingdom",
+        "job_type": "Full Time",
+        "url": "https://job-boards.greenhouse.io/gitlab/jobs/8988355002",
+        "source": "Greenhouse",
+        "published_at": "2026-12-17T06:48:45-05:00",
+        "remote": true
+    },
+    {
         "id": "greenhouse-3679463",
         "title": "Data Science PhD Intern",
         "company": "Instacart",
@@ -8,17 +19,6 @@
         "url": "https://instacart.careers/job/?gh_jid=8488275",
         "source": "Greenhouse",
         "published_at": "2026-12-16T18:01:23-05:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-remote-senior-python-backend-engineer-berlin-410738",
-        "title": "Senior Python Backend Engineer (m/f/x)",
-        "company": "Makersite GmbH",
-        "location": "Remote job",
-        "job_type": "Experienced, fulltime permanent",
-        "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-python-backend-engineer-berlin-410738",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-17T00:31:29+00:00",
         "remote": true
     },
     {
@@ -77,48 +77,26 @@
         "remote": true
     },
     {
-        "id": "arbeitnow-remote-senior-application-security-engineer-all-genders-berlin-332780",
-        "title": "Senior Application Security Engineer (all genders)",
-        "company": "Distribusion Technologies",
-        "location": "Remote job",
-        "job_type": "Experienced, fulltime permanent",
-        "url": "https://www.arbeitnow.com/jobs/companies/distribusion-technologies/remote-senior-application-security-engineer-all-genders-berlin-332780",
+        "id": "arbeitnow-senior-typescript-engineer-customer-data-integrations-munich-109038",
+        "title": "Senior TypeScript Engineer: Customer Data Integrations",
+        "company": "Constructor",
+        "location": "Remote",
+        "job_type": "Full Time",
+        "url": "https://www.arbeitnow.com/jobs/companies/constructor/senior-typescript-engineer-customer-data-integrations-munich-109038",
         "source": "Arbeitnow",
-        "published_at": "2026-12-17T00:31:33+00:00",
+        "published_at": "2026-12-17T09:40:23+00:00",
+        "remote": false
+    },
+    {
+        "id": "arbeitnow-remote-senior-sales-engineer-majors-germany-176094",
+        "title": "Senior Sales Engineer - Majors (Germany)",
+        "company": "Datadog",
+        "location": "Remote",
+        "job_type": "",
+        "url": "https://www.arbeitnow.com/jobs/companies/datadog/remote-senior-sales-engineer-majors-germany-176094",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-17T03:55:19+00:00",
         "remote": true
-    },
-    {
-        "id": "arbeitnow-remote-solutions-engineer-407887",
-        "title": "Solutions Engineer",
-        "company": "360Learning",
-        "location": "Paris, Remote",
-        "job_type": "Full Time",
-        "url": "https://www.arbeitnow.fr/jobs/companies/360learning/remote-solutions-engineer-407887",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-17T00:08:18+00:00",
-        "remote": false
-    },
-    {
-        "id": "arbeitnow-remote-software-engineer-454145",
-        "title": "Software Engineer",
-        "company": "360Learning",
-        "location": "Paris, Remote",
-        "job_type": "Full Time",
-        "url": "https://www.arbeitnow.fr/jobs/companies/360learning/remote-software-engineer-454145",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-17T00:08:18+00:00",
-        "remote": false
-    },
-    {
-        "id": "arbeitnow-remote-analytics-engineer-352840",
-        "title": "Analytics Engineer",
-        "company": "360Learning",
-        "location": "Paris, Remote",
-        "job_type": "Full Time",
-        "url": "https://www.arbeitnow.fr/jobs/companies/360learning/remote-analytics-engineer-352840",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-17T00:08:18+00:00",
-        "remote": false
     },
     {
         "id": "greenhouse-3594727",
@@ -143,25 +121,36 @@
         "remote": true
     },
     {
-        "id": "arbeitnow-senior-go-kubernetes-platform-engineer-freelance-remote-bonn-308349",
-        "title": "Senior Go / Kubernetes Platform Engineer (m/f/d) – Freelance, Remote",
-        "company": "Sidekick Network GmbH & Co. KG",
-        "location": "Bonn",
-        "job_type": "Freelancer / independent contractor, freelance, professional / experienced",
-        "url": "https://www.arbeitnow.com/jobs/companies/sidekick-network-gmbh-co-kg/senior-go-kubernetes-platform-engineer-freelance-remote-bonn-308349",
+        "id": "arbeitnow-remote-senior-account-executive-mwdsaas-embedded-software-hannover-287593",
+        "title": "⚡Senior Account Executive (m|w|d)⚡SaaS + Embedded Software ⚡",
+        "company": "ANGEHEUERT GmbH",
+        "location": "Homeoffice",
+        "job_type": "Mid, fulltime permanent",
+        "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/remote-senior-account-executive-mwdsaas-embedded-software-hannover-287593",
         "source": "Arbeitnow",
-        "published_at": "2026-12-16T15:30:51+00:00",
+        "published_at": "2026-12-17T09:31:59+00:00",
         "remote": true
     },
     {
-        "id": "arbeitnow-istqb-advanced-level-softwaretester-qa-engineer-test-analyst-web-fokus-berlin-257374",
-        "title": "(ISTQB Advanced Level) Softwaretester / QA Engineer / Test Analyst • Web-Fokus *",
-        "company": "Ilias Vassiliou & Team / headhunter.digital / Recruiting für Digital, Sales, IT, KI, Automation",
-        "location": "Berlin",
-        "job_type": "Unbefristeter arbeitsvertrag, berufserfahren",
-        "url": "https://www.arbeitnow.com/jobs/companies/ilias-vassiliou-team-headhunterdigital-recruiting-fur-digital-sales-it-ki-automation/istqb-advanced-level-softwaretester-qa-engineer-test-analyst-web-fokus-berlin-257374",
+        "id": "arbeitnow-remote-senior-account-executive-mwdsaas-embedded-software-karlsruhe-21083",
+        "title": "⚡Senior Account Executive (m|w|d)⚡SaaS + Embedded Software",
+        "company": "ANGEHEUERT GmbH",
+        "location": "Homeoffice",
+        "job_type": "Mid, fulltime permanent",
+        "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/remote-senior-account-executive-mwdsaas-embedded-software-karlsruhe-21083",
         "source": "Arbeitnow",
-        "published_at": "2026-12-16T16:30:54+00:00",
+        "published_at": "2026-12-17T09:31:59+00:00",
+        "remote": true
+    },
+    {
+        "id": "arbeitnow-remote-sales-engineer-dach-region-switzerland-482925",
+        "title": "Sales Engineer (DACH Region)",
+        "company": "Fortanix",
+        "location": "Switzerland",
+        "job_type": "",
+        "url": "https://www.arbeitnow.ch/jobs/companies/fortanix/remote-sales-engineer-dach-region-switzerland-482925",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-17T06:20:19+00:00",
         "remote": true
     },
     {
@@ -173,39 +162,6 @@
         "url": "https://www.arbeitnow.fr/jobs/companies/hilobyaktiia/remote-machine-learning-engineer-france-472805",
         "source": "Arbeitnow",
         "published_at": "2026-12-17T02:20:19+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-remote-machine-learning-engineer-germany-122102",
-        "title": "Machine Learning Engineer (m/f/d)",
-        "company": "Hilobyaktiia",
-        "location": "Germany",
-        "job_type": "Full time",
-        "url": "https://www.arbeitnow.com/jobs/companies/hilobyaktiia/remote-machine-learning-engineer-germany-122102",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-17T00:20:03+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-remote-senior-data-engineer-berlin-449540",
-        "title": "Senior Data Engineer (w/m/d) - Berlin",
-        "company": "Arsipa GmbH",
-        "location": "Homeoffice",
-        "job_type": "Experienced, fulltime permanent",
-        "url": "https://www.arbeitnow.com/jobs/companies/arsipa-gmbh/remote-senior-data-engineer-berlin-449540",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-16T21:31:44+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-devops-engineer-munich-345668",
-        "title": "DevOps Engineer (m/w/d)",
-        "company": "Alphapet Ventures GmbH",
-        "location": "Munich",
-        "job_type": "Unbefristeter arbeitsvertrag, berufserfahren",
-        "url": "https://www.arbeitnow.com/jobs/companies/alphapet-ventures-gmbh/devops-engineer-munich-345668",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-16T17:00:49+00:00",
         "remote": true
     },
     {
@@ -231,17 +187,6 @@
         "remote": true
     },
     {
-        "id": "ashby-1e45143e-df24-470c-b3e7-68b7da5330b0",
-        "title": "Technical Program Manager, Hardware NPI Lab Operations & Support",
-        "company": "OpenAI",
-        "location": "Remote",
-        "job_type": "FullTime, Scaling",
-        "url": "https://jobs.ashbyhq.com/openai/1e45143e-df24-470c-b3e7-68b7da5330b0",
-        "source": "Ashby",
-        "published_at": "2026-12-16T12:03:14.693000+00:00",
-        "remote": true
-    },
-    {
         "id": "greenhouse-6602999002",
         "title": "Senior UX Designer, Marketing",
         "company": "GitLab",
@@ -250,6 +195,28 @@
         "url": "https://job-boards.greenhouse.io/gitlab/jobs/8987667002",
         "source": "Greenhouse",
         "published_at": "2026-12-16T11:51:18-05:00",
+        "remote": true
+    },
+    {
+        "id": "arbeitnow-content-assistenz-fur-videoschnitt-social-media-und-seo-berlin-448891",
+        "title": "Content-Assistenz für Videoschnitt, Social Media und SEO (m/w/d)",
+        "company": "Convact",
+        "location": "Berlin",
+        "job_type": "Unbefristeter arbeitsvertrag, berufseinstieg",
+        "url": "https://www.arbeitnow.com/jobs/companies/convact/content-assistenz-fur-videoschnitt-social-media-und-seo-berlin-448891",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-17T09:01:08+00:00",
+        "remote": true
+    },
+    {
+        "id": "arbeitnow-marketingassistenz-fur-seo-social-media-berlin-66464",
+        "title": "Marketingassistenz für SEO & Social Media (m/w/d)",
+        "company": "Convact",
+        "location": "Berlin",
+        "job_type": "Unbefristeter arbeitsvertrag, berufseinstieg",
+        "url": "https://www.arbeitnow.com/jobs/companies/convact/marketingassistenz-fur-seo-social-media-berlin-66464",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-17T09:01:07+00:00",
         "remote": true
     }
 ]

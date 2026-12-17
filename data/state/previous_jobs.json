@@ -11,6 +11,17 @@
         "remote": true
     },
     {
+        "id": "arbeitnow-remote-senior-python-backend-engineer-berlin-410738",
+        "title": "Senior Python Backend Engineer (m/f/x)",
+        "company": "Makersite GmbH",
+        "location": "Remote job",
+        "job_type": "Experienced, fulltime permanent",
+        "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-python-backend-engineer-berlin-410738",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-17T00:31:29+00:00",
+        "remote": true
+    },
+    {
         "id": "ashby-da8aa611-c76f-4a75-a02b-012c57be2ec6",
         "title": "Account Director, Enterprise - Italy",
         "company": "OpenAI",
@@ -66,37 +77,59 @@
         "remote": true
     },
     {
-        "id": "greenhouse-3575466",
-        "title": "Backend Engineer III, User Safety",
-        "company": "Reddit",
-        "location": "Remote - United States",
-        "job_type": "Full Time",
-        "url": "https://job-boards.greenhouse.io/reddit/jobs/8263445",
-        "source": "Greenhouse",
-        "published_at": "2026-12-15T20:43:18-05:00",
+        "id": "arbeitnow-remote-senior-application-security-engineer-all-genders-berlin-332780",
+        "title": "Senior Application Security Engineer (all genders)",
+        "company": "Distribusion Technologies",
+        "location": "Remote job",
+        "job_type": "Experienced, fulltime permanent",
+        "url": "https://www.arbeitnow.com/jobs/companies/distribusion-technologies/remote-senior-application-security-engineer-all-genders-berlin-332780",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-17T00:31:33+00:00",
         "remote": true
     },
     {
-        "id": "arbeitnow-remote-staff-security-engineer-blue-team-uk-155386",
-        "title": "Staff Security Engineer - Blue Team (UK)",
-        "company": "Olo",
-        "location": "United Kingdom, Remote",
-        "job_type": "Full-Time",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/olo/remote-staff-security-engineer-blue-team-uk-155386",
+        "id": "arbeitnow-remote-solutions-engineer-407887",
+        "title": "Solutions Engineer",
+        "company": "360Learning",
+        "location": "Paris, Remote",
+        "job_type": "Full Time",
+        "url": "https://www.arbeitnow.fr/jobs/companies/360learning/remote-solutions-engineer-407887",
         "source": "Arbeitnow",
-        "published_at": "2026-12-16T21:27:32+00:00",
+        "published_at": "2026-12-17T00:08:18+00:00",
         "remote": false
     },
     {
-        "id": "arbeitnow-remote-security-engineer-blue-team-164219",
-        "title": "Security Engineer - Blue Team",
-        "company": "Olo",
-        "location": "United Kingdom, Remote",
-        "job_type": "Full-Time UK",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/olo/remote-security-engineer-blue-team-164219",
+        "id": "arbeitnow-remote-software-engineer-454145",
+        "title": "Software Engineer",
+        "company": "360Learning",
+        "location": "Paris, Remote",
+        "job_type": "Full Time",
+        "url": "https://www.arbeitnow.fr/jobs/companies/360learning/remote-software-engineer-454145",
         "source": "Arbeitnow",
-        "published_at": "2026-12-16T21:27:32+00:00",
+        "published_at": "2026-12-17T00:08:18+00:00",
         "remote": false
+    },
+    {
+        "id": "arbeitnow-remote-analytics-engineer-352840",
+        "title": "Analytics Engineer",
+        "company": "360Learning",
+        "location": "Paris, Remote",
+        "job_type": "Full Time",
+        "url": "https://www.arbeitnow.fr/jobs/companies/360learning/remote-analytics-engineer-352840",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-17T00:08:18+00:00",
+        "remote": false
+    },
+    {
+        "id": "greenhouse-3594727",
+        "title": "Staff Software Engineer, Native Mobile (iOS/Android)",
+        "company": "Coinbase",
+        "location": "Remote - USA",
+        "job_type": "Full Time",
+        "url": "https://www.coinbase.com/careers/positions/8314303?gh_jid=8314303",
+        "source": "Greenhouse",
+        "published_at": "2026-12-16T18:45:51-05:00",
+        "remote": true
     },
     {
         "id": "greenhouse-3679312",
@@ -121,17 +154,6 @@
         "remote": true
     },
     {
-        "id": "greenhouse-3625548",
-        "title": "Software Engineer (Prime Spot)",
-        "company": "Coinbase",
-        "location": "Remote - USA",
-        "job_type": "Full Time",
-        "url": "https://www.coinbase.com/careers/positions/8401028?gh_jid=8401028",
-        "source": "Greenhouse",
-        "published_at": "2026-12-15T20:00:40-05:00",
-        "remote": true
-    },
-    {
         "id": "arbeitnow-istqb-advanced-level-softwaretester-qa-engineer-test-analyst-web-fokus-berlin-257374",
         "title": "(ISTQB Advanced Level) Softwaretester / QA Engineer / Test Analyst • Web-Fokus *",
         "company": "Ilias Vassiliou & Team / headhunter.digital / Recruiting für Digital, Sales, IT, KI, Automation",
@@ -140,6 +162,28 @@
         "url": "https://www.arbeitnow.com/jobs/companies/ilias-vassiliou-team-headhunterdigital-recruiting-fur-digital-sales-it-ki-automation/istqb-advanced-level-softwaretester-qa-engineer-test-analyst-web-fokus-berlin-257374",
         "source": "Arbeitnow",
         "published_at": "2026-12-16T16:30:54+00:00",
+        "remote": true
+    },
+    {
+        "id": "arbeitnow-remote-machine-learning-engineer-france-472805",
+        "title": "Machine Learning Engineer (m/f/d)",
+        "company": "Hilobyaktiia",
+        "location": "France",
+        "job_type": "Full time",
+        "url": "https://www.arbeitnow.fr/jobs/companies/hilobyaktiia/remote-machine-learning-engineer-france-472805",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-17T02:20:19+00:00",
+        "remote": true
+    },
+    {
+        "id": "arbeitnow-remote-machine-learning-engineer-germany-122102",
+        "title": "Machine Learning Engineer (m/f/d)",
+        "company": "Hilobyaktiia",
+        "location": "Germany",
+        "job_type": "Full time",
+        "url": "https://www.arbeitnow.com/jobs/companies/hilobyaktiia/remote-machine-learning-engineer-germany-122102",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-17T00:20:03+00:00",
         "remote": true
     },
     {

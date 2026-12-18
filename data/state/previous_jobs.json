@@ -1,36 +1,91 @@
 [
     {
-        "id": "arbeitnow-remote-senior-backend-engineer-python-ai-platform-ai-model-services-334642",
-        "title": "Senior Backend Engineer (Python), AI Platform: AI Model Services",
-        "company": "gitlab",
-        "location": "Remote",
-        "job_type": "",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-senior-backend-engineer-python-ai-platform-ai-model-services-334642",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-18T06:55:31+00:00",
+        "id": "greenhouse-6599778002",
+        "title": "Staff Backend Engineer (Python), AI Platform: Evaluations",
+        "company": "GitLab",
+        "location": "Remote, Canada; Remote, United States",
+        "job_type": "Full Time",
+        "url": "https://job-boards.greenhouse.io/gitlab/jobs/8980011002",
+        "source": "Greenhouse",
+        "published_at": "2026-12-18T09:14:33-05:00",
         "remote": true
     },
     {
-        "id": "arbeitnow-remote-test-automation-engineer-493665",
-        "title": "Test Automation Engineer (f/m/d)",
-        "company": "ecosio",
-        "location": "Austria, Spain, UK, Italy, Hungary, Portugal, Croatia - Remote",
-        "job_type": "",
-        "url": "https://www.arbeitnow.com/jobs/companies/ecosio/remote-test-automation-engineer-493665",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-18T09:55:16+00:00",
-        "remote": false
+        "id": "greenhouse-6596493002",
+        "title": "Intermediate Backend Engineer (Python), AI Platform: Evaluations",
+        "company": "GitLab",
+        "location": "Remote, Canada; Remote, United States",
+        "job_type": "Full Time",
+        "url": "https://job-boards.greenhouse.io/gitlab/jobs/8973357002",
+        "source": "Greenhouse",
+        "published_at": "2026-12-18T07:09:16-05:00",
+        "remote": true
     },
     {
-        "id": "arbeitnow-remote-test-automation-engineer-167504",
-        "title": "Test Automation Engineer (f/m/d)",
-        "company": "ecosio",
-        "location": "Austria, Germany, Spain, Italy, Hungary, Portugal, Croatia - Remote",
-        "job_type": "",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/ecosio/remote-test-automation-engineer-167504",
+        "id": "ashby-2d54a2c3-3fc5-4492-bfe3-724357977379",
+        "title": "Contractor Special Security Officer (CSSO) / Local Facility Security Officer (FSO)",
+        "company": "OpenAI",
+        "location": "Remote",
+        "job_type": "FullTime, Security",
+        "url": "https://jobs.ashbyhq.com/openai/2d54a2c3-3fc5-4492-bfe3-724357977379",
+        "source": "Ashby",
+        "published_at": "2026-12-18T17:27:44.137000+00:00",
+        "remote": true
+    },
+    {
+        "id": "arbeitnow-remote-sql-developer-ai-prompting-context-engineering-bromley-362393",
+        "title": "SQL Developer – AI Prompting & Context Engineering",
+        "company": "Bromcom Computers Plc",
+        "location": "Remote job",
+        "job_type": "Experienced, fulltime permanent",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/bromcom-computers-plc/remote-sql-developer-ai-prompting-context-engineering-bromley-362393",
         "source": "Arbeitnow",
-        "published_at": "2026-12-18T09:55:16+00:00",
-        "remote": false
+        "published_at": "2026-12-18T15:31:53+00:00",
+        "remote": true
+    },
+    {
+        "id": "ashby-c0e5a9ff-f9ed-4809-a2d4-212f77d4f016",
+        "title": "Solutions Engineer, Ads Solutions",
+        "company": "OpenAI",
+        "location": "Remote",
+        "job_type": "FullTime, Go To Market",
+        "url": "https://jobs.ashbyhq.com/openai/c0e5a9ff-f9ed-4809-a2d4-212f77d4f016",
+        "source": "Ashby",
+        "published_at": "2026-12-18T13:56:42.710000+00:00",
+        "remote": true
+    },
+    {
+        "id": "ashby-d40e865d-d400-4ff6-a0d1-4b621689723a",
+        "title": "Analog Design Engineer, AI for Chip Design",
+        "company": "OpenAI",
+        "location": "Remote",
+        "job_type": "FullTime, Scaling",
+        "url": "https://jobs.ashbyhq.com/openai/d40e865d-d400-4ff6-a0d1-4b621689723a",
+        "source": "Ashby",
+        "published_at": "2026-12-18T13:54:36.873000+00:00",
+        "remote": true
+    },
+    {
+        "id": "ashby-a433a2d5-dda5-434f-aae2-4675a90a0d3f",
+        "title": "Technical Program Manager, AI Infrastructure & Software Optimization",
+        "company": "OpenAI",
+        "location": "Remote",
+        "job_type": "FullTime, Scaling",
+        "url": "https://jobs.ashbyhq.com/openai/a433a2d5-dda5-434f-aae2-4675a90a0d3f",
+        "source": "Ashby",
+        "published_at": "2026-12-18T13:45:43.948000+00:00",
+        "remote": true
+    },
+    {
+        "id": "ashby-5bc13791-4083-4ad9-98a3-db868876ddec",
+        "title": "Technical Program Manager, AI for Chip Design",
+        "company": "OpenAI",
+        "location": "Remote",
+        "job_type": "FullTime, Scaling",
+        "url": "https://jobs.ashbyhq.com/openai/5bc13791-4083-4ad9-98a3-db868876ddec",
+        "source": "Ashby",
+        "published_at": "2026-12-18T13:41:57.051000+00:00",
+        "remote": true
     },
     {
         "id": "ashby-54d62cf0-405f-4436-9400-dccf783a8673",
@@ -110,17 +165,6 @@
         "remote": true
     },
     {
-        "id": "arbeitnow-remote-ai-product-engineer-85443",
-        "title": "AI Product Engineer",
-        "company": "Finary",
-        "location": "Remote",
-        "job_type": "Full Time",
-        "url": "https://www.arbeitnow.fr/jobs/companies/finary/remote-ai-product-engineer-85443",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-17T21:40:22+00:00",
-        "remote": true
-    },
-    {
         "id": "greenhouse-3491404",
         "title": "AI Transformation Lead, Marketing",
         "company": "Stripe",
@@ -165,47 +209,25 @@
         "remote": true
     },
     {
-        "id": "ashby-86d99884-5e88-4a65-ae17-8ec10971b8a0",
-        "title": "Partner Sales and Development Manager",
-        "company": "OpenAI",
+        "id": "ashby-cde17f7c-4c70-435f-be38-ef5abe94ff22",
+        "title": "Security Engineer, Platform",
+        "company": "Resend",
         "location": "Remote",
-        "job_type": "FullTime, Go To Market",
-        "url": "https://jobs.ashbyhq.com/openai/86d99884-5e88-4a65-ae17-8ec10971b8a0",
+        "job_type": "FullTime, Engineering",
+        "url": "https://jobs.ashbyhq.com/resend/cde17f7c-4c70-435f-be38-ef5abe94ff22",
         "source": "Ashby",
-        "published_at": "2026-12-17T17:06:49.108000+00:00",
+        "published_at": "2026-12-18T15:55:58.960000+00:00",
         "remote": true
     },
     {
-        "id": "arbeitnow-remote-backend-engineer-source-code-repository-services-ruby-354701",
-        "title": "Backend Engineer, Source Code: Repository Services (Ruby)",
-        "company": "gitlab",
-        "location": "Remote",
-        "job_type": "",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-backend-engineer-source-code-repository-services-ruby-354701",
+        "id": "arbeitnow-remote-software-test-engineer-bern-251408",
+        "title": "Software Test Engineer",
+        "company": "SwissPeak Partners GmbH",
+        "location": "Remote job",
+        "job_type": "Experienced, fulltime permanent",
+        "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-251408",
         "source": "Arbeitnow",
-        "published_at": "2026-12-18T06:55:31+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-remote-staff-machine-learning-engineer-pricing-and-customization-61269",
-        "title": "Staff Machine Learning Engineer, Pricing and Customization",
-        "company": "Hopper",
-        "location": "England - Remote",
-        "job_type": "Full Time",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/hopper/remote-staff-machine-learning-engineer-pricing-and-customization-61269",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-18T09:40:12+00:00",
-        "remote": false
-    },
-    {
-        "id": "arbeitnow-remote-senior-product-engineer-ii-43989",
-        "title": "Senior Product Engineer II",
-        "company": "prolific",
-        "location": "Remote",
-        "job_type": "",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/prolific/remote-senior-product-engineer-ii-43989",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-18T06:55:22+00:00",
+        "published_at": "2026-12-18T12:31:49+00:00",
         "remote": true
     },
     {
@@ -220,14 +242,47 @@
         "remote": true
     },
     {
-        "id": "arbeitnow-software-entwickler-c-c-berlin-375453",
-        "title": "Software Entwickler (m/w/d) C# / C++",
-        "company": "citema group GmbH",
-        "location": "Berlin",
+        "id": "arbeitnow-automation-engineer-dusseldorf-460298",
+        "title": "Automation Engineer (m/w/d)",
+        "company": "group24 AG",
+        "location": "Düsseldorf",
         "job_type": "Unbefristeter arbeitsvertrag, berufserfahren",
-        "url": "https://www.arbeitnow.com/jobs/companies/citema-group-gmbh/software-entwickler-c-c-berlin-375453",
+        "url": "https://www.arbeitnow.com/jobs/companies/group24-ag/automation-engineer-dusseldorf-460298",
         "source": "Arbeitnow",
-        "published_at": "2026-12-18T10:30:49+00:00",
+        "published_at": "2026-12-18T16:00:53+00:00",
+        "remote": true
+    },
+    {
+        "id": "arbeitnow-head-of-product-security-a-zurich-276757",
+        "title": "Head of Product Security (a)",
+        "company": "cyberunity AG",
+        "location": "Zürich",
+        "job_type": "Indefinite contract (unbefristeter arbeitsvertrag), manager",
+        "url": "https://www.arbeitnow.ch/jobs/companies/cyberunity-ag/head-of-product-security-a-zurich-276757",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-18T14:01:27+00:00",
+        "remote": true
+    },
+    {
+        "id": "arbeitnow-business-information-security-officer-biso-a-zurich-288115",
+        "title": "Business Information Security Officer (BISO) (a)",
+        "company": "cyberunity AG",
+        "location": "Zürich",
+        "job_type": "Indefinite contract (unbefristeter arbeitsvertrag), professional / experienced",
+        "url": "https://www.arbeitnow.ch/jobs/companies/cyberunity-ag/business-information-security-officer-biso-a-zurich-288115",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-18T13:01:02+00:00",
+        "remote": true
+    },
+    {
+        "id": "arbeitnow-remote-product-engineer-web-france-296097",
+        "title": "Product Engineer (Web)",
+        "company": "Searoutes",
+        "location": "France",
+        "job_type": "Full time, mid-senior",
+        "url": "https://www.arbeitnow.fr/jobs/companies/searoutes/remote-product-engineer-web-france-296097",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-18T11:20:12+00:00",
         "remote": true
     },
     {
@@ -242,14 +297,14 @@
         "remote": true
     },
     {
-        "id": "arbeitnow-senior-it-projektleiter-student-management-system-22189-15-30-winterthur-360938",
-        "title": "Senior IT-Projektleiter Student Management System (22189 / 15–30%)",
-        "company": "IQ Plus AG",
-        "location": "Winterthur",
-        "job_type": "Unbefristeter arbeitsvertrag, teamleitung",
-        "url": "https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/senior-it-projektleiter-student-management-system-22189-15-30-winterthur-360938",
+        "id": "arbeitnow-werkstudent-user-support-15-bis-20-std-woche-deutschlandweit-im-home-office-berlin-232553",
+        "title": "Werkstudent User Support (m/w/d), 15 bis 20 Std./Woche, deutschlandweit im Home Office",
+        "company": "Hrmony GmbH",
+        "location": "Berlin",
+        "job_type": "Werkstudent, working student, hilfstätigkeit / student",
+        "url": "https://www.arbeitnow.com/jobs/companies/hrmony-gmbh/werkstudent-user-support-15-bis-20-std-woche-deutschlandweit-im-home-office-berlin-232553",
         "source": "Arbeitnow",
-        "published_at": "2026-12-17T19:00:37+00:00",
+        "published_at": "2026-12-18T15:01:00+00:00",
         "remote": true
     }
 ]

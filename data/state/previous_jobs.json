@@ -22,6 +22,39 @@
         "remote": true
     },
     {
+        "id": "ashby-70042d81-4db6-4c5c-bdb2-76c133ee2917",
+        "title": "Machine Learning Engineer, Growth",
+        "company": "OpenAI",
+        "location": "Remote",
+        "job_type": "FullTime, Applied AI",
+        "url": "https://jobs.ashbyhq.com/openai/70042d81-4db6-4c5c-bdb2-76c133ee2917",
+        "source": "Ashby",
+        "published_at": "2026-12-18T21:14:23.644000+00:00",
+        "remote": true
+    },
+    {
+        "id": "ashby-47664555-5e33-4232-803d-db45dc10e7d1",
+        "title": "Applied AI Delivery Lead (Spanish-Speaking) - US Remote",
+        "company": "OpenAI",
+        "location": "Remote",
+        "job_type": "FullTime, Go To Market",
+        "url": "https://jobs.ashbyhq.com/openai/47664555-5e33-4232-803d-db45dc10e7d1",
+        "source": "Ashby",
+        "published_at": "2026-12-18T20:36:48.344000+00:00",
+        "remote": true
+    },
+    {
+        "id": "ashby-7e83adcc-3816-4ba2-8a9a-80f954b408c1",
+        "title": "Applied AI Delivery Lead (Spanish-Speaking) - NYC",
+        "company": "OpenAI",
+        "location": "Remote",
+        "job_type": "FullTime, Go To Market",
+        "url": "https://jobs.ashbyhq.com/openai/7e83adcc-3816-4ba2-8a9a-80f954b408c1",
+        "source": "Ashby",
+        "published_at": "2026-12-18T20:35:33.358000+00:00",
+        "remote": true
+    },
+    {
         "id": "ashby-2d54a2c3-3fc5-4492-bfe3-724357977379",
         "title": "Contractor Special Security Officer (CSSO) / Local Facility Security Officer (FSO)",
         "company": "OpenAI",
@@ -165,47 +198,36 @@
         "remote": true
     },
     {
-        "id": "greenhouse-3491404",
-        "title": "AI Transformation Lead, Marketing",
-        "company": "Stripe",
-        "location": "Seattle, San Francisco, New York, Chicago, Atlanta, Remote in the US, Canada",
+        "id": "ashby-2e0dc09e-72be-4f3f-add3-769a43537ab8",
+        "title": "Software Engineer",
+        "company": "Resend",
+        "location": "Remote",
+        "job_type": "FullTime, Engineering",
+        "url": "https://jobs.ashbyhq.com/resend/2e0dc09e-72be-4f3f-add3-769a43537ab8",
+        "source": "Ashby",
+        "published_at": "2026-12-18T20:08:34.319000+00:00",
+        "remote": true
+    },
+    {
+        "id": "greenhouse-3682807",
+        "title": "Senior Business Engineer - Ads",
+        "company": "Reddit",
+        "location": "Remote - United States",
         "job_type": "Full Time",
-        "url": "https://stripe.com/jobs/search?gh_jid=8499408",
+        "url": "https://job-boards.greenhouse.io/reddit/jobs/8501777",
         "source": "Greenhouse",
-        "published_at": "2026-12-17T14:58:09-05:00",
+        "published_at": "2026-12-18T14:32:22-05:00",
         "remote": true
     },
     {
-        "id": "ashby-923b8689-b5e6-4fb7-a08a-9c6f375c499d",
-        "title": "Manufacturing & Quality Engineer, Manufacturing Engineer Processes",
-        "company": "OpenAI",
-        "location": "Remote",
-        "job_type": "FullTime, Scaling",
-        "url": "https://jobs.ashbyhq.com/openai/923b8689-b5e6-4fb7-a08a-9c6f375c499d",
-        "source": "Ashby",
-        "published_at": "2026-12-17T19:47:50.989000+00:00",
-        "remote": true
-    },
-    {
-        "id": "ashby-81e7ff6f-d113-4ae1-b0e1-da18f724d904",
-        "title": "Solutions Engineer, Ads Solutions (Portuguese-Speaking)- NYC",
-        "company": "OpenAI",
-        "location": "Remote",
-        "job_type": "FullTime, Go To Market",
-        "url": "https://jobs.ashbyhq.com/openai/81e7ff6f-d113-4ae1-b0e1-da18f724d904",
-        "source": "Ashby",
-        "published_at": "2026-12-17T19:41:45.729000+00:00",
-        "remote": true
-    },
-    {
-        "id": "ashby-e86c5c00-30b7-4f96-a757-bf85629902b9",
-        "title": "Forward Deployment Strategy & Operations",
-        "company": "OpenAI",
-        "location": "Remote",
-        "job_type": "FullTime, Go To Market",
-        "url": "https://jobs.ashbyhq.com/openai/e86c5c00-30b7-4f96-a757-bf85629902b9",
-        "source": "Ashby",
-        "published_at": "2026-12-17T19:05:39.009000+00:00",
+        "id": "arbeitnow-senior-devops-engineer-remote-full-time-berlin-59249",
+        "title": "Senior DevOps Engineer (remote, full-time)",
+        "company": "Lumiform",
+        "location": "Berlin",
+        "job_type": "Permanent employment, professional / experienced",
+        "url": "https://www.arbeitnow.com/jobs/companies/lumiform/senior-devops-engineer-remote-full-time-berlin-59249",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-18T17:31:00+00:00",
         "remote": true
     },
     {
@@ -242,6 +264,28 @@
         "remote": true
     },
     {
+        "id": "arbeitnow-head-of-product-security-a-zurich-276757",
+        "title": "Head of Industrial Product Security (a)",
+        "company": "cyberunity AG",
+        "location": "Zürich",
+        "job_type": "Indefinite contract (unbefristeter arbeitsvertrag), manager",
+        "url": "https://www.arbeitnow.ch/jobs/companies/cyberunity-ag/head-of-product-security-a-zurich-276757",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-18T18:17:29+00:00",
+        "remote": true
+    },
+    {
+        "id": "arbeitnow-business-information-security-officer-biso-a-zurich-288115",
+        "title": "Business Information Security Officer (a)",
+        "company": "cyberunity AG",
+        "location": "Zürich",
+        "job_type": "Indefinite contract (unbefristeter arbeitsvertrag), professional / experienced",
+        "url": "https://www.arbeitnow.ch/jobs/companies/cyberunity-ag/business-information-security-officer-biso-a-zurich-288115",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-18T17:17:25+00:00",
+        "remote": true
+    },
+    {
         "id": "arbeitnow-automation-engineer-dusseldorf-460298",
         "title": "Automation Engineer (m/w/d)",
         "company": "group24 AG",
@@ -253,39 +297,6 @@
         "remote": true
     },
     {
-        "id": "arbeitnow-head-of-product-security-a-zurich-276757",
-        "title": "Head of Product Security (a)",
-        "company": "cyberunity AG",
-        "location": "Zürich",
-        "job_type": "Indefinite contract (unbefristeter arbeitsvertrag), manager",
-        "url": "https://www.arbeitnow.ch/jobs/companies/cyberunity-ag/head-of-product-security-a-zurich-276757",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-18T14:01:27+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-business-information-security-officer-biso-a-zurich-288115",
-        "title": "Business Information Security Officer (BISO) (a)",
-        "company": "cyberunity AG",
-        "location": "Zürich",
-        "job_type": "Indefinite contract (unbefristeter arbeitsvertrag), professional / experienced",
-        "url": "https://www.arbeitnow.ch/jobs/companies/cyberunity-ag/business-information-security-officer-biso-a-zurich-288115",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-18T13:01:02+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-remote-product-engineer-web-france-296097",
-        "title": "Product Engineer (Web)",
-        "company": "Searoutes",
-        "location": "France",
-        "job_type": "Full time, mid-senior",
-        "url": "https://www.arbeitnow.fr/jobs/companies/searoutes/remote-product-engineer-web-france-296097",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-18T11:20:12+00:00",
-        "remote": true
-    },
-    {
         "id": "arbeitnow-remote-machine-learning-engineer-switzerland-459829",
         "title": "Machine Learning Engineer (m/f/d)",
         "company": "Hilobyaktiia",
@@ -294,6 +305,39 @@
         "url": "https://www.arbeitnow.ch/jobs/companies/hilobyaktiia/remote-machine-learning-engineer-switzerland-459829",
         "source": "Arbeitnow",
         "published_at": "2026-12-18T03:20:12+00:00",
+        "remote": true
+    },
+    {
+        "id": "ashby-e1b8fd3a-315c-4480-9105-98228093d429",
+        "title": "Technical Systems Program Manager, Support",
+        "company": "OpenAI",
+        "location": "Remote",
+        "job_type": "FullTime, User Operations",
+        "url": "https://jobs.ashbyhq.com/openai/e1b8fd3a-315c-4480-9105-98228093d429",
+        "source": "Ashby",
+        "published_at": "2026-12-18T21:27:10.371000+00:00",
+        "remote": true
+    },
+    {
+        "id": "ashby-3942de32-739a-409a-841c-828af04bad83",
+        "title": "Content Designer",
+        "company": "OpenAI",
+        "location": "Remote",
+        "job_type": "FullTime, Product Design",
+        "url": "https://jobs.ashbyhq.com/openai/3942de32-739a-409a-841c-828af04bad83",
+        "source": "Ashby",
+        "published_at": "2026-12-18T19:22:37.829000+00:00",
+        "remote": true
+    },
+    {
+        "id": "greenhouse-3680886",
+        "title": "IT Helpdesk Specialist II",
+        "company": "Pinterest",
+        "location": "San Francisco, CA, US; Remote, US",
+        "job_type": "Full Time",
+        "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8495523",
+        "source": "Greenhouse",
+        "published_at": "2026-12-18T16:29:06-05:00",
         "remote": true
     },
     {

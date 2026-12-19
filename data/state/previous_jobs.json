@@ -1,16 +1,5 @@
 [
     {
-        "id": "arbeitnow-remote-junior-software-data-engineer-288655",
-        "title": "Junior Software/Data Engineer",
-        "company": "CoW DAO",
-        "location": "Remote",
-        "job_type": "Full Time",
-        "url": "https://www.arbeitnow.com/jobs/companies/cow-dao/remote-junior-software-data-engineer-288655",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-18T21:40:12+00:00",
-        "remote": true
-    },
-    {
         "id": "greenhouse-6599778002",
         "title": "Staff Backend Engineer (Python), AI Platform: Evaluations",
         "company": "GitLab",
@@ -143,36 +132,58 @@
         "remote": true
     },
     {
-        "id": "ashby-54d62cf0-405f-4436-9400-dccf783a8673",
-        "title": "Value Engineer, APAC",
-        "company": "OpenAI",
-        "location": "Remote",
-        "job_type": "FullTime, Go To Market",
-        "url": "https://jobs.ashbyhq.com/openai/54d62cf0-405f-4436-9400-dccf783a8673",
-        "source": "Ashby",
-        "published_at": "2026-12-18T09:35:33.240000+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-410904",
-        "title": "Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d)",
-        "company": "virtual7 GmbH",
-        "location": "Homeoffice",
-        "job_type": "Experienced, freelance",
-        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-410904",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-18T21:31:34+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-remote-staff-engineer-423749",
-        "title": "Staff Engineer",
-        "company": "Pennylane SAS",
+        "id": "arbeitnow-remote-staff-engineer-voyagu-103794",
+        "title": "Staff Engineer | Voyagu",
+        "company": "Hirehire",
         "location": "Remote",
         "job_type": "Full Time",
-        "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/remote-staff-engineer-423749",
+        "url": "https://www.arbeitnow.com/jobs/companies/hirehire/remote-staff-engineer-voyagu-103794",
         "source": "Arbeitnow",
-        "published_at": "2026-12-18T21:40:14+00:00",
+        "published_at": "2026-12-19T06:40:28+00:00",
+        "remote": true
+    },
+    {
+        "id": "arbeitnow-remote-sales-engineer-emea-439093",
+        "title": "Sales Engineer (EMEA)",
+        "company": "Constructor",
+        "location": "Remote",
+        "job_type": "Full Time",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/constructor/remote-sales-engineer-emea-439093",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-19T06:40:12+00:00",
+        "remote": true
+    },
+    {
+        "id": "arbeitnow-remote-machine-learning-engineer-ranking-personalization-263238",
+        "title": "Machine Learning Engineer: Ranking & Personalization",
+        "company": "Constructor",
+        "location": "Remote",
+        "job_type": "Full Time",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/constructor/remote-machine-learning-engineer-ranking-personalization-263238",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-19T06:40:12+00:00",
+        "remote": true
+    },
+    {
+        "id": "arbeitnow-remote-senior-sap-is-u-abap-application-developer-produktentwicklung-berlin-431032",
+        "title": "Senior SAP IS-U ABAP Application Developer - Produktentwicklung (m/w/d)",
+        "company": "Natuvion GmbH",
+        "location": "Remote job",
+        "job_type": "Experienced, fulltime permanent",
+        "url": "https://www.arbeitnow.com/jobs/companies/natuvion-gmbh/remote-senior-sap-is-u-abap-application-developer-produktentwicklung-berlin-431032",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-19T06:31:43+00:00",
+        "remote": true
+    },
+    {
+        "id": "arbeitnow-remote-senior-sap-fi-co-abap-application-developer-produktentwicklung-berlin-26375",
+        "title": "Senior SAP FI/CO ABAP Application Developer - Produktentwicklung (m/w/d)",
+        "company": "Natuvion GmbH",
+        "location": "Remote job",
+        "job_type": "Experienced, fulltime permanent",
+        "url": "https://www.arbeitnow.com/jobs/companies/natuvion-gmbh/remote-senior-sap-fi-co-abap-application-developer-produktentwicklung-berlin-26375",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-19T06:31:43+00:00",
         "remote": true
     },
     {
@@ -206,72 +217,6 @@
         "url": "https://jobs.ashbyhq.com/resend/cde17f7c-4c70-435f-be38-ef5abe94ff22",
         "source": "Ashby",
         "published_at": "2026-12-18T15:55:58.960000+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-remote-software-test-engineer-bern-251408",
-        "title": "Software Test Engineer",
-        "company": "SwissPeak Partners GmbH",
-        "location": "Remote job",
-        "job_type": "Experienced, fulltime permanent",
-        "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-251408",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-18T12:31:49+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-remote-kubernetes-administrator-private-cloud-engineer-karlsruhe-239044",
-        "title": "Kubernetes Administrator/Private Cloud Engineer (m/w/d)",
-        "company": "virtual7 GmbH",
-        "location": "Homeoffice",
-        "job_type": "Experienced, fulltime permanent",
-        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-kubernetes-administrator-private-cloud-engineer-karlsruhe-239044",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-18T21:31:34+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-remote-business-development-manager-data-centre-cloud-infrastructure-netherlands-6784",
-        "title": "Business Development Manager - Data Centre & Cloud Infrastructure",
-        "company": "Huzzle",
-        "location": "Netherlands",
-        "job_type": "Full time, mid-senior",
-        "url": "https://www.arbeitnow.nl/jobs/companies/huzzle/remote-business-development-manager-data-centre-cloud-infrastructure-netherlands-6784",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-18T10:20:14+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-remote-data-analytics-engineer-bonn-479589",
-        "title": "Data Analytics Engineer (m/w/d)",
-        "company": "virtual7 GmbH",
-        "location": "Homeoffice",
-        "job_type": "Experienced, freelance",
-        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-data-analytics-engineer-bonn-479589",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-18T21:31:34+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-remote-senior-gca-infrastructure-engineer-bonn-384387",
-        "title": "Senior GCA Infrastructure Engineer (m/w/d)",
-        "company": "virtual7 GmbH",
-        "location": "Homeoffice",
-        "job_type": "Experienced, freelance",
-        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-gca-infrastructure-engineer-bonn-384387",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-18T21:31:34+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-remote-it-projektmanager-projektcontrolling-qualitatssicherung-bonn-169400",
-        "title": "IT-Projektmanager – Projektcontrolling & Qualitätssicherung (m/w/d)",
-        "company": "virtual7 GmbH",
-        "location": "Homeoffice",
-        "job_type": "Experienced, freelance",
-        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-it-projektmanager-projektcontrolling-qualitatssicherung-bonn-169400",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-18T21:31:34+00:00",
         "remote": true
     },
     {

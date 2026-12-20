@@ -44,6 +44,28 @@
         "remote": true
     },
     {
+        "id": "arbeitnow-remote-staff-security-engineer-agentic-16398",
+        "title": "Staff Security Engineer, Agentic",
+        "company": "Duck Duck Go",
+        "location": "Remote",
+        "job_type": "Full Time",
+        "url": "https://www.arbeitnow.com/jobs/companies/duck-duck-go/remote-staff-security-engineer-agentic-16398",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-20T12:40:12+00:00",
+        "remote": true
+    },
+    {
+        "id": "arbeitnow-remote-staff-security-engineer-appsec-5477",
+        "title": "Staff Security Engineer, AppSec",
+        "company": "Duck Duck Go",
+        "location": "Remote",
+        "job_type": "Full Time",
+        "url": "https://www.arbeitnow.com/jobs/companies/duck-duck-go/remote-staff-security-engineer-appsec-5477",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-20T12:40:12+00:00",
+        "remote": true
+    },
+    {
         "id": "arbeitnow-head-of-product-security-a-zurich-276757",
         "title": "Head of Industrial Product Security (a)",
         "company": "cyberunity AG",
@@ -85,6 +107,17 @@
         "url": "https://www.arbeitnow.com/jobs/companies/evolution-ai/social-media-manager-berlin-201616",
         "source": "Arbeitnow",
         "published_at": "2026-12-20T05:00:32+00:00",
+        "remote": true
+    },
+    {
+        "id": "arbeitnow-content-marketing-manager-content-creator-linkedin-video-100-remote-karlsruhe-486691",
+        "title": "Content Marketing Manager / Content Creator (m/w/d) – LinkedIn & Video – 100 % Remote",
+        "company": "neoBIM GmbH",
+        "location": "Karlsruhe",
+        "job_type": "Unbefristeter arbeitsvertrag, berufserfahren",
+        "url": "https://www.arbeitnow.com/jobs/companies/neobim-gmbh/content-marketing-manager-content-creator-linkedin-video-100-remote-karlsruhe-486691",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-20T13:00:56+00:00",
         "remote": true
     }
 ]

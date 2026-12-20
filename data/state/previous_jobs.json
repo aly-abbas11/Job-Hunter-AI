@@ -1,5 +1,27 @@
 [
     {
+        "id": "arbeitnow-remote-senior-java-test-automation-engineer-385146",
+        "title": "(Senior) Java Test Automation Engineer (m/f/d)",
+        "company": "ecosio",
+        "location": "Austria, Germany, Spain, Italy, Hungary, Portugal, Croatia - Remote",
+        "job_type": "",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/ecosio/remote-senior-java-test-automation-engineer-385146",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-20T06:55:21+00:00",
+        "remote": false
+    },
+    {
+        "id": "arbeitnow-remote-senior-java-test-automation-engineer-195679",
+        "title": "(Senior) Java Test Automation Engineer (m/f/d)",
+        "company": "ecosio",
+        "location": "Austria, Spain, UK, Italy, Hungary, Portugal, Croatia - Remote",
+        "job_type": "",
+        "url": "https://www.arbeitnow.com/jobs/companies/ecosio/remote-senior-java-test-automation-engineer-195679",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-20T06:55:18+00:00",
+        "remote": false
+    },
+    {
         "id": "arbeitnow-remote-full-stack-engineer-backend-leaning-payments-engineering-13615",
         "title": "Full-Stack Engineer (Backend Leaning) - Payments Engineering",
         "company": "ElevenLabs",
@@ -22,116 +44,6 @@
         "remote": true
     },
     {
-        "id": "arbeitnow-remote-nlp-generative-ai-engineer-english-and-french-france-150455",
-        "title": "NLP / Generative AI Engineer (English and French)",
-        "company": "Intetics 2",
-        "location": "France",
-        "job_type": "",
-        "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-nlp-generative-ai-engineer-english-and-french-france-150455",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-19T11:20:08+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-remote-ml-engineer-ai-architect-english-and-french-france-265061",
-        "title": "ML Engineer / AI Architect (English and French)",
-        "company": "Intetics 2",
-        "location": "France",
-        "job_type": "",
-        "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-ml-engineer-ai-architect-english-and-french-france-265061",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-19T11:20:08+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-remote-data-scientist-ai-ml-english-and-french-france-491861",
-        "title": "Data Scientist (AI/ML) (English and French)",
-        "company": "Intetics 2",
-        "location": "France",
-        "job_type": "",
-        "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-data-scientist-ai-ml-english-and-french-france-491861",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-19T11:20:08+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-remote-ai-ethics-responsible-ai-expert-english-and-french-france-363340",
-        "title": "AI Ethics / Responsible AI Expert (English and French)",
-        "company": "Intetics 2",
-        "location": "France",
-        "job_type": "",
-        "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-ai-ethics-responsible-ai-expert-english-and-french-france-363340",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-19T11:20:08+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-remote-principal-data-engineer-95791",
-        "title": "Principal Data Engineer",
-        "company": "Baringa",
-        "location": "Remote",
-        "job_type": "",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/baringa/remote-principal-data-engineer-95791",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-19T21:55:27+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-remote-lead-full-stack-engineer-363689",
-        "title": "Lead Full Stack Engineer",
-        "company": "Akersystems",
-        "location": "Remote/Home Based",
-        "job_type": "",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/akersystems/remote-lead-full-stack-engineer-363689",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-19T18:55:24+00:00",
-        "remote": false
-    },
-    {
-        "id": "arbeitnow-remote-staff-engineer-voyagu-103794",
-        "title": "Staff Engineer | Voyagu",
-        "company": "Hirehire",
-        "location": "Remote",
-        "job_type": "Full Time",
-        "url": "https://www.arbeitnow.com/jobs/companies/hirehire/remote-staff-engineer-voyagu-103794",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-19T06:40:28+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-remote-senior-sap-is-u-abap-application-developer-produktentwicklung-berlin-431032",
-        "title": "Senior SAP IS-U ABAP Application Developer - Produktentwicklung (m/w/d)",
-        "company": "Natuvion GmbH",
-        "location": "Remote job",
-        "job_type": "Experienced, fulltime permanent",
-        "url": "https://www.arbeitnow.com/jobs/companies/natuvion-gmbh/remote-senior-sap-is-u-abap-application-developer-produktentwicklung-berlin-431032",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-19T06:31:43+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-remote-senior-sap-fi-co-abap-application-developer-produktentwicklung-berlin-26375",
-        "title": "Senior SAP FI/CO ABAP Application Developer - Produktentwicklung (m/w/d)",
-        "company": "Natuvion GmbH",
-        "location": "Remote job",
-        "job_type": "Experienced, fulltime permanent",
-        "url": "https://www.arbeitnow.com/jobs/companies/natuvion-gmbh/remote-senior-sap-fi-co-abap-application-developer-produktentwicklung-berlin-26375",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-19T06:31:43+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-remote-frontend-developer-data-visualisation-english-and-french-france-95032",
-        "title": "Frontend Developer (Data Visualisation) (English and French)",
-        "company": "Intetics 2",
-        "location": "France",
-        "job_type": "",
-        "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-frontend-developer-data-visualisation-english-and-french-france-95032",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-19T11:20:08+00:00",
-        "remote": true
-    },
-    {
         "id": "arbeitnow-head-of-product-security-a-zurich-276757",
         "title": "Head of Industrial Product Security (a)",
         "company": "cyberunity AG",
@@ -143,58 +55,36 @@
         "remote": true
     },
     {
-        "id": "arbeitnow-remote-mlops-engineer-english-and-french-france-212715",
-        "title": "MLOps Engineer (English and French)",
-        "company": "Intetics 2",
-        "location": "France",
-        "job_type": "",
-        "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-mlops-engineer-english-and-french-france-212715",
+        "id": "arbeitnow-senior-engineer-ii-chromium-emea-distributed-uk-318671",
+        "title": "Senior Engineer II, Chromium",
+        "company": "Menlosecurity",
+        "location": "EMEA - Distributed (UK)",
+        "job_type": "Full Time",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/menlosecurity/senior-engineer-ii-chromium-emea-distributed-uk-318671",
         "source": "Arbeitnow",
-        "published_at": "2026-12-19T11:20:08+00:00",
+        "published_at": "2026-12-20T09:40:13+00:00",
+        "remote": false
+    },
+    {
+        "id": "arbeitnow-social-media-manager-remote-quereinsteiger-berlin-296067",
+        "title": "Social Media Manager - Remote - Quereinsteiger",
+        "company": "Evolution AI",
+        "location": "Berlin",
+        "job_type": "Unbefristeter arbeitsvertrag, berufseinstieg",
+        "url": "https://www.arbeitnow.com/jobs/companies/evolution-ai/social-media-manager-remote-quereinsteiger-berlin-296067",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-20T05:00:32+00:00",
         "remote": true
     },
     {
-        "id": "arbeitnow-remote-data-scientist-france-324287",
-        "title": "Data Scientist",
-        "company": "Intetics 2",
-        "location": "France",
-        "job_type": "",
-        "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-data-scientist-france-324287",
+        "id": "arbeitnow-social-media-manager-berlin-201616",
+        "title": "Social Media Manager m/w/d",
+        "company": "Evolution AI",
+        "location": "Berlin",
+        "job_type": "Unbefristeter arbeitsvertrag, teamleitung",
+        "url": "https://www.arbeitnow.com/jobs/companies/evolution-ai/social-media-manager-berlin-201616",
         "source": "Arbeitnow",
-        "published_at": "2026-12-19T11:20:08+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-remote-data-engineer-english-and-french-france-193717",
-        "title": "Data Engineer (English and French)",
-        "company": "Intetics 2",
-        "location": "France",
-        "job_type": "",
-        "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-data-engineer-english-and-french-france-193717",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-19T11:20:08+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-remote-data-architect-english-and-french-france-496125",
-        "title": "Data Architect (English and French)",
-        "company": "Intetics 2",
-        "location": "France",
-        "job_type": "",
-        "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-data-architect-english-and-french-france-496125",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-19T11:20:08+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-remote-analytics-engineer-bi-developer-english-and-french-france-39376",
-        "title": "Analytics Engineer / BI Developer (English and French)",
-        "company": "Intetics 2",
-        "location": "France",
-        "job_type": "",
-        "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-analytics-engineer-bi-developer-english-and-french-france-39376",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-19T11:20:08+00:00",
+        "published_at": "2026-12-20T05:00:32+00:00",
         "remote": true
     }
 ]

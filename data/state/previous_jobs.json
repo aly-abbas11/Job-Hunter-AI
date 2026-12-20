@@ -1,24 +1,24 @@
 [
     {
-        "id": "ashby-7f34040e-6963-42bc-be3b-c022e6e205b5",
-        "title": "Sustaining Test Engineer",
-        "company": "OpenAI",
+        "id": "arbeitnow-remote-full-stack-engineer-backend-leaning-payments-engineering-13615",
+        "title": "Full-Stack Engineer (Backend Leaning) - Payments Engineering",
+        "company": "ElevenLabs",
         "location": "Remote",
-        "job_type": "FullTime, Scaling",
-        "url": "https://jobs.ashbyhq.com/openai/7f34040e-6963-42bc-be3b-c022e6e205b5",
-        "source": "Ashby",
-        "published_at": "2026-12-18T23:04:24.006000+00:00",
+        "job_type": "Full Time",
+        "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-backend-leaning-payments-engineering-13615",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-20T00:40:18+00:00",
         "remote": true
     },
     {
-        "id": "ashby-70042d81-4db6-4c5c-bdb2-76c133ee2917",
-        "title": "Machine Learning Engineer, Growth",
-        "company": "OpenAI",
+        "id": "arbeitnow-remote-full-stack-engineer-backend-leaning-platform-engineering-493255",
+        "title": "Full-Stack Engineer (Backend Leaning) - Platform Engineering",
+        "company": "ElevenLabs",
         "location": "Remote",
-        "job_type": "FullTime, Applied AI",
-        "url": "https://jobs.ashbyhq.com/openai/70042d81-4db6-4c5c-bdb2-76c133ee2917",
-        "source": "Ashby",
-        "published_at": "2026-12-18T21:14:23.644000+00:00",
+        "job_type": "Full Time",
+        "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-backend-leaning-platform-engineering-493255",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-20T00:40:18+00:00",
         "remote": true
     },
     {
@@ -63,6 +63,17 @@
         "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-ai-ethics-responsible-ai-expert-english-and-french-france-363340",
         "source": "Arbeitnow",
         "published_at": "2026-12-19T11:20:08+00:00",
+        "remote": true
+    },
+    {
+        "id": "arbeitnow-remote-principal-data-engineer-95791",
+        "title": "Principal Data Engineer",
+        "company": "Baringa",
+        "location": "Remote",
+        "job_type": "",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/baringa/remote-principal-data-engineer-95791",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-19T21:55:27+00:00",
         "remote": true
     },
     {
@@ -121,6 +132,17 @@
         "remote": true
     },
     {
+        "id": "arbeitnow-head-of-product-security-a-zurich-276757",
+        "title": "Head of Industrial Product Security (a)",
+        "company": "cyberunity AG",
+        "location": "Zürich",
+        "job_type": "Indefinite contract (unbefristeter arbeitsvertrag), manager",
+        "url": "https://www.arbeitnow.ch/jobs/companies/cyberunity-ag/head-of-product-security-a-zurich-276757",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-20T00:17:20+00:00",
+        "remote": true
+    },
+    {
         "id": "arbeitnow-remote-mlops-engineer-english-and-french-france-212715",
         "title": "MLOps Engineer (English and French)",
         "company": "Intetics 2",
@@ -173,72 +195,6 @@
         "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-analytics-engineer-bi-developer-english-and-french-france-39376",
         "source": "Arbeitnow",
         "published_at": "2026-12-19T11:20:08+00:00",
-        "remote": true
-    },
-    {
-        "id": "ashby-0c3aa73b-88a5-4d1d-bdab-aea49e214b95",
-        "title": "AI Support Engineer, Ads - Singapore (Weekend Shift)",
-        "company": "OpenAI",
-        "location": "Remote",
-        "job_type": "FullTime, User Operations",
-        "url": "https://jobs.ashbyhq.com/openai/0c3aa73b-88a5-4d1d-bdab-aea49e214b95",
-        "source": "Ashby",
-        "published_at": "2026-12-18T21:59:19.950000+00:00",
-        "remote": true
-    },
-    {
-        "id": "ashby-f3eb3180-aba2-42a6-bad7-3f3404fb7b3e",
-        "title": "AI Support Engineer, Ads - Singapore",
-        "company": "OpenAI",
-        "location": "Remote",
-        "job_type": "FullTime, User Operations",
-        "url": "https://jobs.ashbyhq.com/openai/f3eb3180-aba2-42a6-bad7-3f3404fb7b3e",
-        "source": "Ashby",
-        "published_at": "2026-12-18T21:59:17.872000+00:00",
-        "remote": true
-    },
-    {
-        "id": "ashby-e1b8fd3a-315c-4480-9105-98228093d429",
-        "title": "Technical Systems Program Manager, Support",
-        "company": "OpenAI",
-        "location": "Remote",
-        "job_type": "FullTime, User Operations",
-        "url": "https://jobs.ashbyhq.com/openai/e1b8fd3a-315c-4480-9105-98228093d429",
-        "source": "Ashby",
-        "published_at": "2026-12-18T21:27:10.371000+00:00",
-        "remote": true
-    },
-    {
-        "id": "ashby-14a394e1-2325-4a8d-9506-e109ed8d0902",
-        "title": "Support Associate",
-        "company": "Supabase",
-        "location": "Remote",
-        "job_type": "FullTime, Support",
-        "url": "https://jobs.ashbyhq.com/supabase/14a394e1-2325-4a8d-9506-e109ed8d0902",
-        "source": "Ashby",
-        "published_at": "2026-12-19T00:04:18.808000+00:00",
-        "remote": true
-    },
-    {
-        "id": "ashby-1775ca5d-5357-4ceb-bf76-7158f3d82dfe",
-        "title": "Support Manager",
-        "company": "Supabase",
-        "location": "Remote",
-        "job_type": "FullTime, Support",
-        "url": "https://jobs.ashbyhq.com/supabase/1775ca5d-5357-4ceb-bf76-7158f3d82dfe",
-        "source": "Ashby",
-        "published_at": "2026-12-18T23:34:12.021000+00:00",
-        "remote": true
-    },
-    {
-        "id": "greenhouse-3680886",
-        "title": "IT Helpdesk Specialist II",
-        "company": "Pinterest",
-        "location": "San Francisco, CA, US; Remote, US",
-        "job_type": "Full Time",
-        "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8495523",
-        "source": "Greenhouse",
-        "published_at": "2026-12-18T16:29:06-05:00",
         "remote": true
     }
 ]

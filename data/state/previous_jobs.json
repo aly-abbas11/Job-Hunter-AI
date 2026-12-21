@@ -1,5 +1,27 @@
 [
     {
+        "id": "arbeitnow-junior-product-engineer-ts-react-nextjs-ai-100-remote-berlin-423653",
+        "title": "Junior Product Engineer (m/w/d) TS, React, Next.js & AI 100% Remote",
+        "company": "notara GmbH",
+        "location": "Berlin",
+        "job_type": "Unbefristeter arbeitsvertrag, berufseinstieg",
+        "url": "https://www.arbeitnow.com/jobs/companies/notara-gmbh/junior-product-engineer-ts-react-nextjs-ai-100-remote-berlin-423653",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-20T23:00:41+00:00",
+        "remote": true
+    },
+    {
+        "id": "arbeitnow-engineering-lead-ts-react-nextjs-ai-100-remote-berlin-105216",
+        "title": "Engineering Lead (m/w/d) TS, React, Next.js & AI 100% Remote",
+        "company": "notara GmbH",
+        "location": "Berlin",
+        "job_type": "Unbefristeter arbeitsvertrag, teamleitung",
+        "url": "https://www.arbeitnow.com/jobs/companies/notara-gmbh/engineering-lead-ts-react-nextjs-ai-100-remote-berlin-105216",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-20T23:00:41+00:00",
+        "remote": true
+    },
+    {
         "id": "arbeitnow-remote-senior-java-test-automation-engineer-195679",
         "title": "(Senior) Java Test Automation Engineer (m/f/d)",
         "company": "ecosio",
@@ -8,6 +30,28 @@
         "url": "https://www.arbeitnow.com/jobs/companies/ecosio/remote-senior-java-test-automation-engineer-195679",
         "source": "Arbeitnow",
         "published_at": "2026-12-20T06:55:18+00:00",
+        "remote": false
+    },
+    {
+        "id": "arbeitnow-ai-engineer-berlin-87342",
+        "title": "AI Engineer (m/w/d)",
+        "company": "Presales Unleashed GmbH",
+        "location": "Berlin",
+        "job_type": "Unbefristeter arbeitsvertrag, berufserfahren",
+        "url": "https://www.arbeitnow.com/jobs/companies/presales-unleashed-gmbh/ai-engineer-berlin-87342",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-20T21:30:28+00:00",
+        "remote": true
+    },
+    {
+        "id": "arbeitnow-security-engineer-eu-remote-germany-137267",
+        "title": "Security Engineer (EU Remote)",
+        "company": "Gurobioptimization",
+        "location": "Germany",
+        "job_type": "Full-Time Remote",
+        "url": "https://www.arbeitnow.com/jobs/companies/gurobioptimization/security-engineer-eu-remote-germany-137267",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-20T21:07:46+00:00",
         "remote": false
     },
     {
@@ -30,39 +74,6 @@
         "url": "https://www.arbeitnow.com/jobs/companies/duck-duck-go/remote-staff-security-engineer-appsec-5477",
         "source": "Arbeitnow",
         "published_at": "2026-12-20T12:40:12+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-head-of-product-security-a-zurich-276757",
-        "title": "Head of Industrial Product Security (a)",
-        "company": "cyberunity AG",
-        "location": "Zürich",
-        "job_type": "Indefinite contract (unbefristeter arbeitsvertrag), manager",
-        "url": "https://www.arbeitnow.ch/jobs/companies/cyberunity-ag/head-of-product-security-a-zurich-276757",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-20T17:17:19+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-social-media-manager-remote-quereinsteiger-berlin-296067",
-        "title": "Social Media Manager - Remote - Quereinsteiger",
-        "company": "Evolution AI",
-        "location": "Berlin",
-        "job_type": "Unbefristeter arbeitsvertrag, berufseinstieg",
-        "url": "https://www.arbeitnow.com/jobs/companies/evolution-ai/social-media-manager-remote-quereinsteiger-berlin-296067",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-20T05:00:32+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-social-media-manager-berlin-201616",
-        "title": "Social Media Manager m/w/d",
-        "company": "Evolution AI",
-        "location": "Berlin",
-        "job_type": "Unbefristeter arbeitsvertrag, teamleitung",
-        "url": "https://www.arbeitnow.com/jobs/companies/evolution-ai/social-media-manager-berlin-201616",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-20T05:00:32+00:00",
         "remote": true
     },
     {

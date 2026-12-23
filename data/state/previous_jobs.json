@@ -1,5 +1,27 @@
 [
     {
+        "id": "arbeitnow-remote-senior-it-training-adoption-specialist-microsoft-dynamics-365-dusseldorf-345268",
+        "title": "Senior IT Training & Adoption Specialist (Microsoft Dynamics 365)",
+        "company": "Signode",
+        "location": "Remote job",
+        "job_type": "Mid, fulltime permanent",
+        "url": "https://www.arbeitnow.com/jobs/companies/signode/remote-senior-it-training-adoption-specialist-microsoft-dynamics-365-dusseldorf-345268",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-23T06:31:32+00:00",
+        "remote": true
+    },
+    {
+        "id": "ashby-a419f833-613c-4530-9c34-bcd578cd27c3",
+        "title": "Head of AI Transformation, APAC",
+        "company": "OpenAI",
+        "location": "Remote",
+        "job_type": "FullTime, Go To Market",
+        "url": "https://jobs.ashbyhq.com/openai/a419f833-613c-4530-9c34-bcd578cd27c3",
+        "source": "Ashby",
+        "published_at": "2026-12-23T05:23:11.330000+00:00",
+        "remote": true
+    },
+    {
         "id": "greenhouse-3684501",
         "title": "Forward-Deployed AI Accelerator (FDA)",
         "company": "Stripe",
@@ -8,17 +30,6 @@
         "url": "https://stripe.com/jobs/search?gh_jid=8506653",
         "source": "Greenhouse",
         "published_at": "2026-12-22T17:46:23-05:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-ai-research-engineer-agentic-reinforcement-learning-100-remote-worldwide-united-kindom-200582",
-        "title": "AI Research Engineer (Agentic Reinforcement Learning) - 100% Remote Worldwide",
-        "company": "Tether Operations Limited",
-        "location": "Remote job",
-        "job_type": "Experienced, fulltime permanent",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/tether-operations-limited/ai-research-engineer-agentic-reinforcement-learning-100-remote-worldwide-united-kindom-200582",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-22T21:31:33+00:00",
         "remote": true
     },
     {
@@ -33,59 +44,37 @@
         "remote": true
     },
     {
-        "id": "ashby-e168a834-152f-4e02-a028-7d153685e782",
-        "title": "Growth Lead, Korea",
-        "company": "OpenAI",
+        "id": "arbeitnow-remote-senior-backend-engineer-go-berlin-339380",
+        "title": "Senior Backend Engineer (Go) (m/w/d)",
+        "company": "Recare Deutschland GmbH",
+        "location": "Remote job",
+        "job_type": "Experienced, fulltime permanent",
+        "url": "https://www.arbeitnow.com/jobs/companies/recare-deutschland-gmbh/remote-senior-backend-engineer-go-berlin-339380",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-23T03:31:45+00:00",
+        "remote": true
+    },
+    {
+        "id": "arbeitnow-remote-software-test-engineer-bern-20092",
+        "title": "Software Test Engineer",
+        "company": "SwissPeak Partners GmbH",
+        "location": "Remote job",
+        "job_type": "Experienced, fulltime permanent",
+        "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-20092",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-23T06:31:34+00:00",
+        "remote": true
+    },
+    {
+        "id": "arbeitnow-remote-cinder-expert-network-218613",
+        "title": "Cinder Expert Network",
+        "company": "Cinder",
         "location": "Remote",
-        "job_type": "FullTime, Go To Market",
-        "url": "https://jobs.ashbyhq.com/openai/e168a834-152f-4e02-a028-7d153685e782",
-        "source": "Ashby",
-        "published_at": "2026-12-22T07:53:25.676000+00:00",
-        "remote": true
-    },
-    {
-        "id": "ashby-8c528169-a243-4145-9611-b1455fa269ac",
-        "title": "Sales Manager, Mid-Market",
-        "company": "OpenAI",
-        "location": "Remote",
-        "job_type": "FullTime, Go To Market",
-        "url": "https://jobs.ashbyhq.com/openai/8c528169-a243-4145-9611-b1455fa269ac",
-        "source": "Ashby",
-        "published_at": "2026-12-22T06:13:14.297000+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-remote-senior-test-automation-engineer-playwright-ai-driven-testing-eindhoven-280253",
-        "title": "Senior Test Automation Engineer (Playwright & AI Driven Testing)",
-        "company": "Itility B.V.",
-        "location": "Werken op afstand",
-        "job_type": "Mid, fulltime fixed term",
-        "url": "https://www.arbeitnow.nl/jobs/companies/itility-bv/remote-senior-test-automation-engineer-playwright-ai-driven-testing-eindhoven-280253",
+        "job_type": "Contract",
+        "url": "https://www.arbeitnow.com/jobs/companies/cinder/remote-cinder-expert-network-218613",
         "source": "Arbeitnow",
-        "published_at": "2026-12-22T12:51:41+00:00",
+        "published_at": "2026-12-23T03:40:16+00:00",
         "remote": true
-    },
-    {
-        "id": "arbeitnow-remote-senior-embedded-software-engineer-device-platform-all-genders-376036",
-        "title": "Senior Embedded Software Engineer – Device Platform (all genders)",
-        "company": "Tonies",
-        "location": "Germany - Remote",
-        "job_type": "Full Time",
-        "url": "https://www.arbeitnow.com/jobs/companies/tonies/remote-senior-embedded-software-engineer-device-platform-all-genders-376036",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-22T21:40:12+00:00",
-        "remote": false
-    },
-    {
-        "id": "arbeitnow-principal-mechanical-commissioning-engineer-london-429176",
-        "title": "Principal Mechanical Commissioning Engineer",
-        "company": "Volta",
-        "location": "United Kingdom - Remote",
-        "job_type": "Full Time",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/volta/principal-mechanical-commissioning-engineer-london-429176",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-22T21:40:12+00:00",
-        "remote": false
     },
     {
         "id": "greenhouse-3681165",
@@ -96,17 +85,6 @@
         "url": "https://www.coinbase.com/careers/positions/8496999?gh_jid=8496999",
         "source": "Greenhouse",
         "published_at": "2026-12-22T15:17:28-05:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-remote-senior-data-scientist-research-eu-uk-berlin-431349",
-        "title": "Senior Data Scientist - Research EU/UK (m/f/x)",
-        "company": "Makersite GmbH",
-        "location": "Remote job",
-        "job_type": "Experienced, fulltime permanent",
-        "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-data-scientist-research-eu-uk-berlin-431349",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-22T18:31:30+00:00",
         "remote": true
     },
     {
@@ -154,6 +132,17 @@
         "remote": true
     },
     {
+        "id": "arbeitnow-remote-senior-backend-engineer-architecture-germany-157483",
+        "title": "Senior Backend Engineer Architecture (m/f/d)",
+        "company": "Hilobyaktiia",
+        "location": "Germany",
+        "job_type": "Full time, mid-senior",
+        "url": "https://www.arbeitnow.com/jobs/companies/hilobyaktiia/remote-senior-backend-engineer-architecture-germany-157483",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-23T09:20:15+00:00",
+        "remote": true
+    },
+    {
         "id": "arbeitnow-remote-senior-backend-engineer-architecture-france-153206",
         "title": "Senior Backend Engineer Architecture (m/f/d)",
         "company": "Hilobyaktiia",
@@ -165,25 +154,80 @@
         "remote": true
     },
     {
-        "id": "arbeitnow-remote-cloud-platform-engineer-betrieb-bonn-486301",
-        "title": "Cloud Platform Engineer - Betrieb (m/w/d)",
-        "company": "virtual7 GmbH",
-        "location": "Homeoffice",
-        "job_type": "Experienced, freelance",
-        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-platform-engineer-betrieb-bonn-486301",
+        "id": "arbeitnow-lead-software-engineer-platform-karlsruhe-116800",
+        "title": "Lead Software Engineer, Platform (m/f/d)",
+        "company": "RhymeQ Technologies GmbH",
+        "location": "Karlsruhe",
+        "job_type": "Permanent employment, professional / experienced",
+        "url": "https://www.arbeitnow.com/jobs/companies/rhymeq-technologies-gmbh/lead-software-engineer-platform-karlsruhe-116800",
         "source": "Arbeitnow",
-        "published_at": "2026-12-22T18:31:32+00:00",
+        "published_at": "2026-12-23T12:01:02+00:00",
         "remote": true
     },
     {
-        "id": "arbeitnow-remote-senior-cloud-software-engineer-bonn-218839",
-        "title": "Senior Cloud Software Engineer (m/w/d)",
-        "company": "virtual7 GmbH",
-        "location": "Homeoffice",
-        "job_type": "Experienced, freelance",
-        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-cloud-software-engineer-bonn-218839",
+        "id": "arbeitnow-data-engineer-azure-databricks-data-lakehouse-zurich-448388",
+        "title": "Data Engineer – Azure Databricks / Data Lakehouse",
+        "company": "Coopers Group AG",
+        "location": "Zürich",
+        "job_type": "Befristeter arbeitsvertrag, contract, berufserfahren",
+        "url": "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/data-engineer-azure-databricks-data-lakehouse-zurich-448388",
         "source": "Arbeitnow",
-        "published_at": "2026-12-22T18:31:32+00:00",
+        "published_at": "2026-12-23T11:00:41+00:00",
+        "remote": true
+    },
+    {
+        "id": "arbeitnow-remote-senior-mobile-engineer-ios-android-germany-199303",
+        "title": "Senior Mobile Engineer iOS & Android (m/f/d)",
+        "company": "Hilobyaktiia",
+        "location": "Germany",
+        "job_type": "mid-senior",
+        "url": "https://www.arbeitnow.com/jobs/companies/hilobyaktiia/remote-senior-mobile-engineer-ios-android-germany-199303",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-23T09:20:15+00:00",
+        "remote": true
+    },
+    {
+        "id": "arbeitnow-remote-machine-learning-engineer-part-time-french-english-france-154718",
+        "title": "Machine Learning Engineer (Part-Time | French & English)",
+        "company": "Intetics 2",
+        "location": "France",
+        "job_type": "",
+        "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-machine-learning-engineer-part-time-french-english-france-154718",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-23T08:20:20+00:00",
+        "remote": true
+    },
+    {
+        "id": "arbeitnow-remote-data-scientist-part-time-french-english-france-496534",
+        "title": "Data Scientist (Part-Time | French & English)",
+        "company": "Intetics 2",
+        "location": "France",
+        "job_type": "",
+        "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-data-scientist-part-time-french-english-france-496534",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-23T08:20:20+00:00",
+        "remote": true
+    },
+    {
+        "id": "arbeitnow-remote-data-engineer-part-time-french-english-france-318872",
+        "title": "Data Engineer (Part-Time | French & English)",
+        "company": "Intetics 2",
+        "location": "France",
+        "job_type": "",
+        "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-data-engineer-part-time-french-english-france-318872",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-23T08:20:20+00:00",
+        "remote": true
+    },
+    {
+        "id": "arbeitnow-remote-data-architect-part-time-french-english-france-190494",
+        "title": "Data Architect (Part-Time | French & English)",
+        "company": "Intetics 2",
+        "location": "France",
+        "job_type": "",
+        "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-data-architect-part-time-french-english-france-190494",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-23T08:20:20+00:00",
         "remote": true
     },
     {
@@ -195,28 +239,6 @@
         "url": "https://www.arbeitnow.fr/jobs/companies/hilobyaktiia/remote-senior-mobile-engineer-ios-android-france-320238",
         "source": "Arbeitnow",
         "published_at": "2026-12-23T02:20:12+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-remote-senior-network-engineer-bonn-425082",
-        "title": "Senior Network Engineer (m/w/d)",
-        "company": "virtual7 GmbH",
-        "location": "Homeoffice",
-        "job_type": "Experienced, freelance",
-        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-network-engineer-bonn-425082",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-22T18:31:32+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-senior-datenbank-spezialist-business-data-engineer-analyst-22194-80-100-winterthur-326240",
-        "title": "Senior Datenbank-Spezialist / Business Data Engineer & Analyst (22194 / 80–100%)",
-        "company": "IQ Plus AG",
-        "location": "Winterthur",
-        "job_type": "Unbefristeter arbeitsvertrag, berufserfahren",
-        "url": "https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/senior-datenbank-spezialist-business-data-engineer-analyst-22194-80-100-winterthur-326240",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-22T09:31:11+00:00",
         "remote": true
     },
     {
@@ -250,28 +272,6 @@
         "url": "https://job-boards.greenhouse.io/gitlab/jobs/8995512002",
         "source": "Greenhouse",
         "published_at": "2026-12-22T09:56:06-05:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-remote-technical-support-engineer-apac-79152",
-        "title": "Technical Support Engineer (APAC)",
-        "company": "Lovable",
-        "location": "Remote",
-        "job_type": "Full Time",
-        "url": "https://www.arbeitnow.com/jobs/companies/lovable/remote-technical-support-engineer-apac-79152",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-23T00:40:13+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-remote-job-home-office-job-als-social-media-und-online-promotor-in-zurich-423521",
-        "title": "Remote Job / Home Office Job als Social Media und Online Promotor/in",
-        "company": "HomeOfficeClub.ch",
-        "location": "Zürich",
-        "job_type": "Unbefristeter arbeitsvertrag, hilfstätigkeit / student",
-        "url": "https://www.arbeitnow.ch/jobs/companies/homeofficeclubch/remote-job-home-office-job-als-social-media-und-online-promotor-in-zurich-423521",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-22T12:30:52+00:00",
         "remote": true
     }
 ]

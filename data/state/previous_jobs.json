@@ -11,6 +11,17 @@
         "remote": true
     },
     {
+        "id": "arbeitnow-remote-international-trail-data-contractor-france-295292",
+        "title": "International Trail Data Contractor, France",
+        "company": "Alltrails",
+        "location": "REMOTE",
+        "job_type": "Contract",
+        "url": "https://www.arbeitnow.fr/jobs/companies/alltrails/remote-international-trail-data-contractor-france-295292",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-24T03:27:07+00:00",
+        "remote": false
+    },
+    {
         "id": "arbeitnow-machine-learning-computer-graphics-engineer-remote-part-full-time-junior-mid-senior-zurich-425299",
         "title": "Machine Learning / Computer Graphics Engineer (remote part/full time) - Junior/Mid/Senior",
         "company": "Imnoo AG",
@@ -19,6 +30,72 @@
         "url": "https://www.arbeitnow.ch/jobs/companies/imnoo-ag/machine-learning-computer-graphics-engineer-remote-part-full-time-junior-mid-senior-zurich-425299",
         "source": "Arbeitnow",
         "published_at": "2026-12-23T18:31:30+00:00",
+        "remote": true
+    },
+    {
+        "id": "ashby-b01db220-69a4-4185-ada3-43a86acda6c6",
+        "title": "Cloud Marketplace Deal Ops Lead",
+        "company": "OpenAI",
+        "location": "Remote",
+        "job_type": "FullTime, Go To Market",
+        "url": "https://jobs.ashbyhq.com/openai/b01db220-69a4-4185-ada3-43a86acda6c6",
+        "source": "Ashby",
+        "published_at": "2026-12-24T00:04:39.284000+00:00",
+        "remote": true
+    },
+    {
+        "id": "arbeitnow-remote-full-stack-developer-java-react-357658",
+        "title": "Full Stack Developer - Java & React (f/m/d)",
+        "company": "ecosio",
+        "location": "Austria, Spain, UK, Italy, Hungary, Portugal, Croatia - Remote",
+        "job_type": "",
+        "url": "https://www.arbeitnow.com/jobs/companies/ecosio/remote-full-stack-developer-java-react-357658",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-24T00:55:26+00:00",
+        "remote": false
+    },
+    {
+        "id": "arbeitnow-remote-full-stack-developer-java-react-262610",
+        "title": "Full Stack Developer - Java & React (f/m/d)",
+        "company": "ecosio",
+        "location": "Austria, Germany, Spain, Italy, Hungary, Portugal, Croatia - Remote",
+        "job_type": "",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/ecosio/remote-full-stack-developer-java-react-262610",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-24T00:55:26+00:00",
+        "remote": false
+    },
+    {
+        "id": "arbeitnow-remote-staff-ai-software-engineer-318607",
+        "title": "Staff AI Software Engineer",
+        "company": "Matchmatch",
+        "location": "Remote",
+        "job_type": "Full Time",
+        "url": "https://www.arbeitnow.com/jobs/companies/matchmatch/remote-staff-ai-software-engineer-318607",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-24T00:40:11+00:00",
+        "remote": true
+    },
+    {
+        "id": "ashby-046e0795-a31d-4436-8cd2-e02b764e36b1",
+        "title": "Global Head of AI Transformation Academy",
+        "company": "OpenAI",
+        "location": "Remote",
+        "job_type": "FullTime, Go To Market",
+        "url": "https://jobs.ashbyhq.com/openai/046e0795-a31d-4436-8cd2-e02b764e36b1",
+        "source": "Ashby",
+        "published_at": "2026-12-24T00:13:29.955000+00:00",
+        "remote": true
+    },
+    {
+        "id": "arbeitnow-remote-ai-engineer-berlin-184216",
+        "title": "AI Engineer (m/w/d)",
+        "company": "Natuvion GmbH",
+        "location": "Remote job",
+        "job_type": "Experienced, fulltime permanent",
+        "url": "https://www.arbeitnow.com/jobs/companies/natuvion-gmbh/remote-ai-engineer-berlin-184216",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-23T21:31:49+00:00",
         "remote": true
     },
     {
@@ -88,17 +165,6 @@
         "remote": true
     },
     {
-        "id": "greenhouse-3684501",
-        "title": "Forward-Deployed AI Accelerator (FDA)",
-        "company": "Stripe",
-        "location": "Seattle, San Francisco, Remote",
-        "job_type": "Full Time",
-        "url": "https://stripe.com/jobs/search?gh_jid=8506653",
-        "source": "Greenhouse",
-        "published_at": "2026-12-22T17:46:23-05:00",
-        "remote": true
-    },
-    {
         "id": "arbeitnow-remote-ai-translation-quality-reviewer-french-italian-independent-contractor-germany-351736",
         "title": "AI Translation Quality Reviewer - French & Italian (Independent Contractor)",
         "company": "Cloudfactory",
@@ -110,14 +176,14 @@
         "remote": true
     },
     {
-        "id": "arbeitnow-remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-376347",
-        "title": "Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d)",
-        "company": "virtual7 GmbH",
-        "location": "Homeoffice",
-        "job_type": "Experienced, freelance",
-        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-376347",
+        "id": "arbeitnow-remote-staff-backend-engineer-go-async-137904",
+        "title": "Staff Backend Engineer (Go), Async",
+        "company": "gitlab",
+        "location": "Remote",
+        "job_type": "",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-staff-backend-engineer-go-async-137904",
         "source": "Arbeitnow",
-        "published_at": "2026-12-23T12:31:53+00:00",
+        "published_at": "2026-12-24T00:55:26+00:00",
         "remote": true
     },
     {
@@ -132,6 +198,17 @@
         "remote": true
     },
     {
+        "id": "arbeitnow-remote-data-privacy-compliance-specialist-amsterdam-rotterdam-394144",
+        "title": "Data Privacy Compliance Specialist",
+        "company": "DeepHealth",
+        "location": "Remote job",
+        "job_type": "Mid, fulltime permanent",
+        "url": "https://www.arbeitnow.nl/jobs/companies/deephealth/remote-data-privacy-compliance-specialist-amsterdam-rotterdam-394144",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-23T21:31:53+00:00",
+        "remote": true
+    },
+    {
         "id": "arbeitnow-remote-senior-solutions-engineer-dach-481101",
         "title": "Senior Solutions Engineer - DACH",
         "company": "Amplitude",
@@ -143,36 +220,14 @@
         "remote": false
     },
     {
-        "id": "arbeitnow-data-annotation-contributor-eea-based-berlin-204071",
-        "title": "Data Annotation Contributor - EEA Based",
-        "company": "Lightly AG",
-        "location": "Berlin",
-        "job_type": "Freelancer / independent contractor, freelance, professional / experienced",
-        "url": "https://www.arbeitnow.com/jobs/companies/lightly-ag/data-annotation-contributor-eea-based-berlin-204071",
+        "id": "arbeitnow-remote-test-automation-engineer-with-devops-skills-germany-91275",
+        "title": "Test Automation Engineer with DevOps Skills (m/f/d)",
+        "company": "Fioneer",
+        "location": "Germany",
+        "job_type": "",
+        "url": "https://www.arbeitnow.com/jobs/companies/fioneer/remote-test-automation-engineer-with-devops-skills-germany-91275",
         "source": "Arbeitnow",
-        "published_at": "2026-12-23T16:30:44+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-remote-data-analytics-engineer-bonn-345441",
-        "title": "Data Analytics Engineer (m/w/d)",
-        "company": "virtual7 GmbH",
-        "location": "Homeoffice",
-        "job_type": "Experienced, freelance",
-        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-data-analytics-engineer-bonn-345441",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-23T12:31:53+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-remote-senior-gca-infrastructure-engineer-bonn-385201",
-        "title": "Senior GCA Infrastructure Engineer (m/w/d)",
-        "company": "virtual7 GmbH",
-        "location": "Homeoffice",
-        "job_type": "Experienced, freelance",
-        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-gca-infrastructure-engineer-bonn-385201",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-23T12:31:53+00:00",
+        "published_at": "2026-12-24T03:20:14+00:00",
         "remote": true
     },
     {
@@ -185,6 +240,138 @@
         "source": "Arbeitnow",
         "published_at": "2026-12-23T11:00:41+00:00",
         "remote": true
+    },
+    {
+        "id": "arbeitnow-expert-support-technique-et-comptable-teletravail-complet-possible-bordeaux-gironde-landes-paris-88056",
+        "title": "Expert Support Technique et Comptable (Télétravail complet possible - Bordeaux / Gironde / Landes)",
+        "company": "Pennylane SAS",
+        "location": "All France (remote)",
+        "job_type": "Full Time",
+        "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/expert-support-technique-et-comptable-teletravail-complet-possible-bordeaux-gironde-landes-paris-88056",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-24T03:40:15+00:00",
+        "remote": false
+    },
+    {
+        "id": "arbeitnow-expert-support-technique-et-comptable-teletravail-normandie-nord-paris-463883",
+        "title": "Expert Support Technique et Comptable (Télétravail Normandie / Nord)",
+        "company": "Pennylane SAS",
+        "location": "All France (remote)",
+        "job_type": "Full Time",
+        "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/expert-support-technique-et-comptable-teletravail-normandie-nord-paris-463883",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-24T03:40:15+00:00",
+        "remote": false
+    },
+    {
+        "id": "arbeitnow-expert-support-technique-et-comptable-teletravail-complet-possible-grand-est-paris-57203",
+        "title": "Expert Support Technique et Comptable (Télétravail complet possible - Grand Est)",
+        "company": "Pennylane SAS",
+        "location": "All France (remote)",
+        "job_type": "Full Time",
+        "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/expert-support-technique-et-comptable-teletravail-complet-possible-grand-est-paris-57203",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-24T03:40:15+00:00",
+        "remote": false
+    },
+    {
+        "id": "arbeitnow-expert-support-technique-et-comptable-teletravail-complet-possible-auvergne-rhone-alpes-paca-paris-364233",
+        "title": "Expert Support Technique et Comptable (Télétravail complet possible - Auvergne Rhône Alpes & PACA)",
+        "company": "Pennylane SAS",
+        "location": "All France (remote)",
+        "job_type": "Full Time",
+        "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/expert-support-technique-et-comptable-teletravail-complet-possible-auvergne-rhone-alpes-paca-paris-364233",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-24T03:40:15+00:00",
+        "remote": false
+    },
+    {
+        "id": "arbeitnow-expert-support-technique-et-comptable-teletravail-complet-possible-bretagne-paris-208189",
+        "title": "Expert Support Technique et Comptable (Télétravail complet possible - Bretagne)",
+        "company": "Pennylane SAS",
+        "location": "All France (remote)",
+        "job_type": "Full Time",
+        "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/expert-support-technique-et-comptable-teletravail-complet-possible-bretagne-paris-208189",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-24T03:40:15+00:00",
+        "remote": false
+    },
+    {
+        "id": "arbeitnow-expert-support-technique-et-comptable-teletravail-complet-possible-pays-basque-et-bearn-paris-169271",
+        "title": "Expert Support Technique et Comptable (Télétravail complet possible - Pays Basque et Béarn)",
+        "company": "Pennylane SAS",
+        "location": "All France (remote)",
+        "job_type": "Full Time",
+        "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/expert-support-technique-et-comptable-teletravail-complet-possible-pays-basque-et-bearn-paris-169271",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-24T03:40:15+00:00",
+        "remote": false
+    },
+    {
+        "id": "arbeitnow-expert-support-technique-et-comptable-teletravail-complet-possible-occitanie-paris-254366",
+        "title": "Expert Support Technique et Comptable (Télétravail complet possible - Occitanie)",
+        "company": "Pennylane SAS",
+        "location": "All France (remote)",
+        "job_type": "Full Time",
+        "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/expert-support-technique-et-comptable-teletravail-complet-possible-occitanie-paris-254366",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-24T03:40:15+00:00",
+        "remote": false
+    },
+    {
+        "id": "arbeitnow-expert-support-technique-et-comptable-teletravail-complet-possible-limousin-dordogne-lot-et-garonne-paris-19330",
+        "title": "Expert Support Technique et Comptable (Télétravail complet possible - Limousin / Dordogne / Lot-et-Garonne)",
+        "company": "Pennylane SAS",
+        "location": "All France (remote)",
+        "job_type": "Full Time",
+        "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/expert-support-technique-et-comptable-teletravail-complet-possible-limousin-dordogne-lot-et-garonne-paris-19330",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-24T03:40:15+00:00",
+        "remote": false
+    },
+    {
+        "id": "arbeitnow-expert-support-technique-et-comptable-teletravail-complet-possible-charente-charente-maritime-deux-sevres-paris-43607",
+        "title": "Expert Support Technique et Comptable (Télétravail complet possible - Charente / Charente-Maritime / Deux-Sèvres)",
+        "company": "Pennylane SAS",
+        "location": "All France (remote)",
+        "job_type": "Full Time",
+        "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/expert-support-technique-et-comptable-teletravail-complet-possible-charente-charente-maritime-deux-sevres-paris-43607",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-24T03:40:15+00:00",
+        "remote": false
+    },
+    {
+        "id": "arbeitnow-remote-staff-product-designer-ai-models-304375",
+        "title": "Staff Product Designer, AI Models",
+        "company": "gitlab",
+        "location": "Remote",
+        "job_type": "",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-staff-product-designer-ai-models-304375",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-24T00:55:26+00:00",
+        "remote": true
+    },
+    {
+        "id": "arbeitnow-remote-staff-product-designer-ai-automations-and-events-190417",
+        "title": "Staff Product Designer, AI Automations and Events",
+        "company": "gitlab",
+        "location": "Remote",
+        "job_type": "",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-staff-product-designer-ai-automations-and-events-190417",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-24T00:55:26+00:00",
+        "remote": true
+    },
+    {
+        "id": "arbeitnow-expert-support-technique-et-comptable-paris-5998",
+        "title": "Expert Support Technique et Comptable",
+        "company": "Pennylane SAS",
+        "location": "All France (remote)",
+        "job_type": "Full Time",
+        "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/expert-support-technique-et-comptable-paris-5998",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-24T03:40:15+00:00",
+        "remote": false
     },
     {
         "id": "greenhouse-3686505",
@@ -206,17 +393,6 @@
         "url": "https://job-boards.greenhouse.io/gitlab/jobs/8995871002",
         "source": "Greenhouse",
         "published_at": "2026-12-23T15:03:20-05:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-customer-service-specialist-fur-premium-hundezubehor-berlin-297216",
-        "title": "Customer Service Specialist (m/w/d) für Premium Hundezubehör",
-        "company": "William Walker GmbH",
-        "location": "Berlin",
-        "job_type": "Befristeter arbeitsvertrag, berufserfahren",
-        "url": "https://www.arbeitnow.com/jobs/companies/william-walker-gmbh/customer-service-specialist-fur-premium-hundezubehor-berlin-297216",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-23T14:30:54+00:00",
         "remote": true
     }
 ]

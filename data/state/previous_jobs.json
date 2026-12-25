@@ -1,5 +1,16 @@
 [
     {
+        "id": "arbeitnow-remote-senior-software-engineer-database-reliability-175150",
+        "title": "Senior Software Engineer, Database Reliability",
+        "company": "LangChain",
+        "location": "Remote",
+        "job_type": "Full Time",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/langchain/remote-senior-software-engineer-database-reliability-175150",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-25T09:40:13+00:00",
+        "remote": true
+    },
+    {
         "id": "ashby-3b20d48a-a3a9-47cd-8f59-7a87d00e7e23",
         "title": "Head of Strategic Buying Programs",
         "company": "OpenAI",
@@ -41,17 +52,6 @@
         "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-product-engineer-germany-133291",
         "source": "Arbeitnow",
         "published_at": "2026-12-24T21:31:41+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-remote-senior-architect-enterprise-agentic-automation-delivery-solution-process-re-design-247146",
-        "title": "Senior Architect, Enterprise Agentic Automation (Delivery, Solution & Process Re-Design)",
-        "company": "Camunda",
-        "location": "Remote",
-        "job_type": "Full Time",
-        "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-senior-architect-enterprise-agentic-automation-delivery-solution-process-re-design-247146",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-24T09:40:16+00:00",
         "remote": true
     },
     {

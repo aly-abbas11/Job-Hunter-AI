@@ -1,79 +1,24 @@
 [
     {
-        "id": "arbeitnow-remote-senior-software-engineer-database-reliability-175150",
-        "title": "Senior Software Engineer, Database Reliability",
-        "company": "LangChain",
-        "location": "Remote",
-        "job_type": "Full Time",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/langchain/remote-senior-software-engineer-database-reliability-175150",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-25T09:40:13+00:00",
-        "remote": true
-    },
-    {
-        "id": "ashby-3b20d48a-a3a9-47cd-8f59-7a87d00e7e23",
-        "title": "Head of Strategic Buying Programs",
-        "company": "OpenAI",
-        "location": "Remote",
-        "job_type": "FullTime, Go To Market",
-        "url": "https://jobs.ashbyhq.com/openai/3b20d48a-a3a9-47cd-8f59-7a87d00e7e23",
-        "source": "Ashby",
-        "published_at": "2026-12-24T20:51:28.100000+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-remote-ai-translation-quality-reviewer-french-italian-independent-contractor-france-356286",
-        "title": "AI Translation Quality Reviewer - French & Italian (Independent Contractor)",
-        "company": "Cloudfactory",
-        "location": "France",
-        "job_type": "Contract",
-        "url": "https://www.arbeitnow.fr/jobs/companies/cloudfactory/remote-ai-translation-quality-reviewer-french-italian-independent-contractor-france-356286",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-24T20:20:19+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-remote-lawyer-ai-expert-germany-25410",
-        "title": "Lawyer, AI Expert",
-        "company": "Weekday 1",
-        "location": "Germany",
-        "job_type": "Contract, associate",
-        "url": "https://www.arbeitnow.com/jobs/companies/weekday-1/remote-lawyer-ai-expert-germany-25410",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-24T18:20:06+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-remote-senior-product-engineer-germany-133291",
-        "title": "Senior Product Engineer (m/f/x)",
-        "company": "Makersite GmbH",
-        "location": "Remote job",
+        "id": "arbeitnow-remote-ai-solution-architect-nurnberg-mittelfranken-68916",
+        "title": "AI Solution Architect (m/w/d)",
+        "company": "virtual7 GmbH",
+        "location": "Homeoffice",
         "job_type": "Experienced, fulltime permanent",
-        "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-product-engineer-germany-133291",
+        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-ai-solution-architect-nurnberg-mittelfranken-68916",
         "source": "Arbeitnow",
-        "published_at": "2026-12-24T21:31:41+00:00",
+        "published_at": "2026-12-25T15:31:28+00:00",
         "remote": true
     },
     {
-        "id": "arbeitnow-remote-platform-devops-sre-engineer-paris-322007",
-        "title": "Platform / DevOps / SRE Engineer",
-        "company": "European Dynamics",
-        "location": "Paris, France",
-        "job_type": "Full time, mid-senior",
-        "url": "https://www.arbeitnow.fr/jobs/companies/european-dynamics/remote-platform-devops-sre-engineer-paris-322007",
+        "id": "arbeitnow-remote-senior-oracle-data-engineer-karlsruhe-133997",
+        "title": "Senior Oracle Data Engineer (m/w/d)",
+        "company": "virtual7 GmbH",
+        "location": "Homeoffice",
+        "job_type": "Experienced, fulltime permanent",
+        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-oracle-data-engineer-karlsruhe-133997",
         "source": "Arbeitnow",
-        "published_at": "2026-12-24T17:20:04+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-remote-data-engineer-paris-60367",
-        "title": "Data Engineer",
-        "company": "European Dynamics",
-        "location": "Paris, France",
-        "job_type": "Full time, mid-senior",
-        "url": "https://www.arbeitnow.fr/jobs/companies/european-dynamics/remote-data-engineer-paris-60367",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-24T17:20:04+00:00",
+        "published_at": "2026-12-25T15:31:28+00:00",
         "remote": true
     }
 ]

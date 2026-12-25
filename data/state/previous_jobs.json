@@ -1,16 +1,5 @@
 [
     {
-        "id": "ashby-b01db220-69a4-4185-ada3-43a86acda6c6",
-        "title": "Cloud Marketplace Deal Ops Lead",
-        "company": "OpenAI",
-        "location": "Remote",
-        "job_type": "FullTime, Go To Market",
-        "url": "https://jobs.ashbyhq.com/openai/b01db220-69a4-4185-ada3-43a86acda6c6",
-        "source": "Ashby",
-        "published_at": "2026-12-24T00:04:39.284000+00:00",
-        "remote": true
-    },
-    {
         "id": "ashby-3b20d48a-a3a9-47cd-8f59-7a87d00e7e23",
         "title": "Head of Strategic Buying Programs",
         "company": "OpenAI",
@@ -19,17 +8,6 @@
         "url": "https://jobs.ashbyhq.com/openai/3b20d48a-a3a9-47cd-8f59-7a87d00e7e23",
         "source": "Ashby",
         "published_at": "2026-12-24T20:51:28.100000+00:00",
-        "remote": true
-    },
-    {
-        "id": "ashby-046e0795-a31d-4436-8cd2-e02b764e36b1",
-        "title": "Global Head of AI Transformation Academy",
-        "company": "OpenAI",
-        "location": "Remote",
-        "job_type": "FullTime, Go To Market",
-        "url": "https://jobs.ashbyhq.com/openai/046e0795-a31d-4436-8cd2-e02b764e36b1",
-        "source": "Ashby",
-        "published_at": "2026-12-24T00:13:29.955000+00:00",
         "remote": true
     },
     {
@@ -52,6 +30,17 @@
         "url": "https://www.arbeitnow.com/jobs/companies/weekday-1/remote-lawyer-ai-expert-germany-25410",
         "source": "Arbeitnow",
         "published_at": "2026-12-24T18:20:06+00:00",
+        "remote": true
+    },
+    {
+        "id": "arbeitnow-remote-senior-product-engineer-germany-133291",
+        "title": "Senior Product Engineer (m/f/x)",
+        "company": "Makersite GmbH",
+        "location": "Remote job",
+        "job_type": "Experienced, fulltime permanent",
+        "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-product-engineer-germany-133291",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-24T21:31:41+00:00",
         "remote": true
     },
     {
@@ -86,27 +75,5 @@
         "source": "Arbeitnow",
         "published_at": "2026-12-24T17:20:04+00:00",
         "remote": true
-    },
-    {
-        "id": "arbeitnow-expert-support-technique-et-comptable-teletravail-complet-possible-bordeaux-gironde-landes-paris-88056",
-        "title": "Expert Support Technique et Comptable (Télétravail complet possible - Bordeaux / Gironde / Landes)",
-        "company": "Pennylane SAS",
-        "location": "All France (remote)",
-        "job_type": "Full Time",
-        "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/expert-support-technique-et-comptable-teletravail-complet-possible-bordeaux-gironde-landes-paris-88056",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-24T03:40:15+00:00",
-        "remote": false
-    },
-    {
-        "id": "arbeitnow-expert-support-technique-et-comptable-teletravail-normandie-nord-paris-463883",
-        "title": "Expert Support Technique et Comptable (Télétravail Normandie / Nord)",
-        "company": "Pennylane SAS",
-        "location": "All France (remote)",
-        "job_type": "Full Time",
-        "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/expert-support-technique-et-comptable-teletravail-normandie-nord-paris-463883",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-24T03:40:15+00:00",
-        "remote": false
     }
 ]

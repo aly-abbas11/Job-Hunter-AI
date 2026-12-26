@@ -1,5 +1,16 @@
 [
     {
+        "id": "arbeitnow-remote-sr-data-platform-engineer-448429",
+        "title": "Sr Data Platform Engineer",
+        "company": "dataiku",
+        "location": "Remote",
+        "job_type": "",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/dataiku/remote-sr-data-platform-engineer-448429",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-26T00:55:25+00:00",
+        "remote": true
+    },
+    {
         "id": "arbeitnow-remote-ai-solution-architect-nurnberg-mittelfranken-68916",
         "title": "AI Solution Architect (m/w/d)",
         "company": "virtual7 GmbH",
@@ -8,6 +19,17 @@
         "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-ai-solution-architect-nurnberg-mittelfranken-68916",
         "source": "Arbeitnow",
         "published_at": "2026-12-25T15:31:28+00:00",
+        "remote": true
+    },
+    {
+        "id": "arbeitnow-devops-engineer-w-m-remote-134332",
+        "title": "DevOps Engineer W/M (remote) 🇪🇺",
+        "company": "Pennylane SAS",
+        "location": "Remote",
+        "job_type": "Full Time",
+        "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/devops-engineer-w-m-remote-134332",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-25T21:40:12+00:00",
         "remote": true
     },
     {

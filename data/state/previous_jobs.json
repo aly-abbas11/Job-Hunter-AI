@@ -22,14 +22,36 @@
         "remote": true
     },
     {
-        "id": "arbeitnow-remote-sr-data-platform-engineer-448429",
+        "id": "arbeitnow-remote-sr-data-platform-engineer-440338",
         "title": "Sr Data Platform Engineer",
         "company": "dataiku",
         "location": "Remote",
         "job_type": "",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/dataiku/remote-sr-data-platform-engineer-448429",
+        "url": "https://www.arbeitnow.fr/jobs/companies/dataiku/remote-sr-data-platform-engineer-440338",
         "source": "Arbeitnow",
         "published_at": "2026-12-26T00:55:25+00:00",
+        "remote": true
+    },
+    {
+        "id": "arbeitnow-remote-senior-sales-engineer-majors-uk-nordics-netherlands-25968",
+        "title": "Senior Sales Engineer - Majors (UK/Nordics/Netherlands)",
+        "company": "Datadog",
+        "location": "Remote",
+        "job_type": "",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/datadog/remote-senior-sales-engineer-majors-uk-nordics-netherlands-25968",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-26T18:55:20+00:00",
+        "remote": true
+    },
+    {
+        "id": "arbeitnow-remote-join-our-trusted-contractor-network-skelmersdale-152448",
+        "title": "Join our trusted contractor network",
+        "company": "The Config Team",
+        "location": "Remote job",
+        "job_type": "Experienced, contract",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/the-config-team/remote-join-our-trusted-contractor-network-skelmersdale-152448",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-26T18:31:40+00:00",
         "remote": true
     },
     {
@@ -52,17 +74,6 @@
         "url": "https://www.arbeitnow.com/jobs/companies/constructor/project-manager-data-science-integrations-munich-459438",
         "source": "Arbeitnow",
         "published_at": "2026-12-26T06:40:12+00:00",
-        "remote": false
-    },
-    {
-        "id": "arbeitnow-remote-manager-developer-advocacy-emea-11566",
-        "title": "Manager, Developer Advocacy, EMEA",
-        "company": "Temporal Technologies",
-        "location": "United Kingdom (Remote)",
-        "job_type": "Full Time",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/temporal-technologies/remote-manager-developer-advocacy-emea-11566",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-26T03:40:16+00:00",
         "remote": false
     },
     {

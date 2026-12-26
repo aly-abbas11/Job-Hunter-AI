@@ -1,5 +1,27 @@
 [
     {
+        "id": "arbeitnow-remote-senior-python-backend-engineer-berlin-427375",
+        "title": "Senior Python Backend Engineer (m/f/x)",
+        "company": "Makersite GmbH",
+        "location": "Remote job",
+        "job_type": "Experienced, fulltime permanent",
+        "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-python-backend-engineer-berlin-427375",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-26T06:52:09+00:00",
+        "remote": true
+    },
+    {
+        "id": "arbeitnow-remote-ai-process-forward-deployed-engineer-62163",
+        "title": "AI Process Forward Deployed Engineer",
+        "company": "Camunda",
+        "location": "Remote",
+        "job_type": "Full Time",
+        "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-ai-process-forward-deployed-engineer-62163",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-26T03:40:20+00:00",
+        "remote": true
+    },
+    {
         "id": "arbeitnow-remote-sr-data-platform-engineer-448429",
         "title": "Sr Data Platform Engineer",
         "company": "dataiku",
@@ -11,15 +33,37 @@
         "remote": true
     },
     {
-        "id": "arbeitnow-remote-ai-solution-architect-nurnberg-mittelfranken-68916",
-        "title": "AI Solution Architect (m/w/d)",
-        "company": "virtual7 GmbH",
-        "location": "Homeoffice",
-        "job_type": "Experienced, fulltime permanent",
-        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-ai-solution-architect-nurnberg-mittelfranken-68916",
+        "id": "arbeitnow-remote-senior-staff-product-engineer-full-stack-koln-26050",
+        "title": "Senior/Staff Product Engineer (Full Stack) (m/f/d)",
+        "company": "epilot GmbH",
+        "location": "Remote job",
+        "job_type": "Experienced, fulltime",
+        "url": "https://www.arbeitnow.com/jobs/companies/epilot-gmbh/remote-senior-staff-product-engineer-full-stack-koln-26050",
         "source": "Arbeitnow",
-        "published_at": "2026-12-25T15:31:28+00:00",
+        "published_at": "2026-12-26T06:51:58+00:00",
         "remote": true
+    },
+    {
+        "id": "arbeitnow-project-manager-data-science-integrations-munich-459438",
+        "title": "Project Manager - Data Science Integrations",
+        "company": "Constructor",
+        "location": "Remote",
+        "job_type": "Full Time",
+        "url": "https://www.arbeitnow.com/jobs/companies/constructor/project-manager-data-science-integrations-munich-459438",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-26T06:40:12+00:00",
+        "remote": false
+    },
+    {
+        "id": "arbeitnow-remote-manager-developer-advocacy-emea-11566",
+        "title": "Manager, Developer Advocacy, EMEA",
+        "company": "Temporal Technologies",
+        "location": "United Kingdom (Remote)",
+        "job_type": "Full Time",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/temporal-technologies/remote-manager-developer-advocacy-emea-11566",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-26T03:40:16+00:00",
+        "remote": false
     },
     {
         "id": "arbeitnow-devops-engineer-w-m-remote-134332",
@@ -33,14 +77,36 @@
         "remote": true
     },
     {
-        "id": "arbeitnow-remote-senior-oracle-data-engineer-karlsruhe-133997",
-        "title": "Senior Oracle Data Engineer (m/w/d)",
+        "id": "arbeitnow-remote-lead-software-architect-im-bereich-healthcare-gkv-karlsruhe-423951",
+        "title": "Lead Software Architect im Bereich Healthcare / GKV (m/w/d)",
         "company": "virtual7 GmbH",
         "location": "Homeoffice",
         "job_type": "Experienced, fulltime permanent",
-        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-oracle-data-engineer-karlsruhe-133997",
+        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-lead-software-architect-im-bereich-healthcare-gkv-karlsruhe-423951",
         "source": "Arbeitnow",
-        "published_at": "2026-12-25T15:31:28+00:00",
+        "published_at": "2026-12-26T06:52:07+00:00",
         "remote": true
+    },
+    {
+        "id": "arbeitnow-remote-senior-it-recruiter-karlsruhe-394439",
+        "title": "Senior IT Recruiter (m/w/d)",
+        "company": "virtual7 GmbH",
+        "location": "Homeoffice",
+        "job_type": "Entry, fulltime permanent",
+        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-it-recruiter-karlsruhe-394439",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-26T06:52:07+00:00",
+        "remote": true
+    },
+    {
+        "id": "arbeitnow-remote-product-designer-10960",
+        "title": "Product Designer",
+        "company": "360Learning",
+        "location": "Paris, Remote",
+        "job_type": "Full Time",
+        "url": "https://www.arbeitnow.fr/jobs/companies/360learning/remote-product-designer-10960",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-26T03:09:27+00:00",
+        "remote": false
     }
 ]

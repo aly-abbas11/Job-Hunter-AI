@@ -1,13 +1,35 @@
 [
     {
-        "id": "arbeitnow-remote-senior-python-backend-engineer-berlin-427375",
-        "title": "Senior Python Backend Engineer (m/f/x)",
-        "company": "Makersite GmbH",
+        "id": "arbeitnow-remote-software-test-engineer-bern-151541",
+        "title": "Software Test Engineer",
+        "company": "SwissPeak Partners GmbH",
         "location": "Remote job",
         "job_type": "Experienced, fulltime permanent",
-        "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-python-backend-engineer-berlin-427375",
+        "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-151541",
         "source": "Arbeitnow",
-        "published_at": "2026-12-26T06:52:09+00:00",
+        "published_at": "2026-12-27T09:31:30+00:00",
+        "remote": true
+    },
+    {
+        "id": "arbeitnow-remote-senior-staff-platform-engineer-450411",
+        "title": "(Senior/Staff) Platform Engineer",
+        "company": "Duna",
+        "location": "Remote (Europe)",
+        "job_type": "Full Time",
+        "url": "https://www.arbeitnow.nl/jobs/companies/duna/remote-senior-staff-platform-engineer-450411",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-27T06:40:21+00:00",
+        "remote": false
+    },
+    {
+        "id": "arbeitnow-remote-developer-advocate-france-350338",
+        "title": "Developer Advocate (France)",
+        "company": "Adapty.io",
+        "location": "Remote",
+        "job_type": "Full Time",
+        "url": "https://www.arbeitnow.fr/jobs/companies/adaptyio/remote-developer-advocate-france-350338",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-27T03:40:13+00:00",
         "remote": true
     },
     {
@@ -31,50 +53,6 @@
         "source": "Arbeitnow",
         "published_at": "2026-12-26T21:40:12+00:00",
         "remote": true
-    },
-    {
-        "id": "arbeitnow-remote-senior-sales-engineer-majors-uk-nordics-netherlands-25968",
-        "title": "Senior Sales Engineer - Majors (UK/Nordics/Netherlands)",
-        "company": "Datadog",
-        "location": "Remote",
-        "job_type": "",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/datadog/remote-senior-sales-engineer-majors-uk-nordics-netherlands-25968",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-26T18:55:20+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-remote-join-our-trusted-contractor-network-skelmersdale-152448",
-        "title": "Join our trusted contractor network",
-        "company": "The Config Team",
-        "location": "Remote job",
-        "job_type": "Experienced, contract",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/the-config-team/remote-join-our-trusted-contractor-network-skelmersdale-152448",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-26T18:31:40+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-remote-senior-staff-product-engineer-full-stack-koln-26050",
-        "title": "Senior/Staff Product Engineer (Full Stack) (m/f/d)",
-        "company": "epilot GmbH",
-        "location": "Remote job",
-        "job_type": "Experienced, fulltime",
-        "url": "https://www.arbeitnow.com/jobs/companies/epilot-gmbh/remote-senior-staff-product-engineer-full-stack-koln-26050",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-26T06:51:58+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-project-manager-data-science-integrations-munich-459438",
-        "title": "Project Manager - Data Science Integrations",
-        "company": "Constructor",
-        "location": "Remote",
-        "job_type": "Full Time",
-        "url": "https://www.arbeitnow.com/jobs/companies/constructor/project-manager-data-science-integrations-munich-459438",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-26T06:40:12+00:00",
-        "remote": false
     },
     {
         "id": "arbeitnow-remote-cloud-platform-engineer-betrieb-bonn-395908",
@@ -107,28 +85,6 @@
         "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-network-engineer-bonn-313227",
         "source": "Arbeitnow",
         "published_at": "2026-12-27T00:51:44+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-remote-lead-software-architect-im-bereich-healthcare-gkv-karlsruhe-423951",
-        "title": "Lead Software Architect im Bereich Healthcare / GKV (m/w/d)",
-        "company": "virtual7 GmbH",
-        "location": "Homeoffice",
-        "job_type": "Experienced, fulltime permanent",
-        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-lead-software-architect-im-bereich-healthcare-gkv-karlsruhe-423951",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-26T06:52:07+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-remote-senior-it-recruiter-karlsruhe-394439",
-        "title": "Senior IT Recruiter (m/w/d)",
-        "company": "virtual7 GmbH",
-        "location": "Homeoffice",
-        "job_type": "Entry, fulltime permanent",
-        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-it-recruiter-karlsruhe-394439",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-26T06:52:07+00:00",
         "remote": true
     }
 ]

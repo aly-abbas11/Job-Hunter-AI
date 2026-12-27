@@ -1,5 +1,38 @@
 [
     {
+        "id": "arbeitnow-remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-62562",
+        "title": "Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d)",
+        "company": "virtual7 GmbH",
+        "location": "Homeoffice",
+        "job_type": "Experienced, freelance",
+        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-62562",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-27T18:51:59+00:00",
+        "remote": true
+    },
+    {
+        "id": "arbeitnow-remote-senior-value-engineer-public-sector-227908",
+        "title": "Senior Value Engineer - Public Sector",
+        "company": "celonis",
+        "location": "Remote",
+        "job_type": "",
+        "url": "https://www.arbeitnow.com/jobs/companies/celonis/remote-senior-value-engineer-public-sector-227908",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-27T18:55:42+00:00",
+        "remote": true
+    },
+    {
+        "id": "arbeitnow-senior-application-security-engineer-paris-269591",
+        "title": "Senior Application Security Engineer",
+        "company": "Pennylane SAS",
+        "location": "All France (remote)",
+        "job_type": "Full Time",
+        "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/senior-application-security-engineer-paris-269591",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-27T15:40:13+00:00",
+        "remote": false
+    },
+    {
         "id": "arbeitnow-remote-software-test-engineer-bern-151541",
         "title": "Software Test Engineer",
         "company": "SwissPeak Partners GmbH",
@@ -33,58 +66,25 @@
         "remote": true
     },
     {
-        "id": "arbeitnow-remote-senior-data-scientist-research-eu-uk-berlin-244525",
-        "title": "Senior Data Scientist - Research EU/UK (m/f/x)",
-        "company": "Makersite GmbH",
-        "location": "Remote job",
-        "job_type": "Experienced, fulltime permanent",
-        "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-data-scientist-research-eu-uk-berlin-244525",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-27T00:51:46+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-remote-software-engineer-operations-research-212898",
-        "title": "Software Engineer, Operations Research",
-        "company": "Circuithub",
-        "location": "Remote",
-        "job_type": "Full Time",
-        "url": "https://www.arbeitnow.com/jobs/companies/circuithub/remote-software-engineer-operations-research-212898",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-26T21:40:12+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-remote-cloud-platform-engineer-betrieb-bonn-395908",
-        "title": "Cloud Platform Engineer - Betrieb (m/w/d)",
+        "id": "arbeitnow-remote-data-analytics-engineer-bonn-203956",
+        "title": "Data Analytics Engineer (m/w/d)",
         "company": "virtual7 GmbH",
         "location": "Homeoffice",
         "job_type": "Experienced, freelance",
-        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-platform-engineer-betrieb-bonn-395908",
+        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-data-analytics-engineer-bonn-203956",
         "source": "Arbeitnow",
-        "published_at": "2026-12-27T00:51:44+00:00",
+        "published_at": "2026-12-27T18:51:59+00:00",
         "remote": true
     },
     {
-        "id": "arbeitnow-remote-senior-cloud-software-engineer-bonn-115614",
-        "title": "Senior Cloud Software Engineer (m/w/d)",
+        "id": "arbeitnow-remote-senior-gca-infrastructure-engineer-bonn-249790",
+        "title": "Senior GCA Infrastructure Engineer (m/w/d)",
         "company": "virtual7 GmbH",
         "location": "Homeoffice",
         "job_type": "Experienced, freelance",
-        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-cloud-software-engineer-bonn-115614",
+        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-gca-infrastructure-engineer-bonn-249790",
         "source": "Arbeitnow",
-        "published_at": "2026-12-27T00:51:44+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-remote-senior-network-engineer-bonn-313227",
-        "title": "Senior Network Engineer (m/w/d)",
-        "company": "virtual7 GmbH",
-        "location": "Homeoffice",
-        "job_type": "Experienced, freelance",
-        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-network-engineer-bonn-313227",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-27T00:51:44+00:00",
+        "published_at": "2026-12-27T18:51:59+00:00",
         "remote": true
     }
 ]

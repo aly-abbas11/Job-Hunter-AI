@@ -1,13 +1,24 @@
 [
     {
-        "id": "arbeitnow-remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-62562",
-        "title": "Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d)",
-        "company": "virtual7 GmbH",
-        "location": "Homeoffice",
-        "job_type": "Experienced, freelance",
-        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-62562",
+        "id": "arbeitnow-remote-lawyer-ai-expert-germany-455427",
+        "title": "Lawyer, AI Expert",
+        "company": "Weekday 1",
+        "location": "Germany",
+        "job_type": "Contract, mid-senior",
+        "url": "https://www.arbeitnow.com/jobs/companies/weekday-1/remote-lawyer-ai-expert-germany-455427",
         "source": "Arbeitnow",
-        "published_at": "2026-12-27T18:51:59+00:00",
+        "published_at": "2026-12-28T12:20:17+00:00",
+        "remote": true
+    },
+    {
+        "id": "arbeitnow-ai-engineer-berlin-389152",
+        "title": "AI Engineer (m/w/d)",
+        "company": "Presales Unleashed GmbH",
+        "location": "Berlin",
+        "job_type": "Unbefristeter arbeitsvertrag, berufserfahren",
+        "url": "https://www.arbeitnow.com/jobs/companies/presales-unleashed-gmbh/ai-engineer-berlin-389152",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-28T10:30:39+00:00",
         "remote": true
     },
     {
@@ -53,50 +64,6 @@
         "source": "Arbeitnow",
         "published_at": "2026-12-27T15:40:13+00:00",
         "remote": false
-    },
-    {
-        "id": "arbeitnow-remote-software-test-engineer-bern-151541",
-        "title": "Software Test Engineer",
-        "company": "SwissPeak Partners GmbH",
-        "location": "Remote job",
-        "job_type": "Experienced, fulltime permanent",
-        "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-151541",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-27T09:31:30+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-remote-senior-staff-platform-engineer-450411",
-        "title": "(Senior/Staff) Platform Engineer",
-        "company": "Duna",
-        "location": "Remote (Europe)",
-        "job_type": "Full Time",
-        "url": "https://www.arbeitnow.nl/jobs/companies/duna/remote-senior-staff-platform-engineer-450411",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-27T06:40:21+00:00",
-        "remote": false
-    },
-    {
-        "id": "arbeitnow-remote-data-analytics-engineer-bonn-203956",
-        "title": "Data Analytics Engineer (m/w/d)",
-        "company": "virtual7 GmbH",
-        "location": "Homeoffice",
-        "job_type": "Experienced, freelance",
-        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-data-analytics-engineer-bonn-203956",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-27T18:51:59+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-remote-senior-gca-infrastructure-engineer-bonn-249790",
-        "title": "Senior GCA Infrastructure Engineer (m/w/d)",
-        "company": "virtual7 GmbH",
-        "location": "Homeoffice",
-        "job_type": "Experienced, freelance",
-        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-gca-infrastructure-engineer-bonn-249790",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-27T18:51:59+00:00",
-        "remote": true
     },
     {
         "id": "arbeitnow-social-media-marketing-berlin-111734",

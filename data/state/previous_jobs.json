@@ -11,6 +11,28 @@
         "remote": true
     },
     {
+        "id": "arbeitnow-remote-senior-forward-deployed-engineer-118664",
+        "title": "Senior Forward Deployed Engineer",
+        "company": "Camunda",
+        "location": "Remote",
+        "job_type": "Full Time",
+        "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-senior-forward-deployed-engineer-118664",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-27T21:40:27+00:00",
+        "remote": true
+    },
+    {
+        "id": "arbeitnow-remote-middle-senior-staff-site-reliability-engineer-k8s-46387",
+        "title": "Middle/Senior/Staff Site Reliability Engineer (K8s)",
+        "company": "Npv",
+        "location": "Remote",
+        "job_type": "Full Time",
+        "url": "https://www.arbeitnow.com/jobs/companies/npv/remote-middle-senior-staff-site-reliability-engineer-k8s-46387",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-27T21:40:16+00:00",
+        "remote": true
+    },
+    {
         "id": "arbeitnow-remote-senior-value-engineer-public-sector-227908",
         "title": "Senior Value Engineer - Public Sector",
         "company": "celonis",
@@ -55,17 +77,6 @@
         "remote": false
     },
     {
-        "id": "arbeitnow-remote-developer-advocate-france-350338",
-        "title": "Developer Advocate (France)",
-        "company": "Adapty.io",
-        "location": "Remote",
-        "job_type": "Full Time",
-        "url": "https://www.arbeitnow.fr/jobs/companies/adaptyio/remote-developer-advocate-france-350338",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-27T03:40:13+00:00",
-        "remote": true
-    },
-    {
         "id": "arbeitnow-remote-data-analytics-engineer-bonn-203956",
         "title": "Data Analytics Engineer (m/w/d)",
         "company": "virtual7 GmbH",
@@ -85,6 +96,17 @@
         "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-gca-infrastructure-engineer-bonn-249790",
         "source": "Arbeitnow",
         "published_at": "2026-12-27T18:51:59+00:00",
+        "remote": true
+    },
+    {
+        "id": "arbeitnow-social-media-marketing-berlin-111734",
+        "title": "Social Media Marketing",
+        "company": "Medienberatung Blome",
+        "location": "Berlin",
+        "job_type": "Unbefristeter arbeitsvertrag, berufseinstieg",
+        "url": "https://www.arbeitnow.com/jobs/companies/medienberatung-blome/social-media-marketing-berlin-111734",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-27T23:00:28+00:00",
         "remote": true
     }
 ]

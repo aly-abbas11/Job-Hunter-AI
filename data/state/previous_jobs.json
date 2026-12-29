@@ -1,35 +1,35 @@
 [
     {
-        "id": "arbeitnow-remote-senior-software-engineer-database-query-performance-smithdb-261772",
-        "title": "Senior Software Engineer,  Database Query Performance (SmithDB)",
-        "company": "LangChain",
-        "location": "Remote",
-        "job_type": "Full Time",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/langchain/remote-senior-software-engineer-database-query-performance-smithdb-261772",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-28T21:40:14+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-remote-lawyer-ai-expert-germany-455427",
+        "id": "arbeitnow-remote-lawyer-ai-expert-france-497775",
         "title": "Lawyer, AI Expert",
         "company": "Weekday 1",
-        "location": "Germany",
+        "location": "France",
         "job_type": "Contract, mid-senior",
-        "url": "https://www.arbeitnow.com/jobs/companies/weekday-1/remote-lawyer-ai-expert-germany-455427",
+        "url": "https://www.arbeitnow.fr/jobs/companies/weekday-1/remote-lawyer-ai-expert-france-497775",
         "source": "Arbeitnow",
-        "published_at": "2026-12-28T12:20:17+00:00",
+        "published_at": "2026-12-29T11:20:17+00:00",
         "remote": true
     },
     {
-        "id": "arbeitnow-ai-engineer-berlin-389152",
-        "title": "AI Engineer (m/w/d)",
-        "company": "Presales Unleashed GmbH",
-        "location": "Berlin",
-        "job_type": "Unbefristeter arbeitsvertrag, berufserfahren",
-        "url": "https://www.arbeitnow.com/jobs/companies/presales-unleashed-gmbh/ai-engineer-berlin-389152",
+        "id": "arbeitnow-remote-senior-sales-engineer-berlin-348174",
+        "title": "Senior Sales Engineer (m/w/d)",
+        "company": "Natuvion GmbH",
+        "location": "Remote job",
+        "job_type": "Mid, fulltime permanent",
+        "url": "https://www.arbeitnow.com/jobs/companies/natuvion-gmbh/remote-senior-sales-engineer-berlin-348174",
         "source": "Arbeitnow",
-        "published_at": "2026-12-28T10:30:39+00:00",
+        "published_at": "2026-12-29T09:31:27+00:00",
+        "remote": true
+    },
+    {
+        "id": "arbeitnow-remote-senior-product-engineer-germany-76337",
+        "title": "Senior Product Engineer (m/f/x)",
+        "company": "Makersite GmbH",
+        "location": "Remote job",
+        "job_type": "Experienced, fulltime permanent",
+        "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-product-engineer-germany-76337",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-29T00:31:34+00:00",
         "remote": true
     },
     {
@@ -85,6 +85,28 @@
         "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-creative-agents-126813",
         "source": "Arbeitnow",
         "published_at": "2026-12-28T18:40:14+00:00",
+        "remote": true
+    },
+    {
+        "id": "arbeitnow-remote-senior-data-engineer-data-platform-analytics-based-in-germany-222907",
+        "title": "Senior Data Engineer - Data Platform & Analytics (m/f/x) - Based in Germany",
+        "company": "Cara Care",
+        "location": "Germany",
+        "job_type": "Full time",
+        "url": "https://www.arbeitnow.com/jobs/companies/cara-care/remote-senior-data-engineer-data-platform-analytics-based-in-germany-222907",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-29T06:20:19+00:00",
+        "remote": true
+    },
+    {
+        "id": "arbeitnow-remote-product-engineer-germany-275520",
+        "title": "Product Engineer",
+        "company": "Reversinglabs",
+        "location": "Germany",
+        "job_type": "Full time, mid-senior",
+        "url": "https://www.arbeitnow.com/jobs/companies/reversinglabs/remote-product-engineer-germany-275520",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-29T03:20:14+00:00",
         "remote": true
     }
 ]

@@ -1,16 +1,5 @@
 [
     {
-        "id": "arbeitnow-unpaid-internship-ai-stable-diffusion-generative-ai-image-generation-berlin-291649",
-        "title": "Unpaid Internship- AI-Stable diffusion & Generative AI Image generation",
-        "company": "IndieKidz GmbH",
-        "location": "Berlin",
-        "job_type": "Internship, internship, no experience required / student",
-        "url": "https://www.arbeitnow.com/jobs/companies/indiekidz-gmbh/unpaid-internship-ai-stable-diffusion-generative-ai-image-generation-berlin-291649",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-29T15:30:56+00:00",
-        "remote": true
-    },
-    {
         "id": "ashby-f05882b9-9e4c-403a-84ce-3afc0a4c55ca",
         "title": "Deal Operations, AMER",
         "company": "OpenAI",
@@ -22,15 +11,37 @@
         "remote": true
     },
     {
-        "id": "arbeitnow-remote-lawyer-ai-expert-france-497775",
-        "title": "Lawyer, AI Expert",
-        "company": "Weekday 1",
-        "location": "France",
-        "job_type": "Contract, mid-senior",
-        "url": "https://www.arbeitnow.fr/jobs/companies/weekday-1/remote-lawyer-ai-expert-france-497775",
+        "id": "arbeitnow-forward-deployed-ai-engineer-berlin-235448",
+        "title": "Forward Deployed AI Engineer (m/w/d)",
+        "company": "ANGEHEUERT GmbH Personalberatung",
+        "location": "Berlin",
+        "job_type": "Unbefristeter arbeitsvertrag, berufserfahren",
+        "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh-personalberatung/forward-deployed-ai-engineer-berlin-235448",
         "source": "Arbeitnow",
-        "published_at": "2026-12-29T11:20:17+00:00",
+        "published_at": "2026-12-30T10:30:56+00:00",
         "remote": true
+    },
+    {
+        "id": "arbeitnow-remote-ai-solution-architect-nurnberg-mittelfranken-283613",
+        "title": "AI Solution Architect (m/w/d)",
+        "company": "virtual7 GmbH",
+        "location": "Homeoffice",
+        "job_type": "Experienced, fulltime permanent",
+        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-ai-solution-architect-nurnberg-mittelfranken-283613",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-30T09:51:58+00:00",
+        "remote": true
+    },
+    {
+        "id": "arbeitnow-remote-data-center-solutions-architect-495179",
+        "title": "Data Center Solutions Architect",
+        "company": "Radiant",
+        "location": "United Kingdom - Remote *",
+        "job_type": "Full Time",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/radiant/remote-data-center-solutions-architect-495179",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-30T06:40:14+00:00",
+        "remote": false
     },
     {
         "id": "arbeitnow-remote-senior-software-engineer-card-authorization-54063",
@@ -55,15 +66,37 @@
         "remote": true
     },
     {
-        "id": "arbeitnow-remote-security-solutions-engineer-180435",
-        "title": "Security Solutions Engineer",
-        "company": "Mazehq",
-        "location": "Remote (UK)",
-        "job_type": "Full Time",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/mazehq/remote-security-solutions-engineer-180435",
+        "id": "arbeitnow-remote-senior-oracle-data-engineer-karlsruhe-192686",
+        "title": "Senior Oracle Data Engineer (m/w/d)",
+        "company": "virtual7 GmbH",
+        "location": "Homeoffice",
+        "job_type": "Experienced, fulltime permanent",
+        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-oracle-data-engineer-karlsruhe-192686",
         "source": "Arbeitnow",
-        "published_at": "2026-12-29T15:40:18+00:00",
-        "remote": false
+        "published_at": "2026-12-30T09:51:58+00:00",
+        "remote": true
+    },
+    {
+        "id": "arbeitnow-remote-lead-software-architect-im-bereich-healthcare-gkv-karlsruhe-353765",
+        "title": "Lead Software Architect im Bereich Healthcare / GKV (m/w/d)",
+        "company": "virtual7 GmbH",
+        "location": "Homeoffice",
+        "job_type": "Experienced, fulltime permanent",
+        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-lead-software-architect-im-bereich-healthcare-gkv-karlsruhe-353765",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-30T09:51:58+00:00",
+        "remote": true
+    },
+    {
+        "id": "arbeitnow-remote-senior-it-recruiter-karlsruhe-453866",
+        "title": "Senior IT Recruiter (m/w/d)",
+        "company": "virtual7 GmbH",
+        "location": "Homeoffice",
+        "job_type": "Entry, fulltime permanent",
+        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-it-recruiter-karlsruhe-453866",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-30T09:51:58+00:00",
+        "remote": true
     },
     {
         "id": "arbeitnow-remote-senior-elixir-engineer-netherlands-415664",
@@ -77,25 +110,14 @@
         "remote": true
     },
     {
-        "id": "arbeitnow-remote-senior-elixir-engineer-germany-106507",
-        "title": "Senior Elixir Engineer",
-        "company": "Driftrock",
-        "location": "Germany",
-        "job_type": "Full time, mid-senior",
-        "url": "https://www.arbeitnow.com/jobs/companies/driftrock/remote-senior-elixir-engineer-germany-106507",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-29T15:20:21+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-senior-ux-expertin-mit-perspektive-auf-mitunternehmertum-und-ki-transformation-berlin-258509",
-        "title": "Senior UX-Expert:in mit Perspektive auf Mitunternehmertum und KI-Transformation",
-        "company": "metaVentis GmbH",
+        "id": "arbeitnow-trainer-support-sales-telekommunikation-100-homeoffice-berlin-233379",
+        "title": "Trainer (m/w/d) – Support & Sales | Telekommunikation - 100% HomeOffice",
+        "company": "hey contact heroes GmbH",
         "location": "Berlin",
-        "job_type": "Unbefristeter arbeitsvertrag, geschäftsleitung",
-        "url": "https://www.arbeitnow.com/jobs/companies/metaventis-gmbh/senior-ux-expertin-mit-perspektive-auf-mitunternehmertum-und-ki-transformation-berlin-258509",
+        "job_type": "Befristeter arbeitsvertrag, contract, berufserfahren",
+        "url": "https://www.arbeitnow.com/jobs/companies/hey-contact-heroes-gmbh/trainer-support-sales-telekommunikation-100-homeoffice-berlin-233379",
         "source": "Arbeitnow",
-        "published_at": "2026-12-29T16:30:48+00:00",
+        "published_at": "2026-12-30T09:31:02+00:00",
         "remote": true
     }
 ]

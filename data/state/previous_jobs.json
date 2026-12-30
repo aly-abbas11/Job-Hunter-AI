@@ -1,5 +1,38 @@
 [
     {
+        "id": "arbeitnow-remote-senior-python-backend-engineer-berlin-282242",
+        "title": "Senior Python Backend Engineer (m/f/x)",
+        "company": "Makersite GmbH",
+        "location": "Remote job",
+        "job_type": "Experienced, fulltime permanent",
+        "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-python-backend-engineer-berlin-282242",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-30T12:31:34+00:00",
+        "remote": true
+    },
+    {
+        "id": "arbeitnow-remote-head-of-gtm-systems-ai-175507",
+        "title": "Head of GTM Systems & AI (m/f/d)",
+        "company": "360Learning",
+        "location": "Berlin, Remote",
+        "job_type": "Full Time",
+        "url": "https://www.arbeitnow.com/jobs/companies/360learning/remote-head-of-gtm-systems-ai-175507",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-30T21:07:39+00:00",
+        "remote": false
+    },
+    {
+        "id": "arbeitnow-remote-head-of-gtm-systems-ai-280001",
+        "title": "Head of GTM Systems & AI",
+        "company": "360Learning",
+        "location": "Paris, Remote",
+        "job_type": "Full Time",
+        "url": "https://www.arbeitnow.fr/jobs/companies/360learning/remote-head-of-gtm-systems-ai-280001",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-30T21:07:39+00:00",
+        "remote": false
+    },
+    {
         "id": "ashby-f05882b9-9e4c-403a-84ce-3afc0a4c55ca",
         "title": "Deal Operations, AMER",
         "company": "OpenAI",
@@ -8,6 +41,17 @@
         "url": "https://jobs.ashbyhq.com/openai/f05882b9-9e4c-403a-84ce-3afc0a4c55ca",
         "source": "Ashby",
         "published_at": "2026-12-29T23:21:03.392000+00:00",
+        "remote": true
+    },
+    {
+        "id": "ashby-7da26fc5-1958-43f2-97dd-7df9a8256119",
+        "title": "Backend Engineer, Trust and Safety",
+        "company": "Resend",
+        "location": "Remote",
+        "job_type": "FullTime, Engineering",
+        "url": "https://jobs.ashbyhq.com/resend/7da26fc5-1958-43f2-97dd-7df9a8256119",
+        "source": "Ashby",
+        "published_at": "2026-12-30T20:22:01.247000+00:00",
         "remote": true
     },
     {
@@ -33,36 +77,36 @@
         "remote": true
     },
     {
-        "id": "arbeitnow-remote-data-center-solutions-architect-495179",
-        "title": "Data Center Solutions Architect",
-        "company": "Radiant",
-        "location": "United Kingdom - Remote *",
-        "job_type": "Full Time",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/radiant/remote-data-center-solutions-architect-495179",
+        "id": "arbeitnow-remote-senior-systemadministrator-microsoft-cloud-citrix-deutschlandweit-222978",
+        "title": "Senior Systemadministrator (m/w/d) – Microsoft Cloud & Citrix",
+        "company": "netzbest GmbH",
+        "location": "Homeoffice",
+        "job_type": "Mid, fulltime permanent",
+        "url": "https://www.arbeitnow.com/jobs/companies/netzbest-gmbh/remote-senior-systemadministrator-microsoft-cloud-citrix-deutschlandweit-222978",
         "source": "Arbeitnow",
-        "published_at": "2026-12-30T06:40:14+00:00",
-        "remote": false
+        "published_at": "2026-12-30T15:51:23+00:00",
+        "remote": true
     },
     {
-        "id": "arbeitnow-remote-senior-software-engineer-card-authorization-54063",
-        "title": "Senior Software Engineer, Card Authorization",
-        "company": "Lithic",
-        "location": "Remote - USA, Canada (British Columbia or Ontario), or Europe (Czech Republic, or Poland)",
-        "job_type": "",
-        "url": "https://www.arbeitnow.nl/jobs/companies/lithic/remote-senior-software-engineer-card-authorization-54063",
+        "id": "arbeitnow-remote-sps-software-engineer-industrieautomation-80-100-lenzburg-286179",
+        "title": "SPS-Software Engineer Industrieautomation 80-100% (m/w/x)",
+        "company": "Autexis AG",
+        "location": "Homeoffice",
+        "job_type": "Mid, fulltime permanent",
+        "url": "https://www.arbeitnow.ch/jobs/companies/autexis-ag/remote-sps-software-engineer-industrieautomation-80-100-lenzburg-286179",
         "source": "Arbeitnow",
-        "published_at": "2026-12-29T21:55:35+00:00",
-        "remote": false
+        "published_at": "2026-12-30T15:51:29+00:00",
+        "remote": true
     },
     {
-        "id": "greenhouse-3220931",
-        "title": "Senior Full Stack Product Software Engineer",
-        "company": "Dropbox",
-        "location": "Remote - Mexico",
-        "job_type": "Full Time",
-        "url": "https://jobs.dropbox.com/listing/7172905?gh_jid=7172905",
-        "source": "Greenhouse",
-        "published_at": "2026-12-29T15:32:46-05:00",
+        "id": "arbeitnow-remote-senior-endpoint-management-engineer-germany-448314",
+        "title": "Senior Endpoint Management Engineer",
+        "company": "Fioneer",
+        "location": "Germany",
+        "job_type": "Full time, mid-senior",
+        "url": "https://www.arbeitnow.com/jobs/companies/fioneer/remote-senior-endpoint-management-engineer-germany-448314",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-30T12:20:13+00:00",
         "remote": true
     },
     {
@@ -99,25 +143,36 @@
         "remote": true
     },
     {
-        "id": "arbeitnow-remote-senior-elixir-engineer-netherlands-415664",
-        "title": "Senior Elixir Engineer",
-        "company": "Driftrock",
-        "location": "Netherlands",
-        "job_type": "Full time, mid-senior",
-        "url": "https://www.arbeitnow.nl/jobs/companies/driftrock/remote-senior-elixir-engineer-netherlands-415664",
+        "id": "arbeitnow-product-support-specialist-talent-pool-munich-463143",
+        "title": "Product Support Specialist (Talent Pool)",
+        "company": "Secfix",
+        "location": "Remote - Germany, Austria, Poland, the UK or Turkey",
+        "job_type": "Full Time",
+        "url": "https://www.arbeitnow.com/jobs/companies/secfix/product-support-specialist-talent-pool-munich-463143",
         "source": "Arbeitnow",
-        "published_at": "2026-12-29T19:20:16+00:00",
+        "published_at": "2026-12-30T18:40:14+00:00",
+        "remote": false
+    },
+    {
+        "id": "greenhouse-3680307",
+        "title": "Technical Developer Support Specialist, Jumpstart (Part-Time Contract)",
+        "company": "Roblox",
+        "location": "Remote",
+        "job_type": "Full Time",
+        "url": "https://careers.roblox.com/jobs/8493017?gh_jid=8493017",
+        "source": "Greenhouse",
+        "published_at": "2026-12-30T10:09:29-05:00",
         "remote": true
     },
     {
-        "id": "arbeitnow-trainer-support-sales-telekommunikation-100-homeoffice-berlin-233379",
-        "title": "Trainer (m/w/d) – Support & Sales | Telekommunikation - 100% HomeOffice",
-        "company": "hey contact heroes GmbH",
-        "location": "Berlin",
-        "job_type": "Befristeter arbeitsvertrag, contract, berufserfahren",
-        "url": "https://www.arbeitnow.com/jobs/companies/hey-contact-heroes-gmbh/trainer-support-sales-telekommunikation-100-homeoffice-berlin-233379",
+        "id": "arbeitnow-remote-technical-support-engineer-l2-paris-110201",
+        "title": "Technical Support Engineer, L2",
+        "company": "Lemonway",
+        "location": "Poste à distance",
+        "job_type": "Mid, fulltime permanent",
+        "url": "https://www.arbeitnow.fr/jobs/companies/lemonway/remote-technical-support-engineer-l2-paris-110201",
         "source": "Arbeitnow",
-        "published_at": "2026-12-30T09:31:02+00:00",
+        "published_at": "2026-12-30T15:51:24+00:00",
         "remote": true
     }
 ]

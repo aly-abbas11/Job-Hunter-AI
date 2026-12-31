@@ -33,17 +33,6 @@
         "remote": false
     },
     {
-        "id": "ashby-f05882b9-9e4c-403a-84ce-3afc0a4c55ca",
-        "title": "Deal Operations, AMER",
-        "company": "OpenAI",
-        "location": "Remote",
-        "job_type": "FullTime, Go To Market",
-        "url": "https://jobs.ashbyhq.com/openai/f05882b9-9e4c-403a-84ce-3afc0a4c55ca",
-        "source": "Ashby",
-        "published_at": "2026-12-29T23:21:03.392000+00:00",
-        "remote": true
-    },
-    {
         "id": "ashby-7da26fc5-1958-43f2-97dd-7df9a8256119",
         "title": "Backend Engineer, Trust and Safety",
         "company": "Resend",
@@ -52,6 +41,17 @@
         "url": "https://jobs.ashbyhq.com/resend/7da26fc5-1958-43f2-97dd-7df9a8256119",
         "source": "Ashby",
         "published_at": "2026-12-30T20:22:01.247000+00:00",
+        "remote": true
+    },
+    {
+        "id": "arbeitnow-remote-forward-deployed-ai-engineer-koln-288044",
+        "title": "Forward Deployed AI Engineer (m/w/d)",
+        "company": "ANGEHEUERT GmbH",
+        "location": "Homeoffice",
+        "job_type": "Mid, fulltime permanent",
+        "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/remote-forward-deployed-ai-engineer-koln-288044",
+        "source": "Arbeitnow",
+        "published_at": "2026-12-31T00:31:33+00:00",
         "remote": true
     },
     {
@@ -66,15 +66,15 @@
         "remote": true
     },
     {
-        "id": "arbeitnow-remote-ai-solution-architect-nurnberg-mittelfranken-283613",
-        "title": "AI Solution Architect (m/w/d)",
-        "company": "virtual7 GmbH",
-        "location": "Homeoffice",
-        "job_type": "Experienced, fulltime permanent",
-        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-ai-solution-architect-nurnberg-mittelfranken-283613",
+        "id": "arbeitnow-remote-senior-sales-engineer-54234",
+        "title": "Senior Sales Engineer",
+        "company": "Sift",
+        "location": "Remote - United Kingdom",
+        "job_type": "Full Time",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/sift/remote-senior-sales-engineer-54234",
         "source": "Arbeitnow",
-        "published_at": "2026-12-30T09:51:58+00:00",
-        "remote": true
+        "published_at": "2026-12-31T00:40:14+00:00",
+        "remote": false
     },
     {
         "id": "arbeitnow-remote-senior-systemadministrator-microsoft-cloud-citrix-deutschlandweit-222978",
@@ -110,39 +110,6 @@
         "remote": true
     },
     {
-        "id": "arbeitnow-remote-senior-oracle-data-engineer-karlsruhe-192686",
-        "title": "Senior Oracle Data Engineer (m/w/d)",
-        "company": "virtual7 GmbH",
-        "location": "Homeoffice",
-        "job_type": "Experienced, fulltime permanent",
-        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-oracle-data-engineer-karlsruhe-192686",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-30T09:51:58+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-remote-lead-software-architect-im-bereich-healthcare-gkv-karlsruhe-353765",
-        "title": "Lead Software Architect im Bereich Healthcare / GKV (m/w/d)",
-        "company": "virtual7 GmbH",
-        "location": "Homeoffice",
-        "job_type": "Experienced, fulltime permanent",
-        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-lead-software-architect-im-bereich-healthcare-gkv-karlsruhe-353765",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-30T09:51:58+00:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-remote-senior-it-recruiter-karlsruhe-453866",
-        "title": "Senior IT Recruiter (m/w/d)",
-        "company": "virtual7 GmbH",
-        "location": "Homeoffice",
-        "job_type": "Entry, fulltime permanent",
-        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-it-recruiter-karlsruhe-453866",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-30T09:51:58+00:00",
-        "remote": true
-    },
-    {
         "id": "arbeitnow-product-support-specialist-talent-pool-munich-463143",
         "title": "Product Support Specialist (Talent Pool)",
         "company": "Secfix",
@@ -162,17 +129,6 @@
         "url": "https://careers.roblox.com/jobs/8493017?gh_jid=8493017",
         "source": "Greenhouse",
         "published_at": "2026-12-30T10:09:29-05:00",
-        "remote": true
-    },
-    {
-        "id": "arbeitnow-remote-technical-support-engineer-l2-paris-110201",
-        "title": "Technical Support Engineer, L2",
-        "company": "Lemonway",
-        "location": "Poste à distance",
-        "job_type": "Mid, fulltime permanent",
-        "url": "https://www.arbeitnow.fr/jobs/companies/lemonway/remote-technical-support-engineer-l2-paris-110201",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-30T15:51:24+00:00",
         "remote": true
     }
 ]

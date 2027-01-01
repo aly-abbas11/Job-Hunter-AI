@@ -11,14 +11,36 @@
         "remote": true
     },
     {
-        "id": "arbeitnow-remote-senior-backend-engineer-iot-all-genders-473837",
-        "title": "Senior Backend Engineer - IoT (all genders)",
-        "company": "Tonies",
-        "location": "Germany - Remote",
-        "job_type": "Full Time",
-        "url": "https://www.arbeitnow.com/jobs/companies/tonies/remote-senior-backend-engineer-iot-all-genders-473837",
+        "id": "arbeitnow-remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-274944",
+        "title": "Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d)",
+        "company": "virtual7 GmbH",
+        "location": "Homeoffice",
+        "job_type": "Experienced, freelance",
+        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-274944",
         "source": "Arbeitnow",
-        "published_at": "2026-12-31T18:40:11+00:00",
+        "published_at": "2027-01-01T00:31:54+00:00",
+        "remote": true
+    },
+    {
+        "id": "arbeitnow-senior-software-engineer-typescript-rust-united-kingdom-79795",
+        "title": "Senior Software Engineer (Typescript / Rust)",
+        "company": "Reactive Markets",
+        "location": "Remote",
+        "job_type": "Full Time",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/reactive-markets/senior-software-engineer-typescript-rust-united-kingdom-79795",
+        "source": "Arbeitnow",
+        "published_at": "2027-01-01T03:40:14+00:00",
+        "remote": true
+    },
+    {
+        "id": "arbeitnow-remote-platform-engineering-lead-gn-data-intelligence-platform-296329",
+        "title": "Platform Engineering Lead [gn] – Data Intelligence Platform",
+        "company": "Actian",
+        "location": "UK - Remote",
+        "job_type": "Full-Time",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/actian/remote-platform-engineering-lead-gn-data-intelligence-platform-296329",
+        "source": "Arbeitnow",
+        "published_at": "2027-01-01T00:09:33+00:00",
         "remote": false
     },
     {
@@ -44,17 +66,6 @@
         "remote": true
     },
     {
-        "id": "arbeitnow-sr-sales-engineer-europe-remote-146095",
-        "title": "Sr. Sales Engineer - Europe (Remote)",
-        "company": "Fossa",
-        "location": "Remote - United Kingdom",
-        "job_type": "Full Time",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/fossa/sr-sales-engineer-europe-remote-146095",
-        "source": "Arbeitnow",
-        "published_at": "2026-12-31T18:40:14+00:00",
-        "remote": false
-    },
-    {
         "id": "arbeitnow-remote-software-test-engineer-bern-281286",
         "title": "Software Test Engineer",
         "company": "SwissPeak Partners GmbH",
@@ -63,6 +74,28 @@
         "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-281286",
         "source": "Arbeitnow",
         "published_at": "2026-12-31T18:31:33+00:00",
+        "remote": true
+    },
+    {
+        "id": "arbeitnow-remote-data-analytics-engineer-bonn-237718",
+        "title": "Data Analytics Engineer (m/w/d)",
+        "company": "virtual7 GmbH",
+        "location": "Homeoffice",
+        "job_type": "Experienced, freelance",
+        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-data-analytics-engineer-bonn-237718",
+        "source": "Arbeitnow",
+        "published_at": "2027-01-01T00:31:54+00:00",
+        "remote": true
+    },
+    {
+        "id": "arbeitnow-remote-senior-gca-infrastructure-engineer-bonn-66362",
+        "title": "Senior GCA Infrastructure Engineer (m/w/d)",
+        "company": "virtual7 GmbH",
+        "location": "Homeoffice",
+        "job_type": "Experienced, freelance",
+        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-gca-infrastructure-engineer-bonn-66362",
+        "source": "Arbeitnow",
+        "published_at": "2027-01-01T00:31:54+00:00",
         "remote": true
     },
     {
